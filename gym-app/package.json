@@ -11,7 +11,7 @@
     "test": "vitest run",
     "build": "npm run check:data && tsc --noEmit && vite build",
     "preview": "vite preview --port 4173",
-    "e2e": "node e2e/run.mjs",
+    "e2e": "node e2e/run.mjs && node e2e/more.mjs",
     "verify": "npm run build && npm test && npm run e2e"
   },
   "dependencies": {

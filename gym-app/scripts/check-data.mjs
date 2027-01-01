@@ -21,6 +21,7 @@ const eqIds = new Set(equipment.map(e => e.id))
 const ids = new Set()
 const uniq = { nameEn: new Map(), name: new Map() }
 const str = v => typeof v === 'string' && v.trim().length > 0
+const MUSCLES = new Set([...fs.readFileSync(path.join(root, 'src/types.ts'), 'utf8').split('export type Group')[0].matchAll(/'(\w+)'/g)].map(m => m[1]))
 const GOALS = ['strength', 'muscle', 'fatloss', 'health']
 const ENUM = { type: ['compound', 'isolation', 'mobility', 'stretch', 'cardio'], pattern: ['push', 'pull', 'squat', 'hinge', 'core', 'carry', 'cardio', 'mobility'], log: ['weight_reps', 'reps', 'time', 'distance'], difficulty: [1, 2, 3], illustration: ['pose', 'muscle'] }
 for (const e of all) {
@@ -37,6 +38,7 @@ for (const e of all) {
   for (const [k, vals] of Object.entries(ENUM)) if (!vals.includes(e[k])) err(e.id, `${k} không hợp lệ: ${e[k]}`)
   for (const k of ['unilateral', 'assisted', 'needsCoach', 'loadedCarry']) if (typeof e[k] !== 'boolean') err(e.id, `thiếu ${k}`)
   if (!e.primary?.length || !Array.isArray(e.secondary)) err(e.id, 'thiếu nhóm cơ')
+  for (const m of [...(e.primary ?? []), ...(e.secondary ?? [])]) if (!MUSCLES.has(m)) err(e.id, `cơ không tồn tại: ${m}`)
   if (e.secondary.some(m => e.primary.includes(m))) err(e.id, 'cơ phụ trùng cơ chính')
   if (!e.equipment?.length) err(e.id, 'thiếu dụng cụ')
   for (const q of e.equipment) if (!eqIds.has(q)) err(e.id, `dụng cụ không tồn tại: ${q}`)

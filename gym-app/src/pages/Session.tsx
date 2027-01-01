@@ -45,7 +45,7 @@ export function SetEditor({ ex, s, on, step }: { ex: Exercise; s: WSet; on: (p: 
     const to = d > 0 ? list.find(l => l > kgV + 1e-6) : [...list].reverse().find(l => l < kgV - 1e-6)
     on({ kg: fromUnit(to ?? (d > 0 ? v : 0), unit) })
   }
-  return <div className="space-y-3"><div className={`grid gap-3 ${ex.log === 'time' || ex.log === 'reps' ? '' : 'grid-cols-1 min-[360px]:grid-cols-2'}`}>
+  return <div className="space-y-3"><div className={`grid gap-3 ${ex.log === 'time' || ex.log === 'reps' ? '' : 'grid-cols-1 min-[360px]:grid-cols-2 !gap-2'}`}>
     {(ex.log === 'weight_reps' || ex.loadedCarry) && <Stepper label={ex.assisted ? 'Hỗ trợ' : 'Tạ'} unit={unit} value={kgV} step={step ?? 2.5} onChange={stepKg} max={2000} />}
     {(ex.log === 'weight_reps' || ex.log === 'reps') && <Stepper label="Số lần" value={s.reps ?? 0} step={1} max={500} onChange={v => on({ reps: v })} />}
     {cardio && <Stepper label="Phút" value={Math.round(((s.sec ?? 0) / 60) * 100) / 100} step={1} max={600} onChange={v => on({ sec: Math.round(v * 60) })} />}
@@ -83,8 +83,9 @@ export default function Session() {
     const roundOpen = !!mate && mate.id !== e.id && cnt(mate) < cnt(e), any = w.entries.some(left), rest = e.section === 'main' && any && !roundOpen ? e.restSec * 1000 : 0
     await mutE((t, x) => { const a = t.sets.find(y => y.id === s.id); if (a) Object.assign(a, { done: true, doneAt: fin.doneAt }); x.restEndsAt = rest ? Date.now() + rest : null; x.restTotal = rest })
     setSel(null)
-    const mateLeft = mate && left(mate) ? mate : undefined
-    if (mateLeft && (roundOpen || !left(e))) setCur(mateLeft.id)
+    // superset: sang bài ít hiệp xong nhất, bằng nhau thì về bài đầu vòng
+    const nextInGroup = group.length > 1 ? group.filter(left).sort((a, b) => cnt(a) - cnt(b))[0] : undefined
+    if (nextInGroup) setCur(nextInGroup.id)
     else if (!left(e)) { const nx = [...w.entries.slice(i + 1), ...w.entries.slice(0, i)].find(left); setCur(nx ? nx.id : e.id); if (nx) window.scrollTo(0, 0) } else setCur(e.id)
     if (e.section === 'main') {
       const old = prs.best.get(ex.id), before = w.entries.filter(x => x.exerciseId === ex.id && x.section === 'main').flatMap(x => x.sets).filter(x => x.done && x.id !== s.id), b = setBest(ex, fin)
@@ -118,7 +119,7 @@ export default function Session() {
       <div className="flex items-center justify-between"><IconBtn label="Bài trước" disabled={i <= 0} onClick={() => open(w.entries[i - 1].id)}><ChevronLeft /></IconBtn><Btn v="ghost" onClick={() => setSheet('list')}>{SECTION[e.section]}, bài {i + 1}/{w.entries.length}</Btn><IconBtn label="Bài sau" disabled={i >= w.entries.length - 1} onClick={() => open(w.entries[i + 1].id)}><ChevronRight /></IconBtn></div>
       <Card className="space-y-3">
         <div className="flex items-center gap-3"><button type="button" aria-label={`Xem hướng dẫn ${ex.name}`} onClick={() => setSheet('guide')}><Thumb ex={ex} /></button><div className="min-w-0"><h2 className="text-xl font-bold leading-tight">{ex.name}</h2><p className="text-sm text-ink2">{e.sets.filter(x => x.type !== 'warmup').length} hiệp × {targetText(targetUnit(ex), e.repMin, e.repMax)}{e.restSec > 0 && `, nghỉ ${secs(e.restSec)}`}</p></div></div>
-        <div className="grid grid-cols-4 gap-2">{([['swap', 'Thay bài', ArrowLeftRight], ['guide', 'Hướng dẫn', BookOpen], ['note', 'Ghi chú', NotebookPen], ['more', 'Khác', Ellipsis]] as const).map(([k, t, I]) => <button key={k} type="button" onClick={() => setSheet(k)} className="flex min-h-14 flex-col items-center justify-center gap-0.5 rounded-xl bg-surface2 text-sm font-medium active:opacity-70"><I size={20} />{t}</button>)}</div>
+        <div className="grid grid-cols-4 gap-2">{([['swap', 'Thay bài', ArrowLeftRight], ['guide', 'Hướng dẫn', BookOpen], ['note', 'Ghi chú', NotebookPen], ['more', 'Khác', Ellipsis]] as const).map(([k, t, I]) => <button key={k} type="button" onClick={() => setSheet(k)} className="flex min-h-14 flex-col items-center justify-center gap-0.5 rounded-xl bg-surface2 text-[13px] font-medium active:opacity-70"><I size={20} />{t}</button>)}</div>
         {note && <div className="rounded-xl bg-surface2 p-3 text-sm">{note.seat && <p><b>Ghế:</b> {note.seat}</p>}{note.machine && <p><b>Máy:</b> {note.machine}</p>}{note.text && <p className="whitespace-pre-wrap">{note.text}</p>}</div>}
         {e.replacedFrom && <div className="rounded-xl bg-surface2 p-3 text-sm"><p>Thay cho {getEx(e.replacedFrom).name}, chỉ hôm nay.</p>{canPersist && <Btn className="mt-2 w-full !bg-surface" onClick={persist}>Đổi luôn trong giáo án</Btn>}</div>}
         {group.length > 1 && <p className="text-sm"><b>Superset:</b> {group.map(x => getEx(x.exerciseId).name).join(' + ')}. Nghỉ sau khi xong cả vòng.</p>}
@@ -127,7 +128,7 @@ export default function Session() {
         {sug && sugOn && <div className="flex items-center justify-between gap-3 rounded-xl bg-goodbg p-3 text-sm text-good"><span>{sug.text}</span><Btn className="shrink-0" onClick={apply}>Áp dụng</Btn></div>}
         {!prev && e.section === 'main' && ex.log === 'weight_reps' && <p className="text-sm text-ink2">Lần đầu ghi bài này. Mức tạ dưới đây chỉ là điểm khởi đầu, hãy chỉnh sao cho cuối hiệp vẫn còn sức làm thêm 2–3 lần.</p>}
         {warm.length > 0 && <Btn className="w-full" onClick={() => mutE(t => { t.sets.unshift(...warm.map(x => mkSet({ type: 'warmup', kg: x.kg, reps: x.reps }))) })}><Plus size={18} />Thêm {warm.length} hiệp khởi động</Btn>}
-        <ol className="space-y-2">{e.sets.map(x => { const n = x.type === 'warmup' ? `K${++wi}` : String(++ni), on = s?.id === x.id; return <li key={x.id} className={`rounded-xl ${on ? 'border-2 border-accent p-3' : 'bg-surface2'}`}>
+        <ol className="space-y-2">{e.sets.map(x => { const n = x.type === 'warmup' ? `K${++wi}` : String(++ni), on = s?.id === x.id; return <li key={x.id} className={`rounded-xl ${on ? '-mx-2 border-2 border-accent p-2' : 'bg-surface2'}`}>
           {on ? <><div className="mb-2 flex items-center justify-between"><b>Hiệp {n}{x.type !== 'normal' && `, ${SET_TYPES[x.type].label.toLowerCase()}`}</b>{x.done && <span className="text-sm text-good">Đã xong, đang sửa</span>}</div><SetEditor ex={ex} s={x} on={edit} />{ex.log === 'time' && !x.done && <div className="mt-3"><Stopwatch onStop={v => edit({ sec: v })} /></div>}
             {bar && <p className="mt-3 text-sm text-ink2">{bar.perSide.length ? `Mỗi bên lắp: ${bar.perSide.map(p => vn(p, 2)).join(' + ')} ${unit}` : 'Chỉ dùng thanh đòn'}{!bar.exact && ` (được ${vn(bar.total, 2)} ${unit}, không khớp mức đã nhập)`}</p>}
             <div className="mt-2 grid grid-cols-2 gap-2">{x.done ? <Btn onClick={() => edit({ done: false })}><Undo2 size={18} />Chưa xong</Btn> : <span />}<Btn v="ghost" className="!text-bad" disabled={e.sets.length < 2} onClick={() => { setSel(null); void mutE(t => { t.sets = t.sets.filter(y => y.id !== x.id) }) }}><Trash2 size={18} />Xóa hiệp</Btn></div></>

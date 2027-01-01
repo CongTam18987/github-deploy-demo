@@ -67,7 +67,7 @@ export function ExerciseDetail() {
   const pts = hist.map(w => ({ label: date(w.startedAt, { day: 'numeric', month: 'numeric' }), full: date(w.startedAt), v: Math.max(0, ...w.entries.filter(x => x.exerciseId === id).flatMap(mainSets).map(s => setBest(e, s)[key] ?? 0)) })).filter(p => p.v > 0).slice(-20).map(p => ({ ...p, v: key === 'e1rm' ? toUnit(p.v, unit) : p.v }))
   const rel = (t: string, ids: (string | null)[]) => { const l = ids.filter((x): x is string => !!x && hasEx(x)); return l.length > 0 && <div><h3 className="pt-3 text-sm font-semibold text-ink2">{t}</h3><div className="divide-y divide-line">{l.map(x => <ExRow key={x} ex={getEx(x)} />)}</div></div> }
   return <Page title={e.name} back right={<FavBtn id={id} />}>
-    {e.nameEn && <p className="-mt-3 text-ink2">{e.nameEn}</p>}
+    {e.nameEn && <p className="-mt-2 text-ink2">{e.nameEn}</p>}
     <div className="flex flex-wrap gap-2"><Tag>{DIFF[e.difficulty]}</Tag><Tag>{TYPES[e.type]}</Tag><Tag>{PATTERNS[e.pattern]}</Tag><Tag>{LOGS[e.log]}</Tag><Tag>{e.unilateral ? 'Tập từng bên' : 'Tập hai bên'}</Tag>{!available(e, gym) && <Tag tone="bad">Thiếu dụng cụ ở phòng này</Tag>}</div>
     <MyNote id={id} />
     <Guide e={e} />
@@ -84,7 +84,7 @@ export function ExerciseDetail() {
 const Pick = ({ label, v, o, on }: { label: string; v: string; o: [string, string][]; on: (v: string) => void }) => <Field label={label}><select className="field" value={v} onChange={x => on(x.target.value)}>{o.map(([a, b]) => <option key={a} value={a}>{b}</option>)}</select></Field>
 export function CustomForm() {
   const { id } = useParams(), nav = useNavigate(), old = id && hasEx(id) && !isBuiltin(id) ? getEx(id) : null
-  const [e, setE] = useState<Exercise>(() => old ?? blankExercise({})), [err, setErr] = useState(''), up = (p: Partial<Exercise>) => { setErr(''); setE(x => ({ ...x, ...p })) }
+  const [e, setE] = useState<Exercise>(() => old ?? blankExercise({ primary: [] })), [err, setErr] = useState(''), up = (p: Partial<Exercise>) => { setErr(''); setE(x => ({ ...x, ...p })) }
   const [steps, setSteps] = useState(old?.steps.join('\n') ?? ''), rx = defaultTarget(e, 'muscle')
   const [sets, setSets] = useState(String(rx.sets)), [lo, setLo] = useState(String(rx.repMin)), [hi, setHi] = useState(String(rx.repMax)), [rest, setRest] = useState(String(rx.restSec))
   const hold = e.log === 'time' || e.log === 'distance', metric = e.log === 'distance' && e.type !== 'cardio', two = e.volumeFactor / (e.unilateral ? 2 : 1) === 2

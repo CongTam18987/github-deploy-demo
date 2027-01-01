@@ -55,7 +55,7 @@ export function Stepper({ value, onChange, step, label, min = 0, max = 9999, uni
   const c = (v: number) => onChange(Math.round(Math.min(max, Math.max(min, v)) * 100) / 100)
   return <div><div className="mb-1 text-sm text-ink2">{label}{unit && `, ${unit}`}</div><div className="grid grid-cols-[48px_1fr_48px] items-center rounded-xl bg-surface2">
     <IconBtn label={`Giảm ${label}`} disabled={value <= min} onClick={() => c(value - step)}><Minus /></IconBtn>
-    <NumInput label={label} value={value} step={step} max={max} onChange={v => v != null && onChange(Math.max(0, v))} className="!border-0 !bg-transparent !text-2xl" />
+    <NumInput label={label} value={value} step={step} max={max} onChange={v => v != null && onChange(Math.max(0, v))} className="!border-0 !bg-transparent !px-0 !text-2xl" />
     <IconBtn label={`Tăng ${label}`} disabled={value >= max} onClick={() => c(value + step)}><Plus /></IconBtn></div></div>
 }
 export const Field = ({ label, hint, children }: { label: string; hint?: string; children: ReactNode }) => <label className="block"><span className="mb-1 block text-sm font-medium">{label}</span>{children}{hint && <span className="mt-1 block text-sm text-ink2">{hint}</span>}</label>
@@ -75,5 +75,5 @@ export const toast = (text: string, action?: T['action']) => push({ text, action
 export function Toaster() {
   const [t, setT] = useState<T | null>(null)
   useEffect(() => { let h = 0; push = x => { clearTimeout(h); setT({ ...x, id: Date.now() }); h = window.setTimeout(() => setT(null), x.action ? 7000 : 3500) }; return () => clearTimeout(h) }, [])
-  return <div aria-live="polite" className="pointer-events-none fixed inset-x-0 top-[calc(8px+env(safe-area-inset-top))] z-50 flex justify-center px-4">{t && <div key={t.id} className="pointer-events-auto flex max-w-xl items-center gap-2 rounded-xl bg-ink px-4 py-1 text-bg shadow-lg motion-safe:animate-[up_.18s_ease-out]"><span className="py-2 text-sm">{t.text}</span>{t.action && <button className="min-h-12 shrink-0 px-2 font-semibold underline" onClick={() => { t.action!.fn(); setT(null) }}>{t.action.label}</button>}</div>}</div>
+  return <div aria-live="polite" style={{ bottom: `calc(${location.hash.startsWith('#/tap') ? 160 : 80}px + env(safe-area-inset-bottom))` }} className="pointer-events-none fixed inset-x-0 z-50 flex justify-center px-4">{t && <div key={t.id} className="pointer-events-auto flex max-w-xl items-center gap-2 rounded-xl bg-ink px-4 py-1 text-bg shadow-lg motion-safe:animate-[up_.18s_ease-out]"><span className="py-2 text-sm">{t.text}</span>{t.action && <button className="min-h-12 shrink-0 px-2 font-semibold underline" onClick={() => { t.action!.fn(); setT(null) }}>{t.action.label}</button>}</div>}</div>
 }

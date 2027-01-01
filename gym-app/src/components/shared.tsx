@@ -16,7 +16,7 @@ const visuals = import.meta.glob<string>('../assets/visuals/*.webp', { eager: tr
 export function Cover({ name = 'custom', className = '', children }: { name?: string; className?: string; children?: ReactNode }) {
   const url = visuals[`../assets/visuals/${name}.webp`]
   return <div data-theme="dark" className={`relative isolate overflow-hidden bg-[#14181f] text-[#f1f3f5] ${className}`}>
-    {url ? <><img src={url} alt="" className={`absolute inset-0 -z-10 size-full object-cover ${name === 'welcome' ? 'object-top' : 'object-right'}`} />{name !== 'welcome' && <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#101318] via-[#101318]/80 via-45% to-[#101318]/5" />}</>
+    {url ? <><img src={url} alt="" className={`absolute inset-0 -z-10 size-full object-cover ${name === 'welcome' ? 'object-top' : 'object-right'}`} />{name !== 'welcome' && <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#101318] via-[#101318]/85 via-55% to-[#101318]/5" />}</>
       : <><div className="absolute -right-16 -z-10 h-full w-3/5 -skew-x-12 bg-[#272e39]" /><PoseSVG id="overhead-press" i={1} ms={getEx('overhead-press').primary} label="" className="absolute -right-3 bottom-0 -z-10 h-[92%]" /></>}
     {children}
   </div>
