@@ -1178,5 +1178,207 @@
     ]
    }
   ]
+ },
+ {
+  "id": "dumbbell-3",
+  "name": "Tạ đơn 3 buổi",
+  "desc": "Toàn thân với tạ đơn và ghế, hợp để tập ở nhà. Không cần tạ đòn hay máy.",
+  "level": "Mới tập – trung cấp",
+  "weeks": null,
+  "phases": [],
+  "builtin": true,
+  "cover": "home",
+  "createdAt": 0,
+  "days": [
+   {
+    "id": "dumbbell-3-d1",
+    "name": "Tạ đơn A",
+    "items": [
+     {
+      "id": "dumbbell-3-d1-1",
+      "exerciseId": "goblet-squat",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "dumbbell-3-d1-2",
+      "exerciseId": "dumbbell-bench-press",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "dumbbell-3-d1-3",
+      "exerciseId": "dumbbell-row",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "dumbbell-3-d1-4",
+      "exerciseId": "dumbbell-romanian-deadlift",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "dumbbell-3-d1-5",
+      "exerciseId": "lateral-raise",
+      "sets": 2,
+      "repMin": 10,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "dumbbell-3-d1-6",
+      "exerciseId": "plank",
+      "sets": 3,
+      "repMin": 30,
+      "repMax": 60,
+      "restSec": 60,
+      "supersetId": null
+     }
+    ]
+   },
+   {
+    "id": "dumbbell-3-d2",
+    "name": "Tạ đơn B",
+    "items": [
+     {
+      "id": "dumbbell-3-d2-1",
+      "exerciseId": "walking-lunge",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "dumbbell-3-d2-2",
+      "exerciseId": "dumbbell-shoulder-press",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "dumbbell-3-d2-3",
+      "exerciseId": "chest-supported-dumbbell-row",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "dumbbell-3-d2-4",
+      "exerciseId": "dumbbell-hip-thrust",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "dumbbell-3-d2-5",
+      "exerciseId": "dumbbell-curl",
+      "sets": 2,
+      "repMin": 10,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "dumbbell-3-d2-6",
+      "exerciseId": "dead-bug",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     }
+    ]
+   },
+   {
+    "id": "dumbbell-3-d3",
+    "name": "Tạ đơn C",
+    "items": [
+     {
+      "id": "dumbbell-3-d3-1",
+      "exerciseId": "dumbbell-romanian-deadlift",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "dumbbell-3-d3-2",
+      "exerciseId": "incline-dumbbell-press",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "dumbbell-3-d3-3",
+      "exerciseId": "dumbbell-row",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "dumbbell-3-d3-4",
+      "exerciseId": "goblet-squat",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "dumbbell-3-d3-5",
+      "exerciseId": "overhead-dumbbell-extension",
+      "sets": 2,
+      "repMin": 10,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "dumbbell-3-d3-6",
+      "exerciseId": "dumbbell-calf-raise",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "dumbbell-3-d3-7",
+      "exerciseId": "side-plank",
+      "sets": 2,
+      "repMin": 30,
+      "repMax": 60,
+      "restSec": 60,
+      "supersetId": null
+     }
+    ]
+   }
+  ]
  }
 ]

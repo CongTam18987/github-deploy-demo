@@ -18,7 +18,7 @@
   --color-good: var(--good); --color-goodbg: var(--goodbg); --color-bad: var(--bad); --color-badbg: var(--badbg); --color-nav: var(--nav); --color-s1: var(--s1); --color-s2: var(--s2);
   --font-sans: 'Be Vietnam Pro', system-ui, sans-serif; --font-num: 'Barlow Condensed', 'Be Vietnam Pro', sans-serif;
 }
-html { -webkit-text-size-adjust: 100%; scroll-padding-bottom: 7rem; }
+html { scrollbar-gutter: stable; -webkit-text-size-adjust: 100%; scroll-padding-bottom: 7rem; }
 body { background: var(--bg); color: var(--ink); font-family: var(--font-sans); font-size: 16px; line-height: 1.5; -webkit-tap-highlight-color: transparent; overflow-wrap: anywhere; }
 button, [role='button'] { cursor: pointer; touch-action: manipulation; }
 :focus-visible { outline: 3px solid var(--s1); outline-offset: 2px; }
@@ -26,9 +26,10 @@ input, select, textarea { font-size: 16px; }
 input[type='number'] { appearance: textfield; -moz-appearance: textfield; }
 input::-webkit-outer-spin-button, input::-webkit-inner-spin-button { appearance: none; margin: 0; }
 h1, h2, h3 { text-wrap: balance; }
+[aria-invalid='true'] { border-color: var(--bad) !important; border-width: 2px; }
 .num { font-family: var(--font-num); font-variant-numeric: tabular-nums; font-weight: 600; }
 .field { width: 100%; min-height: 48px; border: 1px solid var(--edge); border-radius: 10px; background: var(--surface); color: var(--ink); padding: 10px 12px; }
-.scrollx { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin-inline: -16px; padding: 4px 16px; }
+.scrollx { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin-inline: -16px; padding: 4px 36px 4px 16px; mask-image: linear-gradient(to right, #000 calc(100% - 44px), transparent); }
 .scrollx::-webkit-scrollbar { display: none; }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 @keyframes up { from { transform: translateY(24px); opacity: 0 } }

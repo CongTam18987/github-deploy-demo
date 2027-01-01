@@ -4,11 +4,11 @@ import { closestCenter, DndContext, KeyboardSensor, PointerSensor, useSensor, us
 import { arrayMove, SortableContext, sortableKeyboardCoordinates, useSortable, verticalListSortingStrategy } from '@dnd-kit/sortable'
 import { CSS } from '@dnd-kit/utilities'
 import { Copy, GripVertical, Link2, Plus, Trash2, Unlink2 } from 'lucide-react'
-import type { Exercise, Program, ProgramDay, ProgramItem } from '../types'
+import type { Exercise, Gym, Program, ProgramDay, ProgramItem } from '../types'
 import { useStore } from '../lib/store'
 import { db, patchSettings } from '../lib/db'
-import { available, getEx, PROGRAMS } from '../lib/data'
-import { currentPhase, defaultTarget, itemSets, programWeek, substitutes, targetUnit, uid, workoutFromDay } from '../lib/logic'
+import { getEx, PROGRAMS } from '../lib/data'
+import { currentPhase, defaultTarget, fitDay, itemSets, programFit, programWeek, retarget, targetUnit, uid, workoutFromDay } from '../lib/logic'
 import { startWorkout } from '../lib/actions'
 import { secs, targetText } from '../lib/format'
 import { Btn, Card, Chip, Confirm, Empty, Field, H2, IconBtn, Page, Sheet, Stepper, Tag, toast } from '../components/ui'
@@ -18,17 +18,19 @@ import { Thumb } from '../components/PoseFigure'
 const cloneDay = (d: ProgramDay, name = d.name): ProgramDay => { const m = new Map<string, string>(); return { id: uid(), name, items: d.items.map(i => ({ ...i, id: uid(), supersetId: i.supersetId ? m.get(i.supersetId) ?? (m.set(i.supersetId, uid()), m.get(i.supersetId)!) : null })) } }
 /** Superset phải gồm ít nhất 2 bài đứng liền nhau. */
 const tidy = (items: ProgramItem[]) => items.map((x, i) => (x.supersetId && items[i - 1]?.supersetId !== x.supersetId && items[i + 1]?.supersetId !== x.supersetId ? { ...x, supersetId: null } : x))
+const fitText = (p: Program, g: Gym) => { const f = programFit(p, g); return !f.total ? 'Chưa có bài tập.' : f.ok === f.total ? 'Hợp với dụng cụ của bạn.' : `Tập được ${f.ok}/${f.total} bài với dụng cụ hiện có, bài còn lại app sẽ thay.` }
 export function Programs() {
-  const { programs, settings } = useStore(), nav = useNavigate()
+  const { programs, settings, gym } = useStore(), nav = useNavigate()
+  const share = (p: Program) => { const f = programFit(p, gym); return p.builtin && f.total ? f.ok / f.total : 2 }
   const create = async () => { const p: Program = { id: 'p-' + uid(), name: 'Giáo án mới', desc: '', level: '', weeks: null, phases: [], days: [{ id: uid(), name: 'Buổi 1', items: [] }], builtin: false, createdAt: Date.now() }; await db.programs.put(p); nav(`/giao-an/${p.id}/sua`) }
   return <Page title="Giáo án" right={<Btn v="ghost" onClick={create}><Plus size={20} />Tạo mới</Btn>}>
-    {[...programs].sort((a, b) => Number(b.id === settings.activeProgramId) - Number(a.id === settings.activeProgramId)).map(p => <Link key={p.id} to={`/giao-an/${p.id}`} className="block overflow-hidden rounded-2xl bg-surface active:opacity-80"><Cover name={p.cover} className="flex min-h-44 flex-col justify-end p-4">{p.id === settings.activeProgramId && <div className="mb-auto"><Tag tone="accent">Đang theo</Tag></div>}<h2 className="max-w-[62%] text-2xl font-bold leading-tight">{p.name}</h2><p className="mt-1 max-w-[62%] text-sm text-[#d5dbe2]">{p.days.length} buổi{p.weeks ? `, ${p.weeks} tuần` : ''}{p.level ? `. ${p.level}` : ''}</p></Cover>{p.desc && <p className="p-4 text-ink2">{p.desc}</p>}</Link>)}
+    {[...programs].sort((a, b) => Number(b.id === settings.activeProgramId) - Number(a.id === settings.activeProgramId) || share(b) - share(a)).map(p => <Link key={p.id} to={`/giao-an/${p.id}`} className="block overflow-hidden rounded-2xl bg-surface active:opacity-80"><Cover name={p.cover} className="flex min-h-44 flex-col justify-end p-4">{p.id === settings.activeProgramId && <div className="mb-auto"><Tag tone="accent">Đang theo</Tag></div>}<h2 className="max-w-[62%] text-2xl font-bold leading-tight">{p.name}</h2><p className="mt-1 max-w-[62%] text-sm text-[#d5dbe2]">{p.days.length} buổi{p.weeks ? `, ${p.weeks} tuần` : ''}{p.level ? `. ${p.level}` : ''}</p></Cover><p className="p-4 text-ink2">{p.desc} {fitText(p, gym)}</p></Link>)}
   </Page>
 }
 export function ProgramDetail() {
   const { id } = useParams(), { programs, settings, history, gym, ctx } = useStore(), nav = useNavigate(), p = programs.find(x => x.id === id), [ask, setAsk] = useState<'del' | 'reset' | null>(null)
   if (!p) return <Page title="Giáo án" back="/giao-an"><Empty title="Không tìm thấy giáo án này" /></Page>
-  const on = settings.activeProgramId === p.id, week = programWeek(p, history), phase = currentPhase(p, week), orig = PROGRAMS.find(x => x.id === p.id)
+  const on = settings.activeProgramId === p.id, week = programWeek(p, history), phase = currentPhase(p, week), base = PROGRAMS.find(x => x.id === p.id), orig = base && retarget(base, base, settings.goal, settings.level)
   const dup = async () => { const c: Program = { ...structuredClone(p), id: 'p-' + uid(), name: `${p.name} (bản sao)`, builtin: false, createdAt: Date.now(), days: p.days.map(d => cloneDay(d)) }; await db.programs.put(c); toast('Đã nhân bản giáo án.'); nav(`/giao-an/${c.id}/sua`) }
   return <Page title={p.name} back="/giao-an">
     <Cover name={p.cover} className="flex min-h-48 flex-col justify-end rounded-2xl p-4"><p className="max-w-[62%] font-medium">{p.days.length} buổi{p.weeks ? `, ${p.weeks} tuần` : ''}</p>{p.level && <p className="max-w-[62%] text-sm text-[#d5dbe2]">{p.level}</p>}</Cover>
@@ -37,7 +39,7 @@ export function ProgramDetail() {
     <div className="grid grid-cols-2 gap-3"><Btn onClick={() => nav(`/giao-an/${p.id}/sua`)}>Chỉnh sửa</Btn><Btn onClick={dup}><Copy size={18} />Nhân bản</Btn></div>
     {p.phases.length > 0 && <Card><H2>Các giai đoạn</H2><ol className="space-y-3">{p.phases.map(f => <li key={f.from} className={f === phase && on ? 'border-l-4 border-accent pl-3' : 'pl-4'}><b>Tuần {f.from}–{f.to}: {f.title}</b><p className="text-sm text-ink2">{f.note}</p></li>)}</ol></Card>}
     {p.days.map(d => <Card key={d.id}><H2 right={<Btn disabled={!d.items.length} onClick={() => { const w = workoutFromDay(p, d, ctx); if (!w.entries.length) return toast('Không có bài nào tập được với dụng cụ của phòng gym này.'); void startWorkout(w, nav) }}>Tập buổi này</Btn>}>{d.name}</H2>
-      {d.items.length ? <ul className="divide-y divide-line">{d.items.map((i, k) => { const ex = getEx(i.exerciseId), ok = available(ex, gym), sub = ok ? null : substitutes(ex, gym, d.items.map(x => x.exerciseId), 1)[0]; return <li key={i.id} className={i.supersetId ? 'border-l-4 border-l-accent pl-2' : ''}><Link to={`/bai-tap/${ex.id}`} className="flex min-h-16 items-center gap-3 py-2"><Thumb ex={ex} /><span className="flex-1">{ex.name}{i.supersetId && d.items[k - 1]?.supersetId !== i.supersetId && <span className="block text-sm text-ink2">Superset</span>}{!ok && <span className="block text-sm text-bad">Thiếu dụng cụ. {sub ? `Sẽ thay bằng ${sub.name}.` : 'Sẽ bỏ qua.'}</span>}</span><span className="text-right"><span className="num block text-lg">{itemSets(p, i, on ? week : 1)} × {targetText(targetUnit(ex), i.repMin, i.repMax)}</span>{i.restSec > 0 && <span className="text-sm text-ink2">nghỉ {secs(i.restSec)}</span>}</span></Link></li> })}</ul> : <p className="text-ink2">Chưa có bài tập.</p>}</Card>)}
+      {d.items.length ? <ul className="divide-y divide-line">{fitDay(d, gym, settings.goal).map((x, k) => { const i = d.items[k], ex = getEx(i.exerciseId), ok = !x.from, sub = x.ex; return <li key={i.id} className={i.supersetId ? 'border-l-4 border-l-accent pl-2' : ''}><Link to={`/bai-tap/${ex.id}`} className="flex min-h-16 items-center gap-3 py-2"><Thumb ex={ex} /><span className="flex-1">{ex.name}{i.supersetId && d.items[k - 1]?.supersetId !== i.supersetId && <span className="block text-sm text-ink2">Superset</span>}{!ok && <span className="block text-sm text-bad">Thiếu dụng cụ. {sub ? `Sẽ thay bằng ${sub.name}.` : 'Sẽ bỏ qua.'}</span>}</span><span className="text-right"><span className="num block text-lg">{itemSets(p, i, on ? week : 1)} × {targetText(targetUnit(ex), i.repMin, i.repMax)}</span>{i.restSec > 0 && <span className="text-sm text-ink2">nghỉ {secs(i.restSec)}</span>}</span></Link></li> })}</ul> : <p className="text-ink2">Chưa có bài tập.</p>}</Card>)}
     {orig && JSON.stringify(orig.days) !== JSON.stringify(p.days) && <Btn className="w-full" onClick={() => setAsk('reset')}>Khôi phục bản gốc</Btn>}
     {!p.builtin && <Btn v="danger" className="w-full" onClick={() => setAsk('del')}><Trash2 size={18} />Xóa giáo án</Btn>}
     <Confirm open={ask === 'reset'} title="Khôi phục bản gốc?" body="Các thay đổi của bạn trong giáo án này sẽ mất. Lịch sử tập giữ nguyên." ok="Khôi phục" onClose={() => setAsk(null)} onOk={() => void db.programs.put(orig!)} />

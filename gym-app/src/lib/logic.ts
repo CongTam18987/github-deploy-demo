@@ -1,4 +1,4 @@
-import type { Exercise, Goal, Gym, Program, ProgramDay, ProgramItem, RecoveryOverride, Settings, WEntry, WSet, Workout } from '../types'
+import type { Difficulty, Exercise, Goal, Gym, Program, ProgramDay, ProgramItem, RecoveryOverride, Settings, WEntry, WSet, Workout } from '../types'
 import { LOWER, MUSCLE_TO_V, VGROUP_IDS, type VGroup } from './labels'
 import { allExercises, available, COMMON, getEx } from './data'
 
@@ -341,20 +341,38 @@ export function withPrep(entries: WEntry[], c: Ctx): WEntry[] {
 export function newWorkout(name: string, entries: WEntry[], c: Ctx, p?: Program, day?: ProgramDay): Workout {
   return { id: uid(), name, startedAt: Date.now(), finishedAt: null, status: 'active', programId: p?.id ?? null, dayId: day?.id ?? null, gymId: c.gym.id, deload: !!c.deload, entries: c.settings.autoWarmup && entries.length ? withPrep(entries, c) : entries, restEndsAt: null, restTotal: 0, note: '' }
 }
+/** Buổi tập sau khi khớp với dụng cụ của phòng gym: bài thiếu dụng cụ được thay bằng bài tương tự, `ex` là null khi không có bài nào thay được. */
+export function fitDay(day: ProgramDay, gym: Gym, goal: Goal): { it: ProgramItem; ex: Exercise | null; from?: Exercise }[] {
+  const used = day.items.map(i => i.exerciseId)
+  return day.items.map(it => {
+    const own = getEx(it.exerciseId); if (available(own, gym)) return { it, ex: own }
+    const ex = substitutes(own, gym, used, 1)[0]; if (!ex) return { it, ex: null, from: own }
+    used.push(ex.id)
+    return { it: targetUnit(own) === targetUnit(ex) ? it : { ...it, ...defaultTarget(ex, goal), sets: it.sets }, ex, from: own }
+  })
+}
+/** Bao nhiêu bài trong giáo án tập được ngay với dụng cụ hiện có */
+export function programFit(p: Program, gym: Gym) { const all = p.days.flatMap(d => d.items); return { ok: all.filter(i => available(getEx(i.exerciseId), gym)).length, total: all.length } }
+/** Số lần và giờ nghỉ của giáo án có sẵn theo mục tiêu. Tăng cơ dùng số gốc; người mới không bị chuyển sang tạ nặng ít lần. */
+function goalTarget(p: Program, it: ProgramItem, goal: Goal, level: Difficulty): ProgramItem {
+  if (goal === 'muscle' || p.id === 'beginner-8w' || (goal === 'strength' && level === 1)) return it
+  const { repMin, repMax, restSec } = defaultTarget(getEx(it.exerciseId), goal); return { ...it, repMin, repMax, restSec }
+}
+/** Chỉnh giáo án có sẵn theo mục tiêu. Bài người dùng đã tự sửa số lần hoặc giờ nghỉ thì giữ nguyên. */
+export function retarget(p: Program, orig: Program, goal: Goal, level: Difficulty): Program {
+  const src = new Map(orig.days.flatMap(d => d.items).map(i => [i.id, i])), same = (a: ProgramItem, b: ProgramItem) => a.repMin === b.repMin && a.repMax === b.repMax && a.restSec === b.restSec
+  return { ...p, days: p.days.map(d => ({ ...d, items: d.items.map(i => {
+    const o = src.get(i.id); if (!o || o.exerciseId !== i.exerciseId || !(['muscle', 'strength', 'fatloss', 'health'] as Goal[]).some(g => same(i, goalTarget(orig, o, g, 2)))) return i
+    const { repMin, repMax, restSec } = goalTarget(orig, o, goal, level); return { ...i, repMin, repMax, restSec }
+  }) })) }
+}
 export function workoutFromDay(p: Program, day: ProgramDay, ctx: Ctx): Workout {
   const c = { ...ctx, deload: (ctx.settings.deloadUntil ?? 0) > Date.now() }
-  const week = programWeek(p, c.history), used = day.items.map(i => i.exerciseId)
-  const entries: WEntry[] = []
-  for (const it of day.items) {
-    let ex = getEx(it.exerciseId), from: string | undefined
-    if (!available(ex, c.gym)) {
-      const s = substitutes(ex, c.gym, used, 1)[0]; if (!s) continue
-      from = ex.id; ex = s; used.push(s.id)
-    }
-    const same = !from || targetUnit(getEx(from)) === targetUnit(ex)
-    const t = same ? it : { ...it, ...defaultTarget(ex, c.settings.goal) }
-    const e = buildEntry(ex, { sets: itemSets(p, it, week), repMin: t.repMin, repMax: t.repMax, restSec: it.restSec, supersetId: it.supersetId, itemId: it.id }, c)
-    entries.push(from ? { ...e, replacedFrom: from } : e)
+  const week = programWeek(p, c.history), entries: WEntry[] = []
+  for (const { it, ex, from } of fitDay(day, c.gym, c.settings.goal)) {
+    if (!ex) continue
+    const e = buildEntry(ex, { sets: itemSets(p, it, week), repMin: it.repMin, repMax: it.repMax, restSec: it.restSec, supersetId: it.supersetId, itemId: it.id }, c)
+    entries.push(from ? { ...e, replacedFrom: from.id } : e)
   }
   return newWorkout(day.name, entries, c, p, day)
 }
@@ -394,6 +412,7 @@ export function quickWorkout(minutes: number, focus: Focus, c: Ctx, overrides: R
 export function recommendProgram(s: Pick<Settings, 'level' | 'daysPerWeek'>, gym: Gym): { id: string; reason: string } {
   const weights = ['barbell', 'dumbbell', 'smith', 'cable', 'leg_press', 'chest_press'].some(e => gym.equipment.includes(e))
   if (!weights) return { id: 'home-3', reason: 'Hồ sơ hiện tại chưa có tạ hoặc máy, nên bắt đầu với bài dùng trọng lượng cơ thể.' }
+  if (!gym.equipment.some(e => ['barbell', 'smith', 'cable', 'leg_press', 'chest_press'].includes(e))) return { id: 'dumbbell-3', reason: 'Bạn có tạ đơn nhưng không có tạ đòn hay máy: giáo án này chỉ dùng tạ đơn, ghế và sàn.' }
   const machines = ['leg_press', 'chest_press', 'lat_pulldown', 'seated_row'].filter(e => gym.equipment.includes(e)).length >= 3
   if (s.level === 1) return machines ? { id: 'beginner-8w', reason: 'Bạn mới tập: bắt đầu trên máy, số hiệp tăng dần trong 8 tuần.' } : { id: 'full-body-3', reason: 'Bạn mới tập: toàn thân 3 buổi giúp lặp lại mỗi động tác nhiều lần để quen kỹ thuật.' }
   if (s.daysPerWeek >= 6) return { id: 'ppl-6', reason: 'Bạn có thể tập 6 buổi: Push/Pull/Legs chia đều khối lượng, mỗi nhóm cơ 2 lần mỗi tuần.' }

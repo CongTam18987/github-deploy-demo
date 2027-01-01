@@ -45,6 +45,7 @@ function Gear({ p, hand, hand2, front }: { p: Prop; hand: Pt; hand2: Pt; front?:
     case 'rope': return <path d={`M${hand[0]} ${hand[1]} C${hand[0] + 24} ${a[0]} ${hand2[0] - 24} ${a[0]} ${hand2[0]} ${hand2[1]}`} fill="none" stroke="var(--accent)" strokeWidth="3" />
     case 'bikeM': return <g>{line(62, 86, 84, 86, 7)}{line(73, 86, 92, 126, 5)}{line(92, 126, 136, 126, 5)}{line(136, 126, 128, 66, 5)}{line(120, 64, 132, 68, 5)}{line(60, 148, 160, 148, 5)}{line(92, 126, 78, 148, 5)}{line(138, 126, 146, 148, 5)}<circle cx="140" cy="126" r="15" fill="none" stroke={g} strokeWidth="4" /><circle cx="98" cy="126" r="13" fill="none" stroke={g} strokeWidth="2" /></g>
     case 'ellipM': return <g>{line(36, 149, 168, 149, 5)}{line(156, 148, 146, 20, 6)}<ellipse cx="92" cy="137" rx="30" ry="9" fill="none" stroke={g} strokeWidth="2" />{line(hand[0], hand[1], 150, 120, 4)}{line(hand2[0], hand2[1], 150, 120, 3)}</g>
+    case 'barb':
     case 'bar': return <Plate x={x} y={y} />
     case 'db': return <g fill="var(--accent)" stroke="var(--fig)" strokeWidth="1.5"><rect x={hand[0] - 12} y={hand[1] - 5.5} width="8" height="11" rx="2" /><rect x={hand[0] + 4} y={hand[1] - 5.5} width="8" height="11" rx="2" /><rect x={hand[0] - 4} y={hand[1] - 2} width="8" height="4" /></g>
     case 'dbv': return <g fill="var(--accent)" stroke="var(--fig)" strokeWidth="1.5"><rect x={hand[0] - 5.5} y={hand[1] - 12} width="11" height="8" rx="2" /><rect x={hand[0] - 5.5} y={hand[1] + 4} width="11" height="8" rx="2" /><rect x={hand[0] - 2} y={hand[1] - 4} width="4" height="8" /></g>
@@ -70,7 +71,7 @@ function Gear({ p, hand, hand2, front }: { p: Prop; hand: Pt; hand2: Pt; front?:
     default: return null
   }
 }
-const BEHIND = new Set(['bench', 'incline', 'seat', 'box', 'pad', 'pulleys', 'pullbar', 'topbar', 'stool', 'rail', 'topbarS', 'shoulderpad', 'sled', 'ln', 'ball', 'leverF', 'bikeM', 'ellipM', 'bandH', 'band', 'lever'])
+const BEHIND = new Set(['bench', 'incline', 'seat', 'box', 'pad', 'pulleys', 'pullbar', 'topbar', 'stool', 'rail', 'topbarS', 'shoulderpad', 'sled', 'ln', 'ball', 'leverF', 'bikeM', 'ellipM', 'bandH', 'band', 'lever', 'barb'])
 
 // ---------- Từ tư thế thô sang khớp thật, rồi nội suy giữa hai tư thế ----------
 interface Limb3 { o: Pt; mid: Pt; end: Pt }
@@ -129,7 +130,7 @@ function blendProps(A: Body, B: Body, N: Body, k: number): Prop[] {
     if (!a.length && !b.length) return pa
     if (pa[0] === 'bar') { if (!a.length) a.push(...ja[0]); if (!b.length) b.push(...jb[0]) }
     const o = a.map((x, n) => mix(x, b[n] ?? x, k))
-    if (['bar', 'handle', 'roller', 'sled', 'dbat', 'shoulderpad'].includes(pa[0] as string)) { const q = point([a[0], a[1]], [b[0], b[1]], 30); o[0] = q[0]; o[1] = q[1] }
+    if (['bar', 'barb', 'handle', 'roller', 'sled', 'dbat', 'shoulderpad'].includes(pa[0] as string)) { const q = point([a[0], a[1]], [b[0], b[1]], 30); o[0] = q[0]; o[1] = q[1] }
     if (pa[0] === 'ln') { const q = point([a[0], a[1]], [b[0], b[1]], 6), r = point([a[2], a[3]], [b[2], b[3]], 6); o[0] = q[0]; o[1] = q[1]; o[2] = r[0]; o[3] = r[1] }
     return [pa[0], ...o]
   })
@@ -184,7 +185,7 @@ const P = poses as unknown as Record<string, Pose[]>
 export const frames = (id: string) => P[id]?.length ?? 0
 /** at: vị trí trên chuỗi tư thế, ví dụ 0 là tư thế đầu, 0.5 là giữa tư thế đầu và tư thế hai */
 function bodyAt(id: string, at: number) { const q = P[id], i = Math.min(q.length - 2, Math.max(0, Math.floor(at))); return blend(q[i], q[i + 1], at - i) }
-export const PoseSVG = ({ id, i, ms, label, className = '', body }: { id: string; i: number; ms: Muscle[]; label: string; className?: string; body?: Body }) => <svg viewBox="0 -20 200 176" {...(label ? { role: 'img', 'aria-label': label } : { 'aria-hidden': true })} className={className}><Figure b={body ?? bodyAt(id, i)} ms={ms} /></svg>
+export const PoseSVG = ({ id, i, ms, label, className = '', body }: { id: string; i: number; ms: Muscle[]; label: string; className?: string; body?: Body }) => <svg viewBox="0 -20 200 176" {...(label ? { role: 'img', 'aria-label': label } : { 'aria-hidden': true })} className={className}>{P[id][0].top ? <g transform="rotate(-90 100 68)"><Figure b={body ?? bodyAt(id, i)} ms={ms} /></g> : <Figure b={body ?? bodyAt(id, i)} ms={ms} />}</svg>
 
 /** Nhịp chạy theo loại bài: cardio và bài đi bộ chạy liên tục, giãn cơ giữ lâu ở cuối tầm. */
 function pace(ex: Exercise, n: number) {
@@ -215,4 +216,6 @@ export function Illustration({ ex }: { ex: Exercise }) {
     <div className="flex items-center justify-between gap-2"><p className="text-sm text-ink2">{q[0].top ? 'Nhìn từ trên xuống. ' : ''}Đỏ: cơ chính. Hình minh họa đơn giản, làm theo phần hướng dẫn bên dưới.</p><button type="button" className="inline-flex min-h-12 shrink-0 items-center gap-2 rounded-xl bg-surface2 px-4 font-medium" onClick={() => setRun(!run)}>{run ? <><Pause size={18} />Dừng</> : <><Play size={18} />Chạy</>}</button></div>
   </div>
 }
+/** Bài có hình chuyển động; bài tự tạo thì không */
+export const hasPose = (id: string) => !!P[id]
 export const Thumb = ({ ex }: { ex: Exercise }) => <span className="block size-14 shrink-0 overflow-hidden rounded-lg bg-surface2" aria-hidden="true">{P[ex.id] ? <PoseSVG id={ex.id} i={1} ms={ex.primary} label="" className="size-full" /> : <BodyMap primary={ex.primary} secondary={ex.secondary} sides={['traps', 'lats', 'mid_back', 'lower_back', 'delt_rear', 'rotator_cuff', 'triceps', 'glutes', 'hamstrings', 'calves'].includes(ex.primary[0]) ? ['back'] : ['front']} className="h-full py-0.5" />}</span>

@@ -38,9 +38,14 @@ export function search(list: Exercise[], q: string) {
   const words = norm(q).split(' ').filter(Boolean)
   if (!words.length) return list
   const nq = words.join(' ')
-  const score = (e: Exercise) => { const n = norm(e.name), en = norm(e.nameEn); return n === nq || en === nq ? 0 : n.startsWith(nq) || en.startsWith(nq) ? 1 : n.includes(nq) || en.includes(nq) ? 2 : 3 }
+  const score = (e: Exercise) => { const r = MAIN.indexOf(e.id), m = match(e); return m < 3 && r >= 0 ? (m === 0 ? -1 : r / 100) : m + (COMMON.has(e.id) ? 1 : 1.5) }
+  const match = (e: Exercise) => { const n = norm(e.name), en = norm(e.nameEn); return n === nq || en === nq ? 0 : n.startsWith(nq) || en.startsWith(nq) ? 1 : n.includes(nq) || en.includes(nq) ? 2 : 3 }
   return list.filter(e => { const h = searchText(e); return words.every(w => h.includes(w)) }).sort((a, b) => score(a) - score(b))
 }
 
+/** Bài gốc của từng kiểu động tác: gõ "squat" thì gánh tạ đòn sau phải đứng đầu, không phải một biến thể. */
+const MAIN = ['back-squat', 'deadlift', 'bench-press', 'overhead-press', 'pull-up', 'lat-pulldown', 'barbell-row', 'push-up', 'hip-thrust', 'leg-press', 'walking-lunge', 'barbell-curl', 'lateral-raise', 'parallel-bar-dip', 'plank']
 /** Bài phổ biến, được ưu tiên khi tạo buổi tập nhanh */
 export const COMMON = new Set('bench-press dumbbell-bench-press incline-bench-press incline-dumbbell-press machine-chest-press cable-crossover push-up knee-push-up incline-push-up parallel-bar-dip bench-dip lat-pulldown pull-up barbell-row seated-cable-row dumbbell-row dumbbell-bent-over-row deadlift romanian-deadlift back-extension overhead-press dumbbell-shoulder-press lateral-raise front-raise face-pull barbell-curl dumbbell-curl hammer-curl triceps-pushdown overhead-dumbbell-extension skull-crusher back-squat front-squat goblet-squat bodyweight-squat leg-press leg-extension lying-leg-curl bulgarian-split-squat reverse-lunge walking-lunge step-up hip-thrust glute-bridge standing-calf-raise plank crunch hanging-knee-raise lying-leg-raise mountain-climber kettlebell-swing farmers-walk jumping-jack bird-dog dead-bug'.split(' '))
+/** Số loại dụng cụ thật, không tính mục "Không dụng cụ" */
+export const EQ_COUNT = EQUIPMENT.filter(e => e.id !== 'none').length

@@ -3,7 +3,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom'
 import { ChevronRight } from 'lucide-react'
 import type { Difficulty, Goal, Gym } from '../types'
 import { useStore } from '../lib/store'
-import { db, GYM_PRESETS, patchSettings, resetAll } from '../lib/db'
+import { db, GYM_PRESETS, patchSettings, resetAll, withLoads } from '../lib/db'
 import { allExercises, EQUIPMENT, getEx } from '../lib/data'
 import { GOALS, LEVELS } from '../lib/labels'
 import { commitImport, download, exportJSON, matchName, parseBackup, parseImport, restoreJSON, toCSV, type Backup, type ParsedImport } from '../lib/backup'
@@ -49,7 +49,7 @@ export function GymEditor() {
   return <Page title={g.name} back="/cai-dat">{g.id === gym.id ? <Tag tone="accent">Đang dùng</Tag> : <Btn v="primary" className="w-full" onClick={() => patchSettings({ activeGymId: g.id }).then(() => toast(`Đang dùng ${g.name}.`))}>Dùng phòng gym này</Btn>}<p className="text-sm text-ink2">Tập được {ok}/{allExercises().length} bài. Thay đổi được lưu ngay.</p>
     <Card className="space-y-3"><Field label="Tên"><input className="field" value={name ?? g.name} maxLength={40} onChange={e => { setName(e.target.value); if (e.target.value.trim()) void up({ name: e.target.value.trim() }) }} onBlur={() => setName(null)} /></Field><Field label="Điền nhanh theo mẫu" hint="Ghi đè dụng cụ và mức tạ bên dưới"><select className="field" value="" onChange={e => { const p = GYM_PRESETS.find(x => x.key === e.target.value); if (p) void up(p.gym) }}><option value="">Chọn mẫu</option>{GYM_PRESETS.map(p => <option key={p.key} value={p.key}>{p.name}</option>)}</select></Field></Card>
     <Card className="space-y-4"><H2>Mức tạ có sẵn</H2><p className="text-sm text-ink2">App chỉ gợi ý mức tạ lắp được từ đây.</p><Btn className="w-full" onClick={() => up(STD[unit]()).then(() => toast(`Đã điền mức tạ ${unit} thông dụng.`))}>Điền mức tạ {unit} thông dụng</Btn>{has('barbell') && <Stepper label="Thanh đòn" unit={unit} value={toUnit(g.barKg, unit)} step={unit === 'lb' ? 5 : 2.5} max={60} onChange={v => up({ barKg: fromUnit(v, unit) })} />}{has('barbell', 'ez_bar', 'trap_bar', 'smith', 'plates') && <Weights key={'p' + unit} label="Bánh tạ" kg={g.plates} onChange={v => up({ plates: v })} />}{has('dumbbell') && <Weights key={'d' + unit} label="Tạ đơn" kg={g.dumbbells} onChange={v => up({ dumbbells: v })} />}{has('kettlebell') && <Weights key={'k' + unit} label="Kettlebell" kg={g.kettlebells} onChange={v => up({ kettlebells: v })} />}<Stepper label="Bước tạ của máy và cáp" unit={unit} value={toUnit(g.stackStep, unit)} step={unit === 'lb' ? 5 : 0.5} min={0.5} max={50} onChange={v => v > 0 && up({ stackStep: fromUnit(v, unit) })} /></Card>
-    <Card><H2>Dụng cụ</H2><EquipmentPicker value={g.equipment} onChange={v => up({ equipment: v })} /></Card>
+    <Card><H2>Dụng cụ</H2><EquipmentPicker value={g.equipment} onChange={v => up(withLoads({ ...g, equipment: v }))} /></Card>
     <Btn v="danger" className="w-full" disabled={gyms.length < 2} onClick={() => setDel(true)}>Xóa phòng gym</Btn><Confirm open={del} danger title="Xóa phòng gym?" body={`"${g.name}" sẽ bị xóa. Lịch sử tập giữ nguyên.`} ok="Xóa" onClose={() => setDel(false)} onOk={async () => { const o = gyms.find(x => x.id !== g.id)!; nav('/cai-dat', { replace: true }); if (g.id === gym.id) await patchSettings({ activeGymId: o.id }); await db.gyms.delete(g.id) }} />
   </Page>
 }

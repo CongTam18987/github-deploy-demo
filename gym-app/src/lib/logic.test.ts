@@ -136,4 +136,11 @@ describe('sao lưu và CSV', () => {
     const r = await commitImport(p, Object.fromEntries(p.names.map(n => [n, matchName(n)]))); expect(r).toEqual({ added: 1, dup: 0, created: 0 })
   })
   it('bảng tên Strong/Hevy chỉ trỏ tới bài có thật', () => { for (const n of ['Squat (Barbell)', 'Lat Pulldown (Cable)', 'Leg Press', 'Lateral Raise (Dumbbell)', 'Farmer’s Walk', 'Running (Treadmill)']) expect(getEx(matchName(n)!).name).not.toBe('Bài đã xóa') })
+  it('giáo án khớp dụng cụ và mục tiêu (UAT 1, 2)', () => {
+    expect(L.recommendProgram({ level: 1, daysPerWeek: 3 }, gym('dumbbell')).id).toBe('dumbbell-3')
+    const o = PROGRAMS.find(p => p.id === 'dumbbell-3')!; expect(L.programFit(o, gym('dumbbell'))).toEqual({ ok: 19, total: 19 })
+    for (const goal of ['muscle', 'strength', 'fatloss', 'health'] as const) for (const p of PROGRAMS) { const n = L.retarget(p, p, goal, 2); expect(L.retarget(n, p, 'muscle', 2), p.id).toEqual(p) }
+    const cut = L.retarget(o, o, 'fatloss', 1).days[0].items[0]; expect([cut.repMin, cut.repMax]).toEqual([10, 15])
+    const own = structuredClone(o); own.days[0].items[0].repMin = 5; expect(L.retarget(own, o, 'fatloss', 1).days[0].items[0]).toEqual(own.days[0].items[0])
+  })
 })

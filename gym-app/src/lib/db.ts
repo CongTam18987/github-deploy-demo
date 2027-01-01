@@ -1,3 +1,4 @@
+import { retarget } from './logic'
 import Dexie, { type Table } from 'dexie'
 import type { BodyLog, ExNote, Exercise, Gym, Program, RecoveryOverride, Settings, Workout } from '../types'
 import { EQUIPMENT, PROGRAMS } from './data'
@@ -36,9 +37,20 @@ export async function seed() {
     if (!(await db.settings.get('app'))) await db.settings.put(DEFAULT_SETTINGS)
     if (!(await db.gyms.count())) await db.gyms.put({ id: 'gym-default', name: GYM_PRESETS[0].name, ...GYM_PRESETS[0].gym })
     for (const p of PROGRAMS) if (!(await db.programs.get(p.id))) await db.programs.put(p)
+    await syncPrograms()
   })
 }
-export const patchSettings = (p: Partial<Settings>) => db.settings.update('app', p)
+/** Số lần và giờ nghỉ của giáo án có sẵn đi theo mục tiêu đang chọn */
+async function syncPrograms() {
+  const s = await db.settings.get('app'); if (!s) return
+  for (const o of PROGRAMS) { const p = await db.programs.get(o.id); if (!p) continue; const n = retarget(p, o, s.goal, s.level); if (JSON.stringify(n) !== JSON.stringify(p)) await db.programs.put(n) }
+}
+export const patchSettings = (p: Partial<Settings>) => db.transaction('rw', db.settings, db.programs, async () => { await db.settings.update('app', p); if (p.goal || p.level) await syncPrograms() })
+/** Thêm dụng cụ mà chưa có mức tạ nào thì điền bộ thông dụng, nếu không app không gợi ý được mức tạ. */
+export function withLoads<T extends Omit<Gym, 'id' | 'name'>>(g: T): T {
+  const f = GYM_PRESETS[0].gym, has = (...x: string[]) => x.some(e => g.equipment.includes(e))
+  return { ...g, dumbbells: has('dumbbell') && !g.dumbbells.length ? GYM_PRESETS[2].gym.dumbbells : g.dumbbells, kettlebells: has('kettlebell') && !g.kettlebells.length ? f.kettlebells : g.kettlebells, plates: has('barbell', 'ez_bar', 'trap_bar', 'smith', 'plates') && !g.plates.length ? f.plates : g.plates }
+}
 /** Mọi thay đổi trong buổi tập ghi thẳng vào IndexedDB, nên thoát app giữa chừng không mất. */
 export const mutateWorkout = (id: string, fn: (w: Workout) => void) => db.transaction('rw', db.workouts, async () => {
   const w = await db.workouts.get(id); if (!w) return

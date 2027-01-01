@@ -32,7 +32,7 @@ npm run e2e         # trình duyệt thật, khổ 375px; cần build trước, 
 | Đường dẫn | Nội dung |
 | --- | --- |
 | `src/data/exercises/*.json` | 298 bài tập, mỗi nhóm một tệp |
-| `src/data/equipment.json`, `programs.json` | 44 dụng cụ, 5 giáo án |
+| `src/data/equipment.json`, `programs.json` | 44 mục dụng cụ (43 loại và "Không dụng cụ"), 6 giáo án |
 | `scripts/poses.mjs` | Nguồn của hình chuyển động. Sửa ở đây rồi chạy `npm run poses` để tạo lại `poses.json` |
 | `src/components/PoseFigure.tsx` | Vẽ và chuyển động hình minh họa bằng SVG |
 | `src/lib/logic.ts` | Mọi công thức, không phụ thuộc giao diện |

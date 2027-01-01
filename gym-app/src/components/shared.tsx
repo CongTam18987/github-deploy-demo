@@ -5,18 +5,21 @@ import type { Exercise, Group } from '../types'
 import { useStore } from '../lib/store'
 import { allExercises, available, EQ, EQUIPMENT, getEx, search } from '../lib/data'
 import { DIFF, GROUPS, VGROUPS, type VGroup } from '../lib/labels'
+import { db } from '../lib/db'
 import { toggleFav } from '../lib/actions'
-import { Btn, Chip, Empty, IconBtn, Sheet, Tag, Toggle } from './ui'
+import { Btn, Chip, Empty, IconBtn, Sheet, Tag, toast, Toggle } from './ui'
 import { PoseSVG, Thumb } from './PoseFigure'
 import { calcPlates, toUnit, volumeLevel } from '../lib/logic'
 import { vn } from '../lib/format'
 
 const visuals = import.meta.glob<string>('../assets/visuals/*.webp', { eager: true, import: 'default', query: '?url' })
+/** Bản mờ rất nhỏ của ảnh chào, hiện ngay trong lúc ảnh thật đang tải */
+const BLUR = 'data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAABwBgCdASoYACsAPulgp02pJaOiNVgIASAdCWUAzrAWbO0zWK8X8pJasRXUrUOryUAJMgltWkVQyBjojAAA/vQm0WOtOkmdOweA5JxGSCuWNMLI7D5AY6hJsPUifOx+EgFk/X9YAG3IKX2oUje0J0UQycc/FiyttN/jvbIItu94PRZho8Ek3V53m2n/BJNt225QEd1orukVuExiTJQmGpjyHvGxPxDn3qGNlfv2r1t6B11xs+rMrgnEe0AAAA=='
 /** Ảnh key visual trong src/assets/visuals; giáo án tự tạo dùng hình vẽ của app. */
 export function Cover({ name = 'custom', className = '', children }: { name?: string; className?: string; children?: ReactNode }) {
   const url = visuals[`../assets/visuals/${name}.webp`]
   return <div data-theme="dark" className={`relative isolate overflow-hidden bg-[#14181f] text-[#f1f3f5] ${className}`}>
-    {url ? <><img src={url} alt="" className={`absolute inset-0 -z-10 size-full object-cover ${name === 'welcome' ? 'object-top' : 'object-right'}`} />{name !== 'welcome' && <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#101318] via-[#101318]/85 via-55% to-[#101318]/5" />}</>
+    {url ? <><img src={url} alt="" fetchPriority={name === 'welcome' ? 'high' : undefined} style={name === 'welcome' ? { background: `center top / cover url(${BLUR})` } : undefined} className={`absolute inset-0 -z-10 size-full object-cover ${name === 'welcome' ? 'object-top' : 'object-right'}`} />{name !== 'welcome' && <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#101318] via-[#101318]/85 via-55% to-[#101318]/5" />}</>
       : <><div className="absolute -right-16 -z-10 h-full w-3/5 -skew-x-12 bg-[#272e39]" /><PoseSVG id="overhead-press" i={1} ms={getEx('overhead-press').primary} label="" className="absolute -right-3 bottom-0 -z-10 h-[92%]" /></>}
     {children}
   </div>
@@ -26,7 +29,7 @@ export function ExRow({ ex, right, onClick, sub }: { ex: Exercise; right?: React
   const c = 'flex min-h-16 min-w-0 flex-1 items-center gap-3 py-2 text-left active:opacity-70'
   return <div className="flex items-center">{onClick ? <button type="button" className={c} onClick={onClick}>{body}</button> : <Link className={c} to={`/bai-tap/${ex.id}`}>{body}</Link>}{right}</div>
 }
-export function FavBtn({ id }: { id: string }) { const on = useStore().favs.has(id); return <IconBtn label={on ? 'Bỏ yêu thích' : 'Lưu yêu thích'} aria-pressed={on} onClick={() => toggleFav(id)}><Star className={on ? 'fill-accent text-link' : 'text-ink2'} /></IconBtn> }
+export function FavBtn({ id }: { id: string }) { const on = useStore().favs.has(id); return <IconBtn label={on ? 'Bỏ yêu thích' : 'Lưu yêu thích'} aria-pressed={on} onClick={() => { void toggleFav(id); if (on) toast(`Đã bỏ ${getEx(id).name} khỏi yêu thích.`, { label: 'Hoàn tác', fn: () => void db.favorites.put({ exerciseId: id }) }) }}><Star className={on ? 'fill-accent text-link' : 'text-ink2'} /></IconBtn> }
 export const SearchBox = ({ value, onChange }: { value: string; onChange: (v: string) => void }) => <div className="relative"><Search className="pointer-events-none absolute left-3 top-3 text-ink2" /><input className="field !px-11" type="text" enterKeyHint="search" aria-label="Tìm bài tập" placeholder="Ví dụ: day nguc, squat" value={value} onChange={e => onChange(e.target.value)} />{value && <IconBtn label="Xóa từ khóa" className="absolute right-0 top-0" onClick={() => onChange('')}><X /></IconBtn>}</div>
 export function Picker({ open, onClose, onPick, title = 'Chọn bài tập' }: { open: boolean; onClose: () => void; onPick: (e: Exercise) => void; title?: string }) {
   const { gym, customCount } = useStore(), [q, setQ] = useState(''), [g, setG] = useState<Group | ''>(''), [only, setOnly] = useState(true), [n, setN] = useState(30)

@@ -16,12 +16,13 @@ export function Chip({ on, children, ...p }: ButtonHTMLAttributes<HTMLButtonElem
   return <button type="button" aria-pressed={!!on} {...p} className={`min-h-12 shrink-0 rounded-full border px-4 text-sm font-medium ${on ? 'border-ink bg-ink text-bg' : 'border-edge bg-surface text-ink'}`}>{children}</button>
 }
 export const Tag = ({ children, tone = '' }: { children: ReactNode; tone?: 'good' | 'bad' | 'accent' | '' }) => <span className={`inline-block rounded-md px-2 py-0.5 text-sm font-medium ${tone === 'good' ? 'bg-goodbg text-good' : tone === 'bad' ? 'bg-badbg text-bad' : tone === 'accent' ? 'bg-accent text-onaccent' : 'bg-surface2 text-ink'}`}>{children}</span>
-export function Page({ title, back, right, children }: { title: string; back?: boolean | string; right?: ReactNode; children: ReactNode }) {
+/** `home`: trang danh sách để quay về khi mở thẳng bằng link, lúc chưa có trang trước trong app */
+export function Page({ title, back, home = '/', right, children }: { title: string; home?: string; back?: boolean | string; right?: ReactNode; children: ReactNode }) {
   const nav = useNavigate()
   useEffect(() => { document.title = `${title} · Sổ Tập` }, [title])
   return <main className="mx-auto w-full max-w-2xl px-4 pb-32 pt-[env(safe-area-inset-top)]">
     <header className="flex min-h-16 items-center gap-1 py-2">
-      {back && <IconBtn label="Quay lại" className="-ml-3" onClick={() => (typeof back === 'string' ? nav(back) : window.history.state?.idx > 0 ? nav(-1) : nav('/'))}><ChevronLeft /></IconBtn>}
+      {back && <IconBtn label="Quay lại" className="-ml-3" onClick={() => (typeof back === 'string' ? nav(back) : window.history.state?.idx > 0 ? nav(-1) : nav(home, { replace: true }))}><ChevronLeft /></IconBtn>}
       <h1 className="min-w-0 flex-1 text-2xl font-bold leading-tight">{title}</h1>{right}
     </header>
     <div className="space-y-4">{children}</div>
@@ -58,7 +59,8 @@ export function Stepper({ value, onChange, step, label, min = 0, max = 9999, uni
     <NumInput label={label} value={value} step={step} max={max} onChange={v => v != null && onChange(Math.max(0, v))} className="!border-0 !bg-transparent !px-0 !text-2xl" />
     <IconBtn label={`Tăng ${label}`} disabled={value >= max} onClick={() => c(value + step)}><Plus /></IconBtn></div></div>
 }
-export const Field = ({ label, hint, children }: { label: string; hint?: string; children: ReactNode }) => <label className="block"><span className="mb-1 block text-sm font-medium">{label}</span>{children}{hint && <span className="mt-1 block text-sm text-ink2">{hint}</span>}</label>
+export const Err = ({ children }: { children?: string }) => (children ? <span role="alert" className="mt-1 block text-sm font-medium text-bad">{children}</span> : null)
+export const Field = ({ label, hint, error, children }: { label: string; hint?: string; error?: string; children: ReactNode }) => <div><label className="block"><span className="mb-1 block text-sm font-medium">{label}</span>{children}{hint && !error && <span className="mt-1 block text-sm text-ink2">{hint}</span>}</label><Err>{error}</Err></div>
 export function Toggle({ label, hint, on, onChange }: { label: string; hint?: string; on: boolean; onChange: (v: boolean) => void }) {
   return <button type="button" role="switch" aria-checked={on} onClick={() => onChange(!on)} className="flex min-h-14 w-full items-center justify-between gap-4 text-left"><span><span className="block font-medium">{label}</span>{hint && <span className="block text-sm text-ink2">{hint}</span>}</span>
     <span className={`relative h-8 w-14 shrink-0 rounded-full border-2 transition-colors ${on ? 'border-good bg-good' : 'border-edge bg-surface2'}`}><span className={`absolute top-0.5 size-6 rounded-full transition-[left] ${on ? 'left-7 bg-surface' : 'left-0.5 bg-edge'}`} /></span></button>

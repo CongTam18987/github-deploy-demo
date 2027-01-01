@@ -71,15 +71,17 @@ const add=(id,...pr)=>P[id].map(x=>({...x,props:[...x.props,...pr]}))
 const shOf=p=>{const t=(p.t??0)*Math.PI/180;return[p.hip[0]+Math.sin(t)*44,p.hip[1]-Math.cos(t)*44]}
 const r1=n=>Math.round(n*10)/10
 // tạ đòn trên lưng / trước vai / trên đầu
-const bk=(o,...pr)=>{const p={...st,...o},[x,y]=shOf(p);return s({...o,h:[r1(x-2),r1(y+2)],el:[r1(x-12),r1(y+22)]},['bar',r1(x-4),r1(y-2)],...pr)}
+// thanh tạ nằm trên cầu vai, phía sau cổ: f là hướng trước ngực, u là hướng lên theo thân
+const bk=(o,...pr)=>{const p={...st,...o},[x,y]=shOf(p),r=p.t*Math.PI/180,f=[Math.cos(r),Math.sin(r)],u=[Math.sin(r),-Math.cos(r)],at=(b,a)=>[r1(x-f[0]*b+u[0]*a),r1(y-f[1]*b+u[1]*a)];return s({...o,h:at(10,1),el:at(11,-21)},['barb',...at(12,3)],...pr)}
+P['back-squat']=[bk({t:3}),bk({...sq,t:36})]
 const rk=(o,...pr)=>{const p={...st,...o},[x,y]=shOf(p);return s({...o,h:[r1(x+12),r1(y-1)],el:[r1(x+24),r1(y+9)]},['bar',r1(x+12),r1(y-1)],...pr)}
 const oh=(o,...pr)=>{const p={...st,...o},[x,y]=shOf(p);return s({...o,h:[r1(x+1),r1(y-40)]},['bar'],...pr)}
 const ln=(...a)=>['ln',...a],rail=x=>ln(x,-16,x,148,3),seatF={hip:108,f:[16,146],kn:[20,114]},stool=['stool',112]
-const top=(o,...pr)=>f({top:1,hip:86,f:[16,146],...o},...pr),bedF=['box',84,2,32,92]
+const top=(o,...pr)=>f({top:1,hip:86,f:[16,146],...o},...pr),bedF=['box',72,2,56,92]
 const fl={hip:[96,140],t:-90,f:[128,146]},quad={hip:[76,104],t:88,h:[120,146],f:[44,142],kn:[76,142]}
 const plank={hip:[92,112],t:65,h:[134,146],f:[28,146]}
 const walk=(o,pr,a={f:[104,146],f2:[72,143]},b={f:[72,143],f2:[104,146]})=>[s({...o,...a},...pr),s({...o,...b},...pr)]
-const csr={hip:[74,104],t:52,f:[54,146]},csb=ln(70,120,122,80,7),trx=a=>{const r=a*Math.PI/180;return{hip:[r1(50+Math.sin(r)*68),r1(146-Math.cos(r)*68)],t:a,f:[50,146]}}
+const csr={hip:[74,104],t:52,f:[54,146]},csb=[ln(84,113,125,81,8),ln(106,98,106,148,5),ln(88,148,126,148,5)],trx=a=>{const r=a*Math.PI/180;return{hip:[r1(50+Math.sin(r)*68),r1(146-Math.cos(r)*68)],t:a,f:[50,146]}}
 const back=a=>{const r=a*Math.PI/180;return{hip:[r1(120-Math.sin(r)*68),r1(146-Math.cos(r)*68)],t:-a,f:[120,146]}}
 const bentF={hip:84,tor:16,hd:[0,12],f:[14,146]}
 const plate=['bar'],stand=s({h:[92,80]}),dead=P['deadlift'][0]
@@ -93,8 +95,8 @@ Object.assign(P,{
 'pec-deck-fly':[f({...seatF,el:[38,64],h:[56,46]},stool,['leverF',56,-12]),f({...seatF,el:[20,74],h:[5,56]},stool,['leverF',56,-12])],
 'low-cable-fly':[f({h:[46,80]},['pulleys',134]),f({el:[20,56],h:[5,42]},['pulleys',134])],
 'cable-fly-mid':[f({el:[38,40],h:[62,42]},['pulleys',44]),f({el:[24,56],h:[4,52]},['pulleys',44])],
-'dumbbell-fly':[top({el:[38,48],h:[62,44]},bedF,['dbF']),top({el:[22,56],h:[13,42]},bedF,['dbF'])],
-'incline-dumbbell-fly':[top({el:[38,42],h:[60,34]},bedF,['dbF']),top({el:[22,50],h:[13,32]},bedF,['dbF'])],
+'dumbbell-fly':[top({f:[20,124],kn:[17,112],el:[38,48],h:[62,44]},bedF,['dbF']),top({f:[20,124],kn:[17,112],el:[22,56],h:[13,42]},bedF,['dbF'])],
+'incline-dumbbell-fly':[top({f:[20,124],kn:[17,112],el:[38,42],h:[60,34]},bedF,['dbF']),top({f:[20,124],kn:[17,112],el:[22,50],h:[13,32]},bedF,['dbF'])],
 'dumbbell-pullover':[s({...lie,h:[70,52]},bench,['dbv']),s({...lie,h:[24,82],el:[46,82]},bench,['dbv'])],
 'floor-press':[s({hip:[104,140],t:-90,f:[138,146],h:[64,92]},plate),s({hip:[104,140],t:-90,f:[138,146],el:[76,145],h:[72,122]},plate)],
 'decline-push-up':[s({hip:[88,104],t:82,h:[134,146],f:[34,104]},['box',16,112,34,38]),s({hip:[86,112],t:100,h:[134,146],f:[34,104]},['box',16,112,34,38])],
@@ -112,7 +114,7 @@ Object.assign(P,{
 'pendlay-row':[s({hip:[68,90],t:76,h:[112,128],f:[86,146]},plate),s({hip:[68,90],t:76,h:[100,92],f:[86,146]},plate)],
 'wide-grip-seated-row':[s({hip:[70,106],h:[118,70],f:[106,146]},['box',52,112,36,38],ln(92,62,92,148,6),ln(118,62,118,80,5),ln(118,72,160,72,3)),s({hip:[70,106],h:[88,74],f:[106,146]},['box',52,112,36,38],ln(92,62,92,148,6),ln(88,62,88,80,5),ln(88,72,160,72,3))],
 't-bar-row':[s({hip:[72,86],t:58,h:[112,110],f:[86,146]},['lever',16,146],plate),s({hip:[72,86],t:58,h:[94,86],f:[86,146]},['lever',16,146],plate)],
-'chest-supported-dumbbell-row':[s({...csr,h:[110,126]},csb,['db']),s({...csr,h:[92,96]},csb,['db'])],
+'chest-supported-dumbbell-row':[s({...csr,h:[110,126]},...csb,['db']),s({...csr,h:[92,96]},...csb,['db'])],
 'trx-row':[s({...back(42),h:[88,52]},['band',150,-18]),s({...back(28),el:[56,66],h:[80,54]},['band',150,-18])],
 'gorilla-row':[s({hip:[68,90],t:70,h:[106,122],h2:[116,122],f:[84,146]},['kb']),s({hip:[68,90],t:70,h:[88,90],h2:[116,122],f:[84,146]},['kb'])],
 'smith-row':[s({hip:[72,86],t:58,h:[104,108],f:[86,146]},rail(104),plate),s({hip:[72,86],t:58,h:[104,86],f:[86,146]},rail(104),plate)],
@@ -141,20 +143,20 @@ Object.assign(P,{
 'band-lateral-raise':[f({h:[24,80]},['bandsF',10,148]),f({h:[62,36],eb:1},['bandsF',10,148])],
 'upright-row':[f({h:[10,82]},['barF']),f({el:[40,32],h:[14,46]},['barF'])],
 'cable-upright-row':[f({h:[9,82]},['bandsF',0,146],['barF']),f({el:[40,32],h:[13,46]},['bandsF',0,146],['barF'])],
-'y-raise':[s({...csr,h:[112,126]},csb,['db']),s({...csr,h:[150,48]},csb,['db'])],
+'y-raise':[s({...csr,h:[112,126]},...csb,['db']),s({...csr,h:[150,48]},...csb,['db'])],
 'rear-delt-fly':[f({...bentF,h:[10,116]},['dbF']),f({...bentF,h:[62,66],eb:1},['dbF'])],
 'reverse-pec-deck':[f({...seatF,el:[24,74],h:[8,60]},stool,['leverF',56,-12]),f({...seatF,h:[63,62],eb:1},stool,['leverF',56,-12])],
 'cable-rear-delt-fly':[f({el:[22,46],h:[4,34]},['pulleys',30]),f({h:[62,36],eb:1},['pulleys',30])],
 'incline-rear-delt-fly':[f({...bentF,h:[10,116]},['box',86,76,28,72],['dbF']),f({...bentF,h:[62,66],eb:1},['box',86,76,28,72],['dbF'])],
 'band-pull-apart':[f({el:[22,44],h:[12,38]},['bandH']),f({h:[63,36],eb:1},['bandH'])],
-'rear-delt-row':[s({...csr,h:[110,126]},csb,['db']),s({...csr,el:[90,64],h:[92,88]},csb,['db'])],
+'rear-delt-row':[s({...csr,h:[110,126]},...csb,['db']),s({...csr,el:[90,64],h:[92,88]},...csb,['db'])],
 // Tay trước
 'incline-dumbbell-curl':[s({hip:[108,108],t:-48,f:[142,146],h:[78,128]},inc,['db']),s({hip:[108,108],t:-48,f:[142,146],el:[78,103],h:[96,86]},inc,['db'])],
 'concentration-curl':[s({hip:[68,104],t:36,f:[110,146],el:[100,94],h:[104,120]},['box',46,110,38,40],['db']),s({hip:[68,104],t:36,f:[110,146],el:[100,94],h:[118,76]},['box',46,110,38,40],['db'])],
 'preacher-curl':[s({hip:[68,104],t:12,f:[104,146],el:[96,80],h:[116,96]},['box',48,110,36,40],ln(90,82,120,108,7),ln(106,98,106,148),plate),s({hip:[68,104],t:12,f:[104,146],el:[96,80],h:[104,56]},['box',48,110,36,40],ln(90,82,120,108,7),ln(106,98,106,148),plate)],
 'cable-curl':add('hammer-curl').map(x=>({...x,props:[['cable',156,140]]})),
 'high-cable-curl':[f({h:[64,28],eb:1},['pulleys',12]),f({el:[39,30],h:[28,8]},['pulleys',12])],
-'spider-curl':[s({...csr,h:[111,126]},csb,plate),s({...csr,el:[110,102],h:[130,86]},csb,plate)],
+'spider-curl':[s({...csr,h:[111,126]},...csb,plate),s({...csr,el:[110,102],h:[130,86]},...csb,plate)],
 'band-curl':cp('hammer-curl',[['band',94,148]]),
 'trx-curl':[s({...back(38),h:[92,50]},['band',150,-18]),s({...back(28),el:[88,36],h:[74,14]},['band',150,-18])],
 // Tay sau
@@ -172,7 +174,7 @@ Object.assign(P,{
 'plate-pinch':[s({hip:[66,106],t:38,h:[94,122]},['bar']),s({h:[92,83]},['bar'])],
 'dead-hang':[f({hip:80,h:[32,4],f:[12,146],eb:1},['topbar',4]),f({hip:86,h:[32,4],f:[6,150],shr:6,eb:1},['topbar',4])],
 // Đùi trước
-'smith-squat':cp('back-squat',[rail(86),['bar',86,32]],[rail(86),['bar',86,74]],{},{hip:[66,110],t:36,h:[90,78],el:[78,94]}),
+'smith-squat':[bk({t:3},rail(83)),bk({...sq,t:36},rail(83))],
 'hack-squat':[s({hip:[88,82],t:-18,f:[122,140],h:[92,54]},ln(48,10,92,140,7),ln(104,148,140,138,6)),s({hip:[102,112],t:-18,f:[122,140],kn:[132,104],h:[104,84]},ln(62,40,106,140,7),ln(104,148,140,138,6))],
 'single-leg-extension':P['leg-extension'].map(x=>({...x,f2:[108,134],kn2:[110,100]})),
 'barbell-split-squat':[bk({hip:[84,82],f:[108,146],f2:[54,142]}),bk({hip:[82,112],t:6,f:[108,146],f2:[46,142],kn2:[74,143]})],

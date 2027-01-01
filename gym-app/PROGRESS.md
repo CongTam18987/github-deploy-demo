@@ -16,6 +16,14 @@
 - **Thay bài** giữ các hiệp đã xong của bài cũ.
 - **Khôi phục JSON thay toàn bộ** dữ liệu hiện có, trong một giao dịch. Nhập CSV thì cộng thêm và bỏ qua buổi trùng.
 
+## Sửa theo báo cáo UAT 01/01/2027
+Đã sửa cả 18 mục, `e2e/uat.mjs` kiểm lại từng mục. Các lựa chọn đi kèm:
+- Thêm giáo án "Tạ đơn 3 buổi" cho người có tạ đơn nhưng không có tạ đòn hay máy.
+- Bài thiếu dụng cụ được đổi sẵn ngay ở Hôm nay, ghi "Thay cho…", không gạch ngang nữa.
+- Số lần và giờ nghỉ của giáo án có sẵn đi theo mục tiêu. Ngoại lệ: "Người mới 8 tuần" giữ số riêng, người mới chọn mục tiêu sức mạnh vẫn dùng mức tăng cơ. Bài người dùng đã tự sửa thì giữ nguyên.
+- Bài đơn khớp không hiện nhãn kiểu chuyển động, vì "Đẩy" hay "Kéo" dễ gây hiểu sai.
+- Danh sách và Bản đồ cơ dùng chung bộ lọc trong URL (`cochinh`).
+
 ## Giới hạn
 
 - Âm báo hết giờ nghỉ có thể không kêu khi khóa màn hình hoặc chuyển app, do trình duyệt tạm dừng trang. App giữ sáng màn hình khi tập để hạn chế việc này.
