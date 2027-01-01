@@ -15,6 +15,10 @@ npm run preview  # mở bản build tại http://localhost:4173
 
 `dist/` là trang tĩnh, đặt ở đường dẫn con nào cũng chạy. Cần HTTPS (hoặc localhost) để cài app và dùng offline.
 
+## Đưa lên GitHub Pages
+
+Pages của repo này lấy thẳng từ nhánh `main`. `npm run pages` tạo bản build vào thư mục `so-tap/` ở gốc repo; commit và đẩy lên `main` là trang cập nhật tại `https://congtam18987.github.io/github-deploy-demo/so-tap/`. Không sửa tay trong `so-tap/`.
+
 ## Kiểm tra
 
 ```bash

@@ -24,4 +24,4 @@
 - Nhập Strong và Hevy mới thử với tệp mẫu tự viết theo định dạng của hai app, chưa thử với tệp xuất thật.
 - Cân nặng thanh EZ (10 kg), thanh trap (25 kg), máy Smith (0 kg) là giả định.
 - Hình minh họa là sơ đồ đơn giản. Nội dung kỹ thuật chưa được HLV hay chuyên gia y tế duyệt.
-- Chưa đưa app lên địa chỉ công khai.
+- Bản build cho GitHub Pages nằm ở `so-tap/`, chỉ lên mạng khi có trên nhánh `main`.
