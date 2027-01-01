@@ -1,0 +1,17 @@
+import type { Difficulty, ExType, Goal, Group, LogType, Muscle, Pattern, SetType } from '../types'
+export const GROUPS: Record<Group, string> = { chest: 'Ngực', back: 'Lưng', shoulders: 'Vai', biceps: 'Tay trước', triceps: 'Tay sau', forearms: 'Cẳng tay', quads: 'Đùi trước', hamstrings: 'Đùi sau', glutes: 'Mông', adductors: 'Đùi trong/ngoài', calves: 'Bắp chân', core: 'Bụng và core', cardio: 'Cardio và toàn thân', mobility: 'Khởi động, linh hoạt', stretch: 'Giãn cơ', calisthenics: 'Calisthenics', olympic: 'Cử tạ Olympic', rotator_neck: 'Xoay vai và cổ', carry: 'Mang vác, chức năng' }
+export const MUSCLES: Record<Muscle, string> = { chest_upper: 'Ngực trên', chest_mid: 'Ngực giữa', chest_lower: 'Ngực dưới', lats: 'Xô', mid_back: 'Lưng giữa', traps: 'Cầu vai', lower_back: 'Lưng dưới', delt_front: 'Vai trước', delt_side: 'Vai giữa', delt_rear: 'Vai sau', rotator_cuff: 'Chóp xoay vai', neck: 'Cổ', biceps: 'Tay trước', triceps: 'Tay sau', forearms: 'Cẳng tay', quads: 'Đùi trước', hamstrings: 'Đùi sau', glutes: 'Mông', adductors: 'Đùi trong', abductors: 'Đùi ngoài', calves: 'Bắp chân', abs: 'Bụng', obliques: 'Cơ liên sườn', hip_flexors: 'Gập hông', full_body: 'Toàn thân' }
+export const DIFF: Record<Difficulty, string> = { 1: 'Dễ', 2: 'Vừa', 3: 'Khó' }
+export const LEVELS: Record<Difficulty, string> = { 1: 'Mới tập', 2: 'Trung cấp', 3: 'Nâng cao' }
+export const TYPES: Record<ExType, string> = { compound: 'Đa khớp (compound)', isolation: 'Đơn khớp (isolation)', mobility: 'Linh hoạt', stretch: 'Giãn cơ', cardio: 'Cardio' }
+export const PATTERNS: Record<Pattern, string> = { push: 'Đẩy', pull: 'Kéo', squat: 'Squat', hinge: 'Gập hông (hinge)', core: 'Core', carry: 'Mang vác', cardio: 'Cardio', mobility: 'Linh hoạt' }
+export const LOGS: Record<LogType, string> = { weight_reps: 'kg × lần', reps: 'Số lần', time: 'Thời gian', distance: 'Quãng đường' }
+export const GOALS: Record<Goal, string> = { muscle: 'Tăng cơ', strength: 'Tăng sức mạnh', fatloss: 'Giảm mỡ', health: 'Khỏe mạnh, vận động đều' }
+export const SET_TYPES: Record<SetType, { label: string; short: string }> = { warmup: { label: 'Khởi động', short: 'KĐ' }, normal: { label: 'Thường', short: '' }, drop: { label: 'Drop set', short: 'DS' }, failure: { label: 'Tới ngưỡng', short: 'TN' } }
+
+/** Nhóm dùng để đếm số hiệp mỗi tuần và ước tính hồi phục */
+export type VGroup = 'chest' | 'back' | 'shoulders' | 'biceps' | 'triceps' | 'forearms' | 'quads' | 'hamstrings' | 'glutes' | 'hips' | 'calves' | 'core'
+export const VGROUPS: Record<VGroup, string> = { chest: 'Ngực', back: 'Lưng', shoulders: 'Vai', biceps: 'Tay trước', triceps: 'Tay sau', forearms: 'Cẳng tay', quads: 'Đùi trước', hamstrings: 'Đùi sau', glutes: 'Mông', hips: 'Đùi trong/ngoài', calves: 'Bắp chân', core: 'Bụng và core' }
+export const VGROUP_IDS = Object.keys(VGROUPS) as VGroup[]
+export const MUSCLE_TO_V: Record<Muscle, VGroup | null> = { chest_upper: 'chest', chest_mid: 'chest', chest_lower: 'chest', lats: 'back', mid_back: 'back', traps: 'back', lower_back: 'back', delt_front: 'shoulders', delt_side: 'shoulders', delt_rear: 'shoulders', rotator_cuff: 'shoulders', neck: null, biceps: 'biceps', triceps: 'triceps', forearms: 'forearms', quads: 'quads', hamstrings: 'hamstrings', glutes: 'glutes', adductors: 'hips', abductors: 'hips', calves: 'calves', abs: 'core', obliques: 'core', hip_flexors: 'core', full_body: null }
+export const LOWER: VGroup[] = ['quads', 'hamstrings', 'glutes', 'hips', 'calves']

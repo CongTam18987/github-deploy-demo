@@ -1,0 +1,611 @@
+[
+ {
+  "id": "wrist-curl",
+  "name": "Cuốn cổ tay tạ đòn",
+  "nameEn": "Barbell Wrist Curl",
+  "group": "forearms",
+  "primary": [
+   "forearms"
+  ],
+  "secondary": [],
+  "equipment": [
+   "barbell",
+   "bench_flat"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Ngồi trên ghế, cẳng tay tựa đùi, lòng bàn tay ngửa, cổ tay thò ra ngoài gối.",
+   "Để thanh lăn xuống đầu ngón tay.",
+   "Cuộn ngón tay rồi gập cổ tay lên.",
+   "Siết 1 giây và hạ chậm."
+  ],
+  "breathing": "Thở ra khi cuộn lên, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Nhấc cẳng tay khỏi đùi",
+    "fix": "Ép cẳng tay cố định, giảm tạ"
+   },
+   {
+    "error": "Làm quá nhanh",
+    "fix": "Mỗi lần khoảng 3 giây"
+   }
+  ],
+  "safety": "Dừng nếu tê ngón tay hoặc đau nhói cổ tay.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "cable-wrist-curl",
+   "behind-back-wrist-curl",
+   "reverse-wrist-curl"
+  ],
+  "easier": null,
+  "harder": "behind-back-wrist-curl",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "reverse-wrist-curl",
+  "name": "Cuốn cổ tay úp tạ đơn",
+  "nameEn": "Reverse Wrist Curl",
+  "group": "forearms",
+  "primary": [
+   "forearms"
+  ],
+  "secondary": [],
+  "equipment": [
+   "dumbbell",
+   "bench_flat"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Ngồi, cẳng tay tựa đùi, lòng bàn tay úp, cổ tay ngoài gối.",
+   "Cầm tạ nhẹ, để cổ tay gập xuống.",
+   "Nâng mu bàn tay lên cao nhất có thể.",
+   "Giữ 1 giây rồi hạ chậm."
+  ],
+  "breathing": "Thở ra khi nâng, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Dùng tạ bằng bài cuốn ngửa",
+    "fix": "Giảm còn khoảng một nửa"
+   },
+   {
+    "error": "Gập khuỷu hỗ trợ",
+    "fix": "Giữ cẳng tay nằm yên"
+   }
+  ],
+  "safety": "Hợp với người hay gõ máy, nhưng đau khuỷu ngoài kéo dài thì cần đi khám.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "reverse-curl",
+   "wrist-curl",
+   "wrist-rotation"
+  ],
+  "easier": null,
+  "harder": "reverse-curl",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "behind-back-wrist-curl",
+  "name": "Cuốn cổ tay sau lưng",
+  "nameEn": "Behind-the-Back Wrist Curl",
+  "group": "forearms",
+  "primary": [
+   "forearms"
+  ],
+  "secondary": [],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng quay lưng lại thanh đặt trên rack hoặc ghế, nắm thanh úp tay sau mông.",
+   "Đứng thẳng, tay duỗi.",
+   "Thả thanh lăn xuống ngón tay.",
+   "Cuộn ngón tay và gập cổ tay đưa thanh lên."
+  ],
+  "breathing": "Thở ra khi cuộn, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Nhún vai để nâng",
+    "fix": "Vai thả lỏng, chỉ cổ tay chuyển động"
+   },
+   {
+    "error": "Gập khuỷu",
+    "fix": "Giữ tay thẳng"
+   }
+  ],
+  "safety": "Trả thanh bằng cách gập gối, không cúi lưng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "wrist-curl",
+   "cable-wrist-curl",
+   "plate-pinch"
+  ],
+  "easier": "wrist-curl",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "cable-wrist-curl",
+  "name": "Cuốn cổ tay với cáp",
+  "nameEn": "Cable Wrist Curl",
+  "group": "forearms",
+  "primary": [
+   "forearms"
+  ],
+  "secondary": [],
+  "equipment": [
+   "cable",
+   "bench_flat"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đặt ghế trước ròng rọc thấp, gắn thanh thẳng.",
+   "Tựa cẳng tay lên đùi hoặc ghế, lòng bàn tay ngửa.",
+   "Gập cổ tay kéo thanh lên.",
+   "Hạ chậm, giữ cáp căng."
+  ],
+  "breathing": "Thở ra khi gập, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Kéo bằng khuỷu",
+    "fix": "Cố định cẳng tay"
+   },
+   {
+    "error": "Nắm quá chặt suốt hiệp",
+    "fix": "Cho thanh lăn nhẹ ra ngón tay"
+   }
+  ],
+  "safety": "Chọn nấc tạ thấp và làm nhiều lần.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "wrist-curl",
+   "behind-back-wrist-curl",
+   "reverse-curl"
+  ],
+  "easier": "wrist-curl",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "reverse-curl",
+  "name": "Cuốn tay úp thanh EZ",
+  "nameEn": "Reverse Curl",
+  "group": "forearms",
+  "primary": [
+   "forearms"
+  ],
+  "secondary": [
+   "biceps"
+  ],
+  "equipment": [
+   "ez_bar"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng thẳng, nắm thanh EZ úp tay, rộng bằng vai.",
+   "Khuỷu sát sườn, cổ tay thẳng.",
+   "Cuốn thanh lên ngang ngực.",
+   "Hạ chậm đến khi tay thẳng."
+  ],
+  "breathing": "Thở ra khi cuốn, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Cổ tay rũ xuống",
+    "fix": "Giảm tạ, giữ mu bàn tay thẳng hàng cẳng tay"
+   },
+   {
+    "error": "Khuỷu dang ra",
+    "fix": "Ép khuỷu vào sườn"
+   }
+  ],
+  "safety": "Dùng khoảng 50–60% mức tạ cuốn ngửa.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "hammer-curl",
+   "zottman-curl",
+   "reverse-wrist-curl"
+  ],
+  "easier": "reverse-wrist-curl",
+  "harder": "zottman-curl",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "wrist-rotation",
+  "name": "Xoay cẳng tay với tạ đơn",
+  "nameEn": "Dumbbell Wrist Rotation",
+  "group": "forearms",
+  "primary": [
+   "forearms"
+  ],
+  "secondary": [],
+  "equipment": [
+   "dumbbell",
+   "bench_flat"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Ngồi, cẳng tay tựa đùi, cầm một đầu quả tạ dựng đứng.",
+   "Xoay chậm cho lòng bàn tay úp xuống.",
+   "Xoay ngược lại đến khi lòng bàn tay ngửa.",
+   "Đủ số lần thì đổi tay."
+  ],
+  "breathing": "Thở đều, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Xoay cả vai",
+    "fix": "Giữ khuỷu gập 90° sát thân"
+   },
+   {
+    "error": "Tạ quá nặng kéo tay rơi",
+    "fix": "Dùng tạ 1–3 kg"
+   }
+  ],
+  "safety": "Xoay trong biên độ không đau.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "reverse-wrist-curl",
+   "wrist-curl",
+   "wrist-circles"
+  ],
+  "easier": "wrist-circles",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "plate-pinch",
+  "name": "Kẹp giữ bánh tạ",
+  "nameEn": "Plate Pinch Hold",
+  "group": "forearms",
+  "primary": [
+   "forearms"
+  ],
+  "secondary": [],
+  "equipment": [
+   "plates"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "carry",
+  "log": "time",
+  "unilateral": true,
+  "steps": [
+   "Dựng hai bánh tạ nhỏ áp mặt phẳng ra ngoài.",
+   "Kẹp bằng đầu ngón tay và ngón cái.",
+   "Đứng thẳng, nhấc bánh tạ cạnh đùi và giữ.",
+   "Đặt xuống trước khi tuột tay, rồi đổi bên."
+  ],
+  "breathing": "Thở đều trong suốt thời gian giữ.",
+  "mistakes": [
+   {
+    "error": "Móc ngón vào mép bánh",
+    "fix": "Chỉ dùng lực kẹp của ngón tay"
+   },
+   {
+    "error": "Nghiêng người",
+    "fix": "Đứng thẳng, vai cân"
+   }
+  ],
+  "safety": "Đứng dang chân để bánh tạ rơi không trúng bàn chân.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "không áp dụng",
+    "time": "20–40 giây, biến thể khó",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "30–60 giây",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "không áp dụng",
+    "time": "15–30 giây",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "dead-hang",
+   "farmers-walk",
+   "wrist-curl"
+  ],
+  "easier": null,
+  "harder": "farmers-walk",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "dead-hang",
+  "name": "Treo người trên xà",
+  "nameEn": "Dead Hang",
+  "group": "forearms",
+  "primary": [
+   "forearms"
+  ],
+  "secondary": [
+   "lats",
+   "delt_side"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Bước lên bục, nắm xà úp tay rộng bằng vai.",
+   "Nhấc chân khỏi bục, thân thả thẳng.",
+   "Hơi kéo bả vai xuống để vai không kẹt.",
+   "Giữ đến khi tay sắp mỏi, bước lại lên bục."
+  ],
+  "breathing": "Thở chậm và đều.",
+  "mistakes": [
+   {
+    "error": "Nhảy thả người từ xà",
+    "fix": "Dùng bục để lên và xuống"
+   },
+   {
+    "error": "Nín thở",
+    "fix": "Đếm nhịp thở thay cho đếm giây"
+   }
+  ],
+  "safety": "Người từng trật khớp vai nên để chân chạm bục đỡ một phần.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "không áp dụng",
+    "time": "20–40 giây, biến thể khó",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "30–60 giây",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "không áp dụng",
+    "time": "15–30 giây",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "scapular-pull-up",
+   "plate-pinch",
+   "farmers-walk"
+  ],
+  "easier": "plate-pinch",
+  "harder": "scapular-pull-up",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ }
+]

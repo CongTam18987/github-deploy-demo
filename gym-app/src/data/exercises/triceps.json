@@ -1,0 +1,1167 @@
+[
+ {
+  "id": "triceps-pushdown",
+  "name": "Ép cáp tay sau thanh thẳng",
+  "nameEn": "Triceps Pushdown",
+  "group": "triceps",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Gắn thanh thẳng vào ròng rọc cao, đứng cách máy nửa bước.",
+   "Khuỷu sát sườn, cẳng tay song song sàn.",
+   "Ép thanh xuống đến khi tay thẳng.",
+   "Siết 1 giây rồi đưa lên chậm đến ngang ngực dưới."
+  ],
+  "breathing": "Thở ra khi ép xuống, hít vào khi đưa lên.",
+  "mistakes": [
+   {
+    "error": "Khuỷu mở ra ngoài",
+    "fix": "Ghim khuỷu vào sườn"
+   },
+   {
+    "error": "Đè cả người lên thanh",
+    "fix": "Đứng thẳng hơn, giảm tạ"
+   }
+  ],
+  "safety": "Giữ cổ tay thẳng để không đau khớp.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "rope-pushdown",
+   "band-pushdown",
+   "single-arm-pushdown"
+  ],
+  "easier": "band-pushdown",
+  "harder": "overhead-cable-extension",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "rope-pushdown",
+  "name": "Ép cáp tay sau dây thừng",
+  "nameEn": "Rope Pushdown",
+  "group": "triceps",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Gắn dây thừng vào ròng rọc cao, nắm hai đầu.",
+   "Khuỷu sát sườn, thân hơi nghiêng trước.",
+   "Ép xuống và tách hai đầu dây ra ngoài ở cuối nhịp.",
+   "Siết 1 giây rồi lên chậm."
+  ],
+  "breathing": "Thở ra khi ép, hít vào khi đưa lên.",
+  "mistakes": [
+   {
+    "error": "Tay đưa lên quá cao làm khuỷu di chuyển",
+    "fix": "Dừng khi cẳng tay vừa qua song song sàn"
+   },
+   {
+    "error": "Nhún vai",
+    "fix": "Hạ vai suốt hiệp"
+   }
+  ],
+  "safety": "Chọn tạ vừa phải để tách được dây ở cuối biên độ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "triceps-pushdown",
+   "single-arm-pushdown",
+   "band-pushdown"
+  ],
+  "easier": "band-pushdown",
+  "harder": "overhead-cable-extension",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "single-arm-pushdown",
+  "name": "Ép cáp tay sau một tay",
+  "nameEn": "Single-Arm Cable Pushdown",
+  "group": "triceps",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Gắn tay cầm đơn vào ròng rọc cao.",
+   "Đứng thẳng, khuỷu sát sườn.",
+   "Duỗi khuỷu ép tay xuống cạnh đùi.",
+   "Lên chậm rồi đổi tay khi đủ số lần."
+  ],
+  "breathing": "Thở ra khi ép, hít vào khi lên.",
+  "mistakes": [
+   {
+    "error": "Xoay người theo cáp",
+    "fix": "Tay kia chống hông, giữ thân vuông"
+   },
+   {
+    "error": "Khuỷu đưa ra trước",
+    "fix": "Giữ cánh tay thẳng đứng"
+   }
+  ],
+  "safety": "Tập bên yếu trước.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "triceps-pushdown",
+   "cable-triceps-kickback",
+   "rope-pushdown"
+  ],
+  "easier": "triceps-pushdown",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "overhead-cable-extension",
+  "name": "Duỗi cáp tay sau qua đầu",
+  "nameEn": "Overhead Cable Extension",
+  "group": "triceps",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "abs"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Gắn dây thừng vào ròng rọc ngang hông, quay lưng lại máy.",
+   "Đưa dây qua đầu, bước lên một bước, khuỷu hướng ra trước.",
+   "Duỗi khuỷu đẩy dây ra trước và lên cao.",
+   "Gập khuỷu chậm đến khi tay sau căng."
+  ],
+  "breathing": "Thở ra khi duỗi, hít vào khi gập.",
+  "mistakes": [
+   {
+    "error": "Khuỷu bè rộng",
+    "fix": "Giữ hai khuỷu hướng ra trước"
+   },
+   {
+    "error": "Cong lưng dưới",
+    "fix": "Đứng chân trước chân sau, gồng bụng"
+   }
+  ],
+  "safety": "Lấy và trả dây ở tư thế chắc chân để không bị kéo ngửa.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "overhead-dumbbell-extension",
+   "rope-pushdown",
+   "skull-crusher"
+  ],
+  "easier": "rope-pushdown",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "overhead-dumbbell-extension",
+  "name": "Duỗi tạ đơn qua đầu hai tay",
+  "nameEn": "Overhead Dumbbell Extension",
+  "group": "triceps",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "abs"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Ngồi hoặc đứng, hai tay đỡ mặt dưới đầu tạ trên đỉnh đầu.",
+   "Khuỷu hướng lên trần, gần tai.",
+   "Hạ tạ ra sau gáy đến khi tay sau căng.",
+   "Duỗi tay đưa tạ lên."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi duỗi.",
+  "mistakes": [
+   {
+    "error": "Khuỷu mở rộng dần",
+    "fix": "Khép khuỷu, giảm tạ"
+   },
+   {
+    "error": "Ưỡn lưng",
+    "fix": "Siết bụng hoặc ngồi ghế có tựa"
+   }
+  ],
+  "safety": "Kiểm tra ốc khóa đầu tạ trước khi đưa qua đầu.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "overhead-cable-extension",
+   "skull-crusher",
+   "single-arm-overhead-extension"
+  ],
+  "easier": "rope-pushdown",
+  "harder": "skull-crusher",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "single-arm-overhead-extension",
+  "name": "Duỗi tạ đơn qua đầu một tay",
+  "nameEn": "Single-Arm Overhead Extension",
+  "group": "triceps",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "abs"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Ngồi thẳng, một tay cầm tạ duỗi thẳng trên đầu.",
+   "Tay kia đỡ nhẹ cánh tay đang tập.",
+   "Gập khuỷu hạ tạ ra sau đầu.",
+   "Duỗi thẳng tay, xong thì đổi bên."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi duỗi.",
+  "mistakes": [
+   {
+    "error": "Nghiêng đầu né tạ",
+    "fix": "Hạ tạ chếch về vai đối diện"
+   },
+   {
+    "error": "Khuỷu trôi ra trước",
+    "fix": "Dùng tay kia giữ khuỷu"
+   }
+  ],
+  "safety": "Chọn tạ nhẹ để không mất kiểm soát sau đầu.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "overhead-dumbbell-extension",
+   "triceps-kickback",
+   "single-arm-pushdown"
+  ],
+  "easier": "triceps-kickback",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "skull-crusher",
+  "name": "Duỗi tay sau nằm thanh EZ",
+  "nameEn": "Skull Crusher",
+  "group": "triceps",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "ez_bar",
+   "bench_flat"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Nằm ghế phẳng, cầm thanh EZ tay hẹp, duỗi thẳng trên vai.",
+   "Hơi nghiêng cánh tay về phía đầu.",
+   "Gập khuỷu hạ thanh về sau đỉnh đầu.",
+   "Duỗi khuỷu đẩy thanh trở lại."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi duỗi.",
+  "mistakes": [
+   {
+    "error": "Khuỷu bè ra",
+    "fix": "Giữ khuỷu rộng bằng vai"
+   },
+   {
+    "error": "Hạ thanh vào trán",
+    "fix": "Hạ ra sau đỉnh đầu để dễ chịu khuỷu hơn"
+   }
+  ],
+  "safety": "Nên có người đỡ ở hiệp nặng; dừng khi còn 1–2 lần dư sức.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "dumbbell-skull-crusher",
+   "overhead-dumbbell-extension",
+   "close-grip-bench-press"
+  ],
+  "easier": "dumbbell-skull-crusher",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "dumbbell-skull-crusher",
+  "name": "Duỗi tay sau nằm tạ đơn",
+  "nameEn": "Lying Dumbbell Triceps Extension",
+  "group": "triceps",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench_flat"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Nằm ghế phẳng, hai tạ trên vai, lòng bàn tay đối nhau.",
+   "Giữ cánh tay cố định.",
+   "Gập khuỷu hạ tạ xuống cạnh tai.",
+   "Duỗi khuỷu đẩy tạ lên."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi duỗi.",
+  "mistakes": [
+   {
+    "error": "Cánh tay đung đưa",
+    "fix": "Giữ cánh tay vuông góc hoặc hơi nghiêng về đầu"
+   },
+   {
+    "error": "Hạ quá nhanh",
+    "fix": "Đếm 2–3 giây khi hạ"
+   }
+  ],
+  "safety": "Hạ tạ cạnh tai, không hạ thẳng xuống mặt.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "skull-crusher",
+   "overhead-dumbbell-extension",
+   "triceps-kickback"
+  ],
+  "easier": "triceps-pushdown",
+  "harder": "skull-crusher",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "close-grip-bench-press",
+  "name": "Đẩy ngực tay hẹp",
+  "nameEn": "Close-Grip Bench Press",
+  "group": "triceps",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest_mid",
+   "delt_front"
+  ],
+  "equipment": [
+   "barbell",
+   "power_rack",
+   "bench_flat"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Nằm ghế phẳng, nắm thanh rộng bằng vai.",
+   "Siết bả vai, nhấc thanh ra trên ngực.",
+   "Hạ thanh xuống ngực dưới, khuỷu sát thân.",
+   "Đẩy thẳng lên đến khi khóa khuỷu."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy.",
+  "mistakes": [
+   {
+    "error": "Nắm quá hẹp làm đau cổ tay",
+    "fix": "Nắm rộng bằng vai là đủ"
+   },
+   {
+    "error": "Khuỷu bè ra",
+    "fix": "Giữ khuỷu chếch dưới 45°"
+   }
+  ],
+  "safety": "Giữ ngón cái vòng kín quanh thanh.",
+  "bail": "Đặt thanh an toàn ngay dưới mức ngực khi ưỡn. Không có người đỡ thì không khóa vòng chặn để có thể nghiêng trút bánh tạ từng bên.",
+  "prescription": {
+   "strength": {
+    "sets": "4–5",
+    "reps": "3–6",
+    "time": "không áp dụng",
+    "rest": "3–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "smith-close-grip-press",
+   "skull-crusher",
+   "diamond-push-up"
+  ],
+  "easier": "smith-close-grip-press",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "smith-close-grip-press",
+  "name": "Đẩy tay hẹp máy Smith",
+  "nameEn": "Smith Close-Grip Press",
+  "group": "triceps",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest_mid",
+   "delt_front"
+  ],
+  "equipment": [
+   "smith",
+   "bench_flat"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đặt ghế phẳng để thanh rơi ở ngực dưới.",
+   "Nắm thanh rộng bằng vai, siết bả vai.",
+   "Hạ thanh chậm, khuỷu sát sườn.",
+   "Đẩy lên đến khi tay gần thẳng."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy.",
+  "mistakes": [
+   {
+    "error": "Thanh rơi cao gần cổ",
+    "fix": "Dịch ghế về phía đầu máy"
+   },
+   {
+    "error": "Khuỷu mở rộng",
+    "fix": "Khép khuỷu sát thân"
+   }
+  ],
+  "safety": "Cài chốt an toàn trên mức ngực.",
+  "bail": "Xoay cổ tay móc thanh vào khấc gần nhất khi đẩy không nổi.",
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "close-grip-bench-press",
+   "assisted-dip",
+   "triceps-pushdown"
+  ],
+  "easier": "triceps-pushdown",
+  "harder": "close-grip-bench-press",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "triceps-kickback",
+  "name": "Đá tay sau tạ đơn",
+  "nameEn": "Dumbbell Kickback",
+  "group": "triceps",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "delt_rear"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench_flat"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Tựa một gối và một tay lên ghế, lưng phẳng.",
+   "Kéo cánh tay cầm tạ lên song song với thân.",
+   "Duỗi khuỷu đẩy tạ ra sau đến khi tay thẳng.",
+   "Giữ 1 giây rồi gập chậm, xong thì đổi bên."
+  ],
+  "breathing": "Thở ra khi duỗi, hít vào khi gập.",
+  "mistakes": [
+   {
+    "error": "Cánh tay rơi xuống",
+    "fix": "Giữ cánh tay song song sàn, giảm tạ"
+   },
+   {
+    "error": "Vung tạ",
+    "fix": "Dừng rõ ở điểm duỗi hết"
+   }
+  ],
+  "safety": "Giữ cổ thẳng hàng với lưng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "cable-triceps-kickback",
+   "rope-pushdown",
+   "single-arm-overhead-extension"
+  ],
+  "easier": "band-pushdown",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "cable-triceps-kickback",
+  "name": "Đá tay sau với cáp",
+  "nameEn": "Cable Triceps Kickback",
+  "group": "triceps",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "delt_rear"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Đặt ròng rọc ngang hông, nắm đầu cáp bằng một tay.",
+   "Gập hông, lưng phẳng, cánh tay song song thân.",
+   "Duỗi khuỷu ra sau đến khi tay thẳng.",
+   "Đưa về chậm rồi đổi tay."
+  ],
+  "breathing": "Thở ra khi duỗi, hít vào khi đưa về.",
+  "mistakes": [
+   {
+    "error": "Kéo cả vai ra sau",
+    "fix": "Khóa cánh tay, chỉ cẳng tay di chuyển"
+   },
+   {
+    "error": "Đứng quá gần nên cáp chùng",
+    "fix": "Lùi lại nửa bước"
+   }
+  ],
+  "safety": "Dùng nấc tạ thấp nhất trước.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "triceps-kickback",
+   "single-arm-pushdown",
+   "rope-pushdown"
+  ],
+  "easier": "triceps-pushdown",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "assisted-dip",
+  "name": "Dips có máy hỗ trợ",
+  "nameEn": "Assisted Dip",
+  "group": "triceps",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest_lower",
+   "delt_front"
+  ],
+  "equipment": [
+   "assisted_machine"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Chọn mức hỗ trợ, đặt gối lên đệm, hai tay nắm tay cầm song song.",
+   "Thân thẳng đứng, vai hạ.",
+   "Gập khuỷu hạ người đến khi cánh tay song song sàn.",
+   "Đẩy người lên đến khi tay thẳng."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy.",
+  "mistakes": [
+   {
+    "error": "Nhún vai ở điểm thấp",
+    "fix": "Giữ vai xa tai, không xuống sâu hơn"
+   },
+   {
+    "error": "Chọn hỗ trợ quá nhiều",
+    "fix": "Giảm 2,5–5 kg hỗ trợ khi đạt đủ lần"
+   }
+  ],
+  "safety": "Xuống máy bằng bậc, giữ tay cầm đến khi đệm về vị trí trên.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "bench-dip",
+   "smith-close-grip-press",
+   "triceps-pushdown"
+  ],
+  "easier": "bench-dip",
+  "harder": "parallel-bar-dip",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": true,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "bench-dip",
+  "name": "Dips chống ghế",
+  "nameEn": "Bench Dip",
+  "group": "triceps",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "delt_front",
+   "chest_lower"
+  ],
+  "equipment": [
+   "bench_flat"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "push",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Chống hai tay lên mép ghế, ngón tay hướng ra trước.",
+   "Đưa hông ra trước ghế, gối gập, chân phẳng.",
+   "Gập khuỷu hạ người đến khi cánh tay gần song song sàn.",
+   "Đẩy lên đến khi tay thẳng."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy.",
+  "mistakes": [
+   {
+    "error": "Hông xa ghế làm căng vai",
+    "fix": "Giữ lưng lướt sát mép ghế"
+   },
+   {
+    "error": "Xuống quá sâu",
+    "fix": "Dừng khi khuỷu gập 90°"
+   }
+  ],
+  "safety": "Người đau phía trước vai nên chọn bài ép cáp.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "assisted-dip",
+   "triceps-pushdown",
+   "diamond-push-up"
+  ],
+  "easier": "band-pushdown",
+  "harder": "parallel-bar-dip",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "band-pushdown",
+  "name": "Ép tay sau với dây kháng lực",
+  "nameEn": "Band Pushdown",
+  "group": "triceps",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "band"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "push",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Mắc dây vào điểm neo cao hơn đầu.",
+   "Nắm hai bên dây, khuỷu sát sườn.",
+   "Ép tay xuống đến khi thẳng.",
+   "Đưa lên chậm đến ngang ngực."
+  ],
+  "breathing": "Thở ra khi ép, hít vào khi lên.",
+  "mistakes": [
+   {
+    "error": "Khuỷu di chuyển",
+    "fix": "Kẹp khuỷu vào sườn"
+   },
+   {
+    "error": "Dây chùng ở điểm trên",
+    "fix": "Đứng xa hơn hoặc quỳ xuống"
+   }
+  ],
+  "safety": "Kéo thử điểm neo trước khi tập.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "triceps-pushdown",
+   "triceps-kickback",
+   "bench-dip"
+  ],
+  "easier": null,
+  "harder": "triceps-pushdown",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ }
+]

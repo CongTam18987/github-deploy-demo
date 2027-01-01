@@ -1,0 +1,1546 @@
+[
+ {
+  "id": "chest-doorway-stretch",
+  "name": "Giãn ngực khung cửa",
+  "nameEn": "Doorway Chest Stretch",
+  "group": "stretch",
+  "primary": [
+   "chest_mid"
+  ],
+  "secondary": [
+   "delt_front"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "stretch",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": true,
+  "steps": [
+   "Đặt cẳng tay lên khung cửa, khuỷu ngang vai.",
+   "Bước một chân lên trước.",
+   "Xoay nhẹ ngực ra xa tay đến khi căng vừa.",
+   "Giữ rồi đổi bên."
+  ],
+  "breathing": "Thở chậm, thở ra thì thả lỏng thêm.",
+  "mistakes": [
+   {
+    "error": "Ưỡn lưng để căng hơn",
+    "fix": "Gồng nhẹ bụng"
+   },
+   {
+    "error": "Vai nhô trước",
+    "fix": "Kéo bả vai xuống"
+   }
+  ],
+  "safety": "Căng ở ngực là đúng, đau trước khớp vai thì hạ khuỷu thấp hơn.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "muscle": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "fatloss": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "health": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   }
+  },
+  "alternatives": [
+   "cross-body-shoulder-stretch",
+   "biceps-wall-stretch",
+   "open-book"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "lat-stretch",
+  "name": "Giãn xô vịn cột",
+  "nameEn": "Standing Lat Stretch",
+  "group": "stretch",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "obliques"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "stretch",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": true,
+  "steps": [
+   "Nắm một tay vào cột chắc ngang hông.",
+   "Lùi chân, đẩy hông ra sau.",
+   "Nghiêng thân sang bên đối diện cho xô căng.",
+   "Giữ rồi đổi bên."
+  ],
+  "breathing": "Hít vào căng lồng ngực, thở ra thả lỏng.",
+  "mistakes": [
+   {
+    "error": "Kéo bằng khuỷu",
+    "fix": "Để tay duỗi dài"
+   },
+   {
+    "error": "Xoay người lung tung",
+    "fix": "Giữ ngực hướng xuống sàn"
+   }
+  ],
+  "safety": "Kiểm tra cột cố định trước khi dồn lực.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "muscle": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "fatloss": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "health": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   }
+  },
+  "alternatives": [
+   "childs-pose",
+   "upper-back-hug-stretch",
+   "dead-hang"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "childs-pose",
+  "name": "Tư thế em bé",
+  "nameEn": "Child's Pose",
+  "group": "stretch",
+  "primary": [
+   "lower_back"
+  ],
+  "secondary": [
+   "lats",
+   "glutes"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "stretch",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Quỳ, ngồi mông về gót, gối mở rộng vừa phải.",
+   "Gập người, duỗi tay ra trước.",
+   "Thả trán xuống sàn hoặc kê gối.",
+   "Thở sâu vào lưng dưới."
+  ],
+  "breathing": "Hít vào cảm nhận lưng nở ra, thở ra chìm xuống.",
+  "mistakes": [
+   {
+    "error": "Gồng vai",
+    "fix": "Thả khuỷu chạm sàn"
+   },
+   {
+    "error": "Mông không chạm gót",
+    "fix": "Kẹp gối mềm giữa mông và gót"
+   }
+  ],
+  "safety": "Đau gối thì đổi sang nằm ôm gối.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "muscle": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "fatloss": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "health": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   }
+  },
+  "alternatives": [
+   "cat-cow",
+   "lying-spinal-twist",
+   "lat-stretch"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "upper-back-hug-stretch",
+  "name": "Giãn lưng trên ôm tay",
+  "nameEn": "Upper Back Hug Stretch",
+  "group": "stretch",
+  "primary": [
+   "mid_back"
+  ],
+  "secondary": [
+   "traps",
+   "delt_rear"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "stretch",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Đan hai tay trước ngực, lòng bàn tay hướng ra.",
+   "Đẩy tay ra xa, cuộn tròn lưng trên.",
+   "Cúi nhẹ đầu.",
+   "Cảm nhận hai bả vai tách xa nhau và giữ."
+  ],
+  "breathing": "Hít vào lưng trên, thở ra đẩy tay xa hơn.",
+  "mistakes": [
+   {
+    "error": "Cúi cả lưng dưới",
+    "fix": "Chỉ cuộn phần lưng trên"
+   },
+   {
+    "error": "Nhún vai",
+    "fix": "Hạ vai khi đẩy tay"
+   }
+  ],
+  "safety": "Nhẹ nhàng nếu đang mỏi cổ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "muscle": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "fatloss": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "health": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   }
+  },
+  "alternatives": [
+   "cross-body-shoulder-stretch",
+   "upper-trap-stretch",
+   "childs-pose"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "upper-trap-stretch",
+  "name": "Giãn cầu vai và cổ",
+  "nameEn": "Upper Trapezius Stretch",
+  "group": "stretch",
+  "primary": [
+   "traps"
+  ],
+  "secondary": [
+   "neck"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "stretch",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": true,
+  "steps": [
+   "Ngồi thẳng, một tay giữ mép ghế.",
+   "Nghiêng tai về vai đối diện.",
+   "Đặt nhẹ tay kia lên đầu, không kéo mạnh.",
+   "Giữ rồi đổi bên."
+  ],
+  "breathing": "Thở chậm, thả vai khi thở ra.",
+  "mistakes": [
+   {
+    "error": "Kéo giật đầu",
+    "fix": "Chỉ dùng trọng lượng bàn tay"
+   },
+   {
+    "error": "Vai nhấc theo",
+    "fix": "Giữ vai xuống bằng cách nắm ghế"
+   }
+  ],
+  "safety": "Dừng nếu chóng mặt hoặc tê tay.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "muscle": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "fatloss": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "health": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   }
+  },
+  "alternatives": [
+   "upper-back-hug-stretch",
+   "chin-tuck",
+   "cross-body-shoulder-stretch"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "cross-body-shoulder-stretch",
+  "name": "Giãn vai sau kéo tay ngang",
+  "nameEn": "Cross-Body Shoulder Stretch",
+  "group": "stretch",
+  "primary": [
+   "delt_rear"
+  ],
+  "secondary": [
+   "delt_side",
+   "rotator_cuff"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "stretch",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": true,
+  "steps": [
+   "Đưa một tay ngang qua ngực.",
+   "Dùng tay kia kéo nhẹ phía trên khuỷu.",
+   "Giữ vai hạ xuống.",
+   "Giữ đến hết giờ rồi đổi tay."
+  ],
+  "breathing": "Thở đều, sâu.",
+  "mistakes": [
+   {
+    "error": "Kéo vào khớp khuỷu",
+    "fix": "Đặt tay trên cánh tay"
+   },
+   {
+    "error": "Xoay thân theo",
+    "fix": "Giữ ngực hướng trước"
+   }
+  ],
+  "safety": "Đau kẹt phía trước vai thì hạ tay thấp hơn.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "muscle": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "fatloss": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "health": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   }
+  },
+  "alternatives": [
+   "upper-back-hug-stretch",
+   "chest-doorway-stretch",
+   "triceps-overhead-stretch"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "triceps-overhead-stretch",
+  "name": "Giãn tay sau qua đầu",
+  "nameEn": "Overhead Triceps Stretch",
+  "group": "stretch",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "lats"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "stretch",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": true,
+  "steps": [
+   "Đưa một tay lên, gập khuỷu cho bàn tay chạm lưng trên.",
+   "Tay kia giữ khuỷu, kéo nhẹ vào giữa.",
+   "Đứng thẳng, cằm không cúi.",
+   "Giữ rồi đổi tay."
+  ],
+  "breathing": "Thở chậm, đều.",
+  "mistakes": [
+   {
+    "error": "Ưỡn lưng",
+    "fix": "Siết bụng, hạ xương sườn"
+   },
+   {
+    "error": "Ấn đầu ra trước",
+    "fix": "Giữ đầu thẳng"
+   }
+  ],
+  "safety": "Vai không lên được thì giữ khuỷu thấp hơn.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "muscle": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "fatloss": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "health": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   }
+  },
+  "alternatives": [
+   "lat-stretch",
+   "cross-body-shoulder-stretch",
+   "biceps-wall-stretch"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "biceps-wall-stretch",
+  "name": "Giãn tay trước với tường",
+  "nameEn": "Wall Biceps Stretch",
+  "group": "stretch",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "delt_front",
+   "chest_mid"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "stretch",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": true,
+  "steps": [
+   "Đứng nghiêng cạnh tường, áp lòng bàn tay ra sau ngang vai.",
+   "Ngón tay hướng ra sau, tay gần thẳng.",
+   "Xoay người ra xa tường từ từ.",
+   "Giữ khi bắp tay và ngực căng nhẹ, rồi đổi bên."
+  ],
+  "breathing": "Thở ra khi xoay thêm.",
+  "mistakes": [
+   {
+    "error": "Khóa khuỷu quá mức",
+    "fix": "Chùng khuỷu nhẹ"
+   },
+   {
+    "error": "Tay đặt cao hơn vai",
+    "fix": "Hạ tay ngang hoặc dưới vai"
+   }
+  ],
+  "safety": "Tê bàn tay thì giảm độ căng ngay.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "muscle": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "fatloss": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "health": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   }
+  },
+  "alternatives": [
+   "chest-doorway-stretch",
+   "forearm-flexor-stretch",
+   "triceps-overhead-stretch"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "forearm-flexor-stretch",
+  "name": "Giãn cẳng tay trong",
+  "nameEn": "Forearm Flexor Stretch",
+  "group": "stretch",
+  "primary": [
+   "forearms"
+  ],
+  "secondary": [
+   "biceps"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "stretch",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": true,
+  "steps": [
+   "Duỗi một tay ra trước, lòng bàn tay hướng lên.",
+   "Tay kia kéo nhẹ các ngón tay xuống và về phía người.",
+   "Giữ khuỷu gần thẳng.",
+   "Giữ rồi đổi tay."
+  ],
+  "breathing": "Thở đều.",
+  "mistakes": [
+   {
+    "error": "Chỉ kéo một ngón",
+    "fix": "Kéo đều cả bàn tay"
+   },
+   {
+    "error": "Kéo quá mạnh",
+    "fix": "Dừng ở mức căng nhẹ"
+   }
+  ],
+  "safety": "Hợp sau các bài kéo và cuốn tay.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "muscle": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "fatloss": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "health": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   }
+  },
+  "alternatives": [
+   "forearm-extensor-stretch",
+   "wrist-circles",
+   "biceps-wall-stretch"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "forearm-extensor-stretch",
+  "name": "Giãn cẳng tay ngoài",
+  "nameEn": "Forearm Extensor Stretch",
+  "group": "stretch",
+  "primary": [
+   "forearms"
+  ],
+  "secondary": [],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "stretch",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": true,
+  "steps": [
+   "Duỗi một tay ra trước, lòng bàn tay úp.",
+   "Để cổ tay gập xuống.",
+   "Tay kia ép nhẹ mu bàn tay về phía người.",
+   "Giữ rồi đổi tay."
+  ],
+  "breathing": "Thở đều.",
+  "mistakes": [
+   {
+    "error": "Nhún vai",
+    "fix": "Thả lỏng vai"
+   },
+   {
+    "error": "Gập khuỷu",
+    "fix": "Duỗi khuỷu để căng đúng chỗ"
+   }
+  ],
+  "safety": "Dùng lực nhẹ nếu hay đau khuỷu ngoài.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "muscle": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "fatloss": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "health": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   }
+  },
+  "alternatives": [
+   "forearm-flexor-stretch",
+   "wrist-circles",
+   "triceps-overhead-stretch"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "standing-quad-stretch",
+  "name": "Giãn đùi trước đứng",
+  "nameEn": "Standing Quad Stretch",
+  "group": "stretch",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "stretch",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": true,
+  "steps": [
+   "Đứng một chân, vịn tường.",
+   "Nắm cổ chân sau, kéo gót về mông.",
+   "Hai gối sát nhau, siết mông.",
+   "Giữ rồi đổi chân."
+  ],
+  "breathing": "Thở chậm và sâu.",
+  "mistakes": [
+   {
+    "error": "Gối đưa sang ngang",
+    "fix": "Khép hai gối"
+   },
+   {
+    "error": "Ưỡn lưng",
+    "fix": "Cuộn nhẹ xương chậu"
+   }
+  ],
+  "safety": "Đau gối thì giảm độ gập hoặc dùng khăn kéo.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "muscle": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "fatloss": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "health": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   }
+  },
+  "alternatives": [
+   "hip-flexor-stretch",
+   "deep-squat-pry",
+   "leg-swing-front"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "hip-flexor-stretch",
+  "name": "Giãn cơ gập hông quỳ",
+  "nameEn": "Half-Kneeling Hip Flexor Stretch",
+  "group": "stretch",
+  "primary": [
+   "hip_flexors"
+  ],
+  "secondary": [
+   "quads"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "stretch",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": true,
+  "steps": [
+   "Quỳ một gối, chân kia đặt trước 90°.",
+   "Siết mông bên gối quỳ, cuộn nhẹ xương chậu.",
+   "Dịch người ra trước vài cm.",
+   "Giữ rồi đổi bên."
+  ],
+  "breathing": "Thở ra khi dịch tới.",
+  "mistakes": [
+   {
+    "error": "Ưỡn lưng thay vì mở hông",
+    "fix": "Giữ mông siết suốt thời gian"
+   },
+   {
+    "error": "Dịch quá xa",
+    "fix": "Chỉ cần căng trước hông"
+   }
+  ],
+  "safety": "Lót đệm dày dưới gối quỳ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "muscle": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "fatloss": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "health": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   }
+  },
+  "alternatives": [
+   "standing-quad-stretch",
+   "worlds-greatest-stretch",
+   "pigeon-stretch"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "seated-hamstring-stretch",
+  "name": "Giãn đùi sau ngồi",
+  "nameEn": "Seated Hamstring Stretch",
+  "group": "stretch",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "calves",
+   "lower_back"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "stretch",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": true,
+  "steps": [
+   "Ngồi duỗi một chân, chân kia gập vào trong.",
+   "Ngồi cao, ưỡn ngực.",
+   "Gập từ hông về phía mũi chân.",
+   "Giữ rồi đổi chân."
+  ],
+  "breathing": "Thở ra khi gập thêm.",
+  "mistakes": [
+   {
+    "error": "Gù lưng với tay",
+    "fix": "Gập ít hơn, lưng thẳng"
+   },
+   {
+    "error": "Khóa gối",
+    "fix": "Chùng gối nhẹ"
+   }
+  ],
+  "safety": "Cảm giác tê dọc chân là căng thần kinh, hãy lui lại.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "muscle": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "fatloss": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "health": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   }
+  },
+  "alternatives": [
+   "lying-hamstring-stretch",
+   "standing-calf-stretch",
+   "leg-swing-front"
+  ],
+  "easier": null,
+  "harder": "lying-hamstring-stretch",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "lying-hamstring-stretch",
+  "name": "Giãn đùi sau nằm với dây",
+  "nameEn": "Lying Band Hamstring Stretch",
+  "group": "stretch",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "calves"
+  ],
+  "equipment": [
+   "band"
+  ],
+  "difficulty": 1,
+  "type": "stretch",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": true,
+  "steps": [
+   "Nằm ngửa, vòng dây qua lòng bàn chân.",
+   "Nâng chân lên, gối gần thẳng.",
+   "Kéo dây nhẹ về phía người.",
+   "Giữ chân kia duỗi trên sàn, rồi đổi bên."
+  ],
+  "breathing": "Thở chậm, thả lỏng khi thở ra.",
+  "mistakes": [
+   {
+    "error": "Hông nhấc khỏi sàn",
+    "fix": "Giảm độ cao của chân"
+   },
+   {
+    "error": "Kéo giật",
+    "fix": "Tăng căng từng chút"
+   }
+  ],
+  "safety": "Giữ chắc dây để không bật vào mặt.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "muscle": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "fatloss": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "health": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   }
+  },
+  "alternatives": [
+   "seated-hamstring-stretch",
+   "standing-calf-stretch",
+   "figure-four-stretch"
+  ],
+  "easier": "seated-hamstring-stretch",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "figure-four-stretch",
+  "name": "Giãn mông nằm bắt chéo chân",
+  "nameEn": "Figure-Four Stretch",
+  "group": "stretch",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "abductors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "stretch",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": true,
+  "steps": [
+   "Nằm ngửa, bắt chéo cổ chân lên gối đối diện.",
+   "Luồn tay ôm sau đùi chân dưới.",
+   "Kéo đùi về ngực đến khi mông căng.",
+   "Giữ rồi đổi bên."
+  ],
+  "breathing": "Thở đều, thả vai.",
+  "mistakes": [
+   {
+    "error": "Nhấc đầu căng cổ",
+    "fix": "Kê gối dưới đầu"
+   },
+   {
+    "error": "Ấn vào gối",
+    "fix": "Để gối mở tự nhiên"
+   }
+  ],
+  "safety": "Lựa chọn nhẹ hơn tư thế bồ câu.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "muscle": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "fatloss": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "health": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   }
+  },
+  "alternatives": [
+   "pigeon-stretch",
+   "lying-spinal-twist",
+   "ninety-ninety-switch"
+  ],
+  "easier": null,
+  "harder": "pigeon-stretch",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "pigeon-stretch",
+  "name": "Tư thế bồ câu",
+  "nameEn": "Pigeon Stretch",
+  "group": "stretch",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "abductors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "stretch",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": true,
+  "steps": [
+   "Từ tư thế quỳ bốn điểm, đưa một gối ra sau cổ tay.",
+   "Duỗi chân kia ra sau.",
+   "Hạ hông xuống, giữ hai hông cân.",
+   "Gập người ra trước nếu dễ chịu, rồi đổi bên."
+  ],
+  "breathing": "Thở sâu, chìm xuống khi thở ra.",
+  "mistakes": [
+   {
+    "error": "Hông đổ sang một bên",
+    "fix": "Kê gối mềm dưới mông"
+   },
+   {
+    "error": "Gập gối quá vuông",
+    "fix": "Thu gót gần người hơn"
+   }
+  ],
+  "safety": "Đau gối thì đổi sang giãn mông nằm.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "muscle": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "fatloss": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "health": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   }
+  },
+  "alternatives": [
+   "figure-four-stretch",
+   "hip-flexor-stretch",
+   "ninety-ninety-switch"
+  ],
+  "easier": "figure-four-stretch",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "butterfly-stretch",
+  "name": "Giãn đùi trong ngồi cánh bướm",
+  "nameEn": "Butterfly Stretch",
+  "group": "stretch",
+  "primary": [
+   "adductors"
+  ],
+  "secondary": [
+   "glutes"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "stretch",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Ngồi thẳng, hai lòng bàn chân áp vào nhau.",
+   "Kéo gót về gần người vừa phải.",
+   "Để gối rơi sang hai bên.",
+   "Gập nhẹ từ hông ra trước và giữ."
+  ],
+  "breathing": "Thở chậm, thả lỏng háng khi thở ra.",
+  "mistakes": [
+   {
+    "error": "Nhún gối liên tục",
+    "fix": "Giữ yên"
+   },
+   {
+    "error": "Gù lưng",
+    "fix": "Ngồi trên khối kê cao"
+   }
+  ],
+  "safety": "Không dùng tay ấn mạnh gối.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "muscle": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "fatloss": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "health": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   }
+  },
+  "alternatives": [
+   "adductor-rock-back",
+   "lateral-lunge-shift",
+   "pigeon-stretch"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "standing-calf-stretch",
+  "name": "Giãn bắp chân với tường",
+  "nameEn": "Standing Calf Stretch",
+  "group": "stretch",
+  "primary": [
+   "calves"
+  ],
+  "secondary": [],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "stretch",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": true,
+  "steps": [
+   "Chống tay vào tường, một chân lùi sau.",
+   "Gót sau ép xuống sàn, gối sau thẳng.",
+   "Nghiêng người về tường đến khi bắp chân căng.",
+   "Nửa thời gian sau hơi gập gối sau để giãn phần sâu, rồi đổi chân."
+  ],
+  "breathing": "Thở đều.",
+  "mistakes": [
+   {
+    "error": "Mũi chân xoay ra",
+    "fix": "Hướng mũi chân thẳng trước"
+   },
+   {
+    "error": "Gót nhấc",
+    "fix": "Lùi chân ít hơn"
+   }
+  ],
+  "safety": "Đau gân gót thì chỉ căng rất nhẹ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "muscle": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "fatloss": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "health": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   }
+  },
+  "alternatives": [
+   "ankle-knee-to-wall",
+   "seated-hamstring-stretch",
+   "lying-hamstring-stretch"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "cobra-stretch",
+  "name": "Tư thế rắn hổ mang",
+  "nameEn": "Cobra Stretch",
+  "group": "stretch",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "chest_mid"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "stretch",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Nằm sấp, tay đặt cạnh ngực.",
+   "Duỗi tay nâng ngực lên, hông vẫn chạm sàn.",
+   "Hạ vai xa tai.",
+   "Giữ ở mức bụng căng nhẹ."
+  ],
+  "breathing": "Thở chậm, không nín.",
+  "mistakes": [
+   {
+    "error": "Gập gãy lưng dưới",
+    "fix": "Nâng thấp, chống bằng cẳng tay"
+   },
+   {
+    "error": "Ngửa cổ",
+    "fix": "Nhìn thẳng trước"
+   }
+  ],
+  "safety": "Đau lưng khi ngửa thì bỏ qua bài này.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "muscle": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "fatloss": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "health": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   }
+  },
+  "alternatives": [
+   "childs-pose",
+   "cat-cow",
+   "hip-flexor-stretch"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "lying-spinal-twist",
+  "name": "Nằm vặn mình",
+  "nameEn": "Lying Spinal Twist",
+  "group": "stretch",
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "lower_back",
+   "glutes"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "stretch",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": true,
+  "steps": [
+   "Nằm ngửa, tay dang ngang.",
+   "Gập một gối, đưa chéo sang bên đối diện.",
+   "Giữ vai chạm sàn, đầu quay ngược lại.",
+   "Giữ rồi đổi bên."
+  ],
+  "breathing": "Thở ra cho gối hạ dần.",
+  "mistakes": [
+   {
+    "error": "Vai nhấc khỏi sàn",
+    "fix": "Giảm độ vặn"
+   },
+   {
+    "error": "Ép gối xuống",
+    "fix": "Kê gối mềm dưới đầu gối"
+   }
+  ],
+  "safety": "Có vấn đề đĩa đệm thì hỏi chuyên viên trước.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "muscle": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "fatloss": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   },
+   "health": {
+    "sets": "1–3",
+    "reps": "không áp dụng",
+    "time": "20–40 giây",
+    "rest": "10–15 giây"
+   }
+  },
+  "alternatives": [
+   "childs-pose",
+   "open-book",
+   "figure-four-stretch"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ }
+]

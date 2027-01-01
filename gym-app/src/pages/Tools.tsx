@@ -1,0 +1,20 @@
+import { useState } from 'react'
+import { useStore } from '../lib/store'
+import { epley, fromUnit, LB, toUnit, warmupSets } from '../lib/logic'
+import { getEx } from '../lib/data'
+import { kgText, vn } from '../lib/format'
+import { Card, Empty, Field, H2, NumInput, Page, Seg, Stepper } from '../components/ui'
+import { PlateView } from '../components/shared'
+
+export default function Tools() {
+  const { gym, settings: { unit } } = useStore(), [tab, setTab] = useState<'plate' | 'warm' | 'unit' | 'rm'>('plate'), u = (kg: number) => toUnit(kg, unit)
+  const bars: [string, number][] = [['Thanh của phòng gym', gym.barKg], ['Thanh EZ', 10], ['Thanh trap', 25], ['Máy Smith', 0]]
+  const [bar, setBar] = useState(0), [total, setTotal] = useState(unit === 'lb' ? 135 : 60), [work, setWork] = useState(unit === 'lb' ? 135 : 60), [kg, setKg] = useState<number | null>(60), [rk, setRk] = useState(unit === 'lb' ? 135 : 60), [rr, setRr] = useState(5)
+  const warm = warmupSets(getEx('bench-press'), gym, unit, fromUnit(work, unit)), rm = epley(rk, rr)
+  return <Page title="Công cụ" back><Seg label="Công cụ" value={tab} onChange={setTab} options={[['plate', 'Bánh tạ'], ['warm', 'Khởi động'], ['unit', 'kg/lb'], ['rm', '1RM']]} />
+    {tab === 'plate' && <Card className="space-y-4"><H2>Lắp bánh tạ</H2>{gym.plates.length ? <><Field label="Loại thanh"><select className="field" value={bar} onChange={e => setBar(+e.target.value)}>{bars.map(([t, k], i) => <option key={t} value={i}>{t} ({vn(u(k), 1)} {unit})</option>)}</select></Field><Stepper label="Tổng trọng lượng" unit={unit} value={total} step={unit === 'lb' ? 5 : 2.5} max={1000} onChange={setTotal} /><PlateView total={total} bar={u(bars[bar][1])} /><p className="text-sm text-ink2">Bánh tạ lấy từ "{gym.name}". Cân nặng thanh EZ, thanh trap và máy Smith khác nhau tùy hãng, hãy xem số ghi trên thanh.</p></> : <Empty title={`"${gym.name}" chưa có bánh tạ`}>Thêm bánh trong Cài đặt, mục Phòng gym.</Empty>}</Card>}
+    {tab === 'warm' && <Card className="space-y-4"><H2>Hiệp khởi động với tạ đòn</H2><Stepper label="Mức tạ hiệp chính" unit={unit} value={work} step={unit === 'lb' ? 5 : 2.5} max={1000} onChange={setWork} />{warm.length ? <ol className="divide-y divide-line">{warm.map((w, i) => <li key={i} className="flex min-h-12 items-center justify-between"><span className="num text-xl">{kgText(w.kg, unit)} × {w.reps}</span><span className="text-ink2">{w.pct}%</span></li>)}</ol> : <p className="text-ink2">Mức này gần bằng thanh không, chỉ cần khởi động khớp rồi vào bài.</p>}<p className="text-sm text-ink2">Nghỉ 30–60 giây giữa các hiệp. Hiệp khởi động không tính vào khối lượng và kỷ lục.</p></Card>}
+    {tab === 'unit' && <Card className="space-y-4"><H2>Đổi kg và lb</H2><div className="grid grid-cols-2 gap-3"><Field label="Kilogram (kg)"><NumInput label="Kilogram" value={kg} onChange={setKg} className="!min-h-16 !text-3xl" /></Field><Field label="Pound (lb)"><NumInput label="Pound" value={kg == null ? null : kg * LB} onChange={v => setKg(v == null ? null : v / LB)} className="!min-h-16 !text-3xl" /></Field></div><p className="text-sm text-ink2">1 kg = 2,2046 lb. Đổi đơn vị của cả app trong Cài đặt.</p></Card>}
+    {tab === 'rm' && <Card className="space-y-4"><H2>1RM ước tính</H2><div className="grid grid-cols-1 gap-3 min-[360px]:grid-cols-2"><Stepper label="Tạ" unit={unit} value={rk} step={unit === 'lb' ? 5 : 2.5} max={1000} onChange={setRk} /><Stepper label="Số lần" value={rr} step={1} min={1} max={12} onChange={v => setRr(Math.min(12, Math.max(1, Math.round(v))))} /></div><p className="text-center"><span className="num text-5xl">{vn(rm)}</span> {unit}</p><ul className="divide-y divide-line">{[95, 90, 85, 80, 75, 70, 65, 60].map(p => <li key={p} className="flex min-h-10 items-center justify-between"><span>{p}%</span><span className="num text-xl">{vn((rm * p) / 100)} {unit}</span></li>)}</ul><p className="text-sm text-ink2">Công thức Epley, kém chính xác khi số lần cao. Không thử 1RM khi tập một mình.</p></Card>}
+  </Page>
+}

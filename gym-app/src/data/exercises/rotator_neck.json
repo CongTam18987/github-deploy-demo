@@ -1,0 +1,622 @@
+[
+ {
+  "id": "face-pull",
+  "name": "Kéo cáp về mặt",
+  "nameEn": "Face Pull",
+  "group": "rotator_neck",
+  "primary": [
+   "rotator_cuff"
+  ],
+  "secondary": [
+   "delt_rear",
+   "mid_back"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đặt ròng rọc ngang mặt, gắn dây thừng.",
+   "Nắm dây ngón cái hướng về người, lùi một bước.",
+   "Kéo dây về hai bên tai, khuỷu cao.",
+   "Xoay cẳng tay ra sau ở cuối nhịp, giữ 1 giây.",
+   "Đưa về chậm."
+  ],
+  "breathing": "Thở ra khi kéo, hít vào khi về.",
+  "mistakes": [
+   {
+    "error": "Kéo về cổ với khuỷu thấp",
+    "fix": "Nâng khuỷu ngang vai"
+   },
+   {
+    "error": "Ngả người ra sau",
+    "fix": "Giảm tạ, đứng chân trước chân sau"
+   }
+  ],
+  "safety": "Dùng tạ nhẹ, 12–20 lần có kiểm soát.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "band-pull-apart",
+   "reverse-pec-deck",
+   "prone-ytw"
+  ],
+  "easier": "band-pull-apart",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "cable-external-rotation",
+  "name": "Xoay ngoài vai với cáp",
+  "nameEn": "Cable External Rotation",
+  "group": "rotator_neck",
+  "primary": [
+   "rotator_cuff"
+  ],
+  "secondary": [
+   "delt_rear"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Đặt ròng rọc ngang khuỷu, đứng nghiêng, tay xa máy cầm tay cầm.",
+   "Kẹp khăn giữa khuỷu và sườn, khuỷu gập 90°.",
+   "Xoay cẳng tay ra ngoài.",
+   "Về chậm rồi đổi bên khi đủ."
+  ],
+  "breathing": "Thở ra khi xoay ra, hít vào khi về.",
+  "mistakes": [
+   {
+    "error": "Khuỷu rời sườn",
+    "fix": "Giữ khăn không rơi"
+   },
+   {
+    "error": "Dùng tạ nặng",
+    "fix": "Chọn nấc nhỏ nhất"
+   }
+  ],
+  "safety": "Đau vai kéo dài cần được khám, không tự tập qua cơn đau.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "band-external-rotation",
+   "side-lying-external-rotation",
+   "face-pull"
+  ],
+  "easier": "band-external-rotation",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "cable-internal-rotation",
+  "name": "Xoay trong vai với cáp",
+  "nameEn": "Cable Internal Rotation",
+  "group": "rotator_neck",
+  "primary": [
+   "rotator_cuff"
+  ],
+  "secondary": [
+   "chest_mid"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Ròng rọc ngang khuỷu, tay gần máy cầm tay cầm.",
+   "Khuỷu gập 90° sát sườn.",
+   "Xoay cẳng tay vào trước bụng.",
+   "Trở ra chậm rồi đổi bên."
+  ],
+  "breathing": "Thở ra khi xoay vào, hít vào khi ra.",
+  "mistakes": [
+   {
+    "error": "Xoay cả thân",
+    "fix": "Siết bụng, chỉ cẳng tay di chuyển"
+   },
+   {
+    "error": "Cổ tay gập",
+    "fix": "Giữ cổ tay thẳng"
+   }
+  ],
+  "safety": "Không xoay ra quá mức gây căng trước vai.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "cable-external-rotation",
+   "scapular-push-up",
+   "wall-slide"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "side-lying-external-rotation",
+  "name": "Xoay ngoài vai nằm nghiêng",
+  "nameEn": "Side-Lying External Rotation",
+  "group": "rotator_neck",
+  "primary": [
+   "rotator_cuff"
+  ],
+  "secondary": [
+   "delt_rear"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Nằm nghiêng, tay trên cầm tạ nhẹ, khuỷu gập 90° tựa sườn.",
+   "Kê khăn dưới khuỷu.",
+   "Xoay cẳng tay lên đến gần ngang thân.",
+   "Hạ 3 giây rồi đổi bên khi đủ."
+  ],
+  "breathing": "Thở ra khi nâng, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Lăn người ra sau",
+    "fix": "Giữ vai và hông xếp chồng"
+   },
+   {
+    "error": "Tạ quá nặng",
+    "fix": "Dùng 1–3 kg"
+   }
+  ],
+  "safety": "Dừng nếu đau sâu trong khớp vai.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "cable-external-rotation",
+   "band-external-rotation",
+   "prone-ytw"
+  ],
+  "easier": "band-external-rotation",
+  "harder": "cable-external-rotation",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "band-external-rotation",
+  "name": "Xoay ngoài vai với dây",
+  "nameEn": "Band External Rotation",
+  "group": "rotator_neck",
+  "primary": [
+   "rotator_cuff"
+  ],
+  "secondary": [
+   "delt_rear"
+  ],
+  "equipment": [
+   "band"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng thẳng, hai tay nắm dây, khuỷu gập 90° sát sườn.",
+   "Lòng bàn tay ngửa.",
+   "Kéo hai tay ra ngoài, bả vai hơi khép.",
+   "Giữ 1 giây rồi về chậm."
+  ],
+  "breathing": "Thở ra khi kéo, hít vào khi về.",
+  "mistakes": [
+   {
+    "error": "Khuỷu rời thân",
+    "fix": "Kẹp khăn hai bên"
+   },
+   {
+    "error": "Ưỡn lưng",
+    "fix": "Giữ xương sườn xuống"
+   }
+  ],
+  "safety": "Khởi động tốt trước buổi đẩy ngực, vai.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "cable-external-rotation",
+   "side-lying-external-rotation",
+   "band-pull-apart"
+  ],
+  "easier": null,
+  "harder": "side-lying-external-rotation",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "prone-ytw",
+  "name": "Nâng tay Y-T-W nằm sấp",
+  "nameEn": "Prone Y-T-W",
+  "group": "rotator_neck",
+  "primary": [
+   "rotator_cuff"
+  ],
+  "secondary": [
+   "traps",
+   "mid_back",
+   "delt_rear"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Nằm sấp, trán kê khăn.",
+   "Nâng tay thành chữ Y, giữ 2 giây.",
+   "Chuyển sang chữ T, rồi chữ W, mỗi chữ giữ 2 giây.",
+   "Hạ tay, mỗi vòng ba chữ tính một lần."
+  ],
+  "breathing": "Thở ra khi nâng, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Nhún vai",
+    "fix": "Kéo bả vai xuống trước khi nâng"
+   },
+   {
+    "error": "Ngửa cổ",
+    "fix": "Trán luôn hướng xuống"
+   }
+  ],
+  "safety": "Chỉ cần nâng vài cm, không cần tạ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "y-raise",
+   "wall-slide",
+   "band-pull-apart"
+  ],
+  "easier": "wall-slide",
+  "harder": "y-raise",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "chin-tuck",
+  "name": "Thu cằm",
+  "nameEn": "Chin Tuck",
+  "group": "rotator_neck",
+  "primary": [
+   "neck"
+  ],
+  "secondary": [
+   "traps"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "mobility",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Ngồi hoặc đứng thẳng, mắt nhìn ngang.",
+   "Kéo cằm lùi về sau như tạo hai cằm.",
+   "Giữ 3–5 giây.",
+   "Thả lỏng rồi lặp lại."
+  ],
+  "breathing": "Thở đều trong lúc giữ.",
+  "mistakes": [
+   {
+    "error": "Cúi đầu xuống",
+    "fix": "Giữ mắt nhìn ngang, chỉ trượt cằm ra sau"
+   },
+   {
+    "error": "Gồng quá mạnh",
+    "fix": "Chỉ dùng 30–50% sức"
+   }
+  ],
+  "safety": "Dừng nếu chóng mặt, tê tay hoặc đau đầu.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "muscle": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "fatloss": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "health": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   }
+  },
+  "alternatives": [
+   "neck-isometric",
+   "upper-trap-stretch",
+   "wall-slide"
+  ],
+  "easier": null,
+  "harder": "neck-isometric",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "neck-isometric",
+  "name": "Gồng cổ tĩnh bốn hướng",
+  "nameEn": "Isometric Neck Hold",
+  "group": "rotator_neck",
+  "primary": [
+   "neck"
+  ],
+  "secondary": [
+   "traps"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Ngồi thẳng, đặt lòng bàn tay lên trán.",
+   "Ấn đầu vào tay, tay cản để đầu không di chuyển.",
+   "Chia đều thời gian cho bốn hướng: trước, sau, trái, phải.",
+   "Tăng và giảm lực từ từ."
+  ],
+  "breathing": "Thở đều, tuyệt đối không nín.",
+  "mistakes": [
+   {
+    "error": "Ấn hết sức",
+    "fix": "Chỉ dùng khoảng 50% sức"
+   },
+   {
+    "error": "Đầu lệch khỏi trục",
+    "fix": "Giữ tai thẳng trên vai"
+   }
+  ],
+  "safety": "Không tập khi vừa chấn thương cổ. Dừng nếu đau lan xuống tay.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "không áp dụng",
+    "time": "20–40 giây, biến thể khó",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "30–60 giây",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "không áp dụng",
+    "time": "15–30 giây",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "chin-tuck",
+   "upper-trap-stretch",
+   "dumbbell-shrug"
+  ],
+  "easier": "chin-tuck",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ }
+]

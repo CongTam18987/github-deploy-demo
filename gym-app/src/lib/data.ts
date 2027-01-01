@@ -1,0 +1,46 @@
+import type { EquipmentInfo, Exercise, Gym, Program } from '../types'
+import equipmentJson from '../data/equipment.json'
+import programsJson from '../data/programs.json'
+
+const files = import.meta.glob<Exercise[]>('../data/exercises/*.json', { eager: true, import: 'default' })
+const ORDER = ['chest', 'back', 'shoulders', 'biceps', 'triceps', 'forearms', 'quads', 'hamstrings', 'glutes', 'adductors', 'calves', 'core', 'calisthenics', 'cardio', 'carry', 'olympic', 'rotator_neck', 'mobility', 'stretch']
+export const BUILTIN: Exercise[] = ORDER.flatMap(g => files[`../data/exercises/${g}.json`])
+export const EQUIPMENT = equipmentJson as EquipmentInfo[]
+export const PROGRAMS = programsJson as Program[]
+export const EQ = new Map(EQUIPMENT.map(e => [e.id, e]))
+
+const builtinMap = new Map(BUILTIN.map(e => [e.id, e]))
+let custom: Exercise[] = []
+let map = builtinMap
+/** Đồng bộ bài tự tạo từ IndexedDB vào bộ nhớ để tra cứu nhanh */
+export function setCustom(list: Exercise[]) { custom = list; map = new Map([...builtinMap, ...list.map(e => [e.id, e] as const)]) }
+export const allExercises = () => [...custom, ...BUILTIN]
+export const isBuiltin = (id: string) => builtinMap.has(id)
+const MISSING = (id: string): Exercise => ({ ...BUILTIN[0], id, name: 'Bài đã xóa', nameEn: 'Deleted exercise', group: 'core', primary: ['full_body'], secondary: [], equipment: ['none'], alternatives: [], easier: null, harder: null, illustration: 'muscle', steps: [], mistakes: [], bail: null, safety: '', breathing: '', volumeFactor: 1, assisted: false, needsCoach: false, unilateral: false, custom: true })
+export const getEx = (id: string): Exercise => map.get(id) ?? MISSING(id)
+export const hasEx = (id: string) => map.has(id)
+
+/** Ghế dốc lên đa phần hạ phẳng được nên tính là có ghế phẳng. */
+export function gymHas(gym: Gym | undefined, eq: string) {
+  if (!gym || eq === 'none') return true
+  return gym.equipment.includes(eq) || (eq === 'bench_flat' && gym.equipment.includes('bench_incline'))
+}
+export const available = (ex: Exercise, gym?: Gym) => ex.equipment.every(q => gymHas(gym, q))
+
+export const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/[^a-z0-9]+/g, ' ').trim()
+const hay = new WeakMap<Exercise, string>()
+export function searchText(e: Exercise) {
+  let h = hay.get(e)
+  if (!h) { h = norm(`${e.name} ${e.nameEn} ${e.equipment.map(q => EQ.get(q)?.name).join(' ')}`); hay.set(e, h) }
+  return h
+}
+export function search(list: Exercise[], q: string) {
+  const words = norm(q).split(' ').filter(Boolean)
+  if (!words.length) return list
+  const nq = words.join(' ')
+  const score = (e: Exercise) => { const n = norm(e.name), en = norm(e.nameEn); return n === nq || en === nq ? 0 : n.startsWith(nq) || en.startsWith(nq) ? 1 : n.includes(nq) || en.includes(nq) ? 2 : 3 }
+  return list.filter(e => { const h = searchText(e); return words.every(w => h.includes(w)) }).sort((a, b) => score(a) - score(b))
+}
+
+/** Bài phổ biến, được ưu tiên khi tạo buổi tập nhanh */
+export const COMMON = new Set('bench-press dumbbell-bench-press incline-bench-press incline-dumbbell-press machine-chest-press cable-crossover push-up knee-push-up incline-push-up parallel-bar-dip bench-dip lat-pulldown pull-up barbell-row seated-cable-row dumbbell-row dumbbell-bent-over-row deadlift romanian-deadlift back-extension overhead-press dumbbell-shoulder-press lateral-raise front-raise face-pull barbell-curl dumbbell-curl hammer-curl triceps-pushdown overhead-dumbbell-extension skull-crusher back-squat front-squat goblet-squat bodyweight-squat leg-press leg-extension lying-leg-curl bulgarian-split-squat reverse-lunge walking-lunge step-up hip-thrust glute-bridge standing-calf-raise plank crunch hanging-knee-raise lying-leg-raise mountain-climber kettlebell-swing farmers-walk jumping-jack bird-dog dead-bug'.split(' '))

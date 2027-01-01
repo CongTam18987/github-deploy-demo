@@ -1,0 +1,604 @@
+[
+ {
+  "id": "standing-calf-raise",
+  "name": "Nhón bắp chân đứng trên máy",
+  "nameEn": "Standing Calf Raise Machine",
+  "group": "calves",
+  "primary": [
+   "calves"
+  ],
+  "secondary": [],
+  "equipment": [
+   "calf_machine"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đặt vai dưới đệm, mũi chân trên bậc, gót thò ra ngoài.",
+   "Đứng thẳng, gối gần thẳng.",
+   "Nhón lên cao nhất có thể.",
+   "Giữ 1 giây rồi hạ gót xuống dưới mức bậc."
+  ],
+  "breathing": "Thở ra khi nhón, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Nhún nảy",
+    "fix": "Dừng rõ ở cả hai đầu"
+   },
+   {
+    "error": "Gập gối giúp sức",
+    "fix": "Giữ góc gối cố định"
+   }
+  ],
+  "safety": "Hạ gót từ từ để bảo vệ gân gót.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "seated-calf-raise",
+   "smith-calf-raise",
+   "dumbbell-calf-raise"
+  ],
+  "easier": "dumbbell-calf-raise",
+  "harder": "single-leg-calf-raise",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "seated-calf-raise",
+  "name": "Nhón bắp chân ngồi trên máy",
+  "nameEn": "Seated Calf Raise",
+  "group": "calves",
+  "primary": [
+   "calves"
+  ],
+  "secondary": [],
+  "equipment": [
+   "calf_machine"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Ngồi, đệm đặt trên đùi sát gối, mũi chân trên bậc.",
+   "Mở chốt an toàn.",
+   "Hạ gót xuống đến khi bắp chân căng.",
+   "Nhón lên cao, giữ 1 giây."
+  ],
+  "breathing": "Thở ra khi nhón, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Biên độ nửa vời",
+    "fix": "Giảm tạ để lên xuống hết"
+   },
+   {
+    "error": "Dùng tay kéo đệm",
+    "fix": "Đặt tay nhẹ trên tay vịn"
+   }
+  ],
+  "safety": "Cài chốt trước khi rút chân ra.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "standing-calf-raise",
+   "leg-press-calf-raise",
+   "dumbbell-calf-raise"
+  ],
+  "easier": "dumbbell-calf-raise",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "leg-press-calf-raise",
+  "name": "Nhón bắp chân trên máy đạp đùi",
+  "nameEn": "Leg Press Calf Raise",
+  "group": "calves",
+  "primary": [
+   "calves"
+  ],
+  "secondary": [],
+  "equipment": [
+   "leg_press"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Ngồi máy đạp đùi, duỗi chân gần thẳng.",
+   "Dịch để chỉ mũi chân tựa mép dưới bàn đạp.",
+   "Đẩy bàn đạp bằng mũi chân.",
+   "Thu về chậm đến khi bắp chân căng."
+  ],
+  "breathing": "Thở ra khi đẩy, hít vào khi thu.",
+  "mistakes": [
+   {
+    "error": "Mở chốt an toàn hoàn toàn",
+    "fix": "Giữ chốt an toàn ở vị trí khóa phòng chân trượt"
+   },
+   {
+    "error": "Khóa cứng gối",
+    "fix": "Chùng gối nhẹ"
+   }
+  ],
+  "safety": "Mang giày bám tốt; chân trượt là rủi ro lớn nhất.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "standing-calf-raise",
+   "seated-calf-raise",
+   "smith-calf-raise"
+  ],
+  "easier": "dumbbell-calf-raise",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "single-leg-calf-raise",
+  "name": "Nhón bắp chân một chân",
+  "nameEn": "Single-Leg Calf Raise",
+  "group": "calves",
+  "primary": [
+   "calves"
+  ],
+  "secondary": [],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "squat",
+  "log": "reps",
+  "unilateral": true,
+  "steps": [
+   "Đứng một chân trên mép bậc thang, tay vịn tường.",
+   "Hạ gót xuống dưới mức bậc.",
+   "Nhón lên cao nhất, giữ 1 giây.",
+   "Hạ chậm, đủ số lần thì đổi chân."
+  ],
+  "breathing": "Thở ra khi nhón, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Nghiêng người sang bên",
+    "fix": "Vịn tay và giữ hông cân"
+   },
+   {
+    "error": "Lật cổ chân ra ngoài",
+    "fix": "Dồn lực vào ngón cái và ngón hai"
+   }
+  ],
+  "safety": "Chọn bậc chắc, có chỗ vịn.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "dumbbell-calf-raise",
+   "standing-calf-raise",
+   "bodyweight-calf-raise"
+  ],
+  "easier": "bodyweight-calf-raise",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "dumbbell-calf-raise",
+  "name": "Nhón bắp chân cầm tạ đơn",
+  "nameEn": "Dumbbell Calf Raise",
+  "group": "calves",
+  "primary": [
+   "calves"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng thẳng, hai tay cầm tạ bên hông.",
+   "Chân rộng bằng hông, có thể kê mũi chân lên bánh tạ.",
+   "Nhón gót lên cao.",
+   "Giữ 1 giây rồi hạ chậm."
+  ],
+  "breathing": "Thở ra khi nhón, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Chao người",
+    "fix": "Nhìn một điểm cố định, tập gần tường"
+   },
+   {
+    "error": "Nhón nhanh",
+    "fix": "Nhịp 2 giây lên, 2 giây xuống"
+   }
+  ],
+  "safety": "Đặt tạ xuống bằng cách gập gối.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "standing-calf-raise",
+   "single-leg-calf-raise",
+   "smith-calf-raise"
+  ],
+  "easier": "bodyweight-calf-raise",
+  "harder": "standing-calf-raise",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "smith-calf-raise",
+  "name": "Nhón bắp chân máy Smith",
+  "nameEn": "Smith Machine Calf Raise",
+  "group": "calves",
+  "primary": [
+   "calves"
+  ],
+  "secondary": [],
+  "equipment": [
+   "smith"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đặt một bục thấp hoặc bánh tạ dưới thanh.",
+   "Thanh trên cầu vai, mũi chân trên bục.",
+   "Mở khóa, hạ gót xuống.",
+   "Nhón cao, giữ 1 giây rồi hạ chậm."
+  ],
+  "breathing": "Thở ra khi nhón, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Bục trượt",
+    "fix": "Dùng bục cao su, bánh tạ phẳng"
+   },
+   {
+    "error": "Chùng gối nhún",
+    "fix": "Giữ gối gần thẳng"
+   }
+  ],
+  "safety": "Cài chốt an toàn thấp hơn vai vài cm.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "standing-calf-raise",
+   "dumbbell-calf-raise",
+   "leg-press-calf-raise"
+  ],
+  "easier": "dumbbell-calf-raise",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "bodyweight-calf-raise",
+  "name": "Nhón gót hai chân",
+  "nameEn": "Bodyweight Calf Raise",
+  "group": "calves",
+  "primary": [
+   "calves"
+  ],
+  "secondary": [],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "squat",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng thẳng, tay vịn nhẹ tường.",
+   "Chân rộng bằng hông.",
+   "Nhón gót lên cao nhất.",
+   "Giữ 2 giây rồi hạ 3 giây."
+  ],
+  "breathing": "Thở ra khi nhón, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Dồn lực ra ngón út",
+    "fix": "Ép đều ngón cái và ngón út"
+   },
+   {
+    "error": "Làm vội",
+    "fix": "Đếm nhịp rõ ràng"
+   }
+  ],
+  "safety": "Đau gân gót kéo dài thì nên đi khám.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "single-leg-calf-raise",
+   "dumbbell-calf-raise",
+   "jump-rope"
+  ],
+  "easier": null,
+  "harder": "single-leg-calf-raise",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "tibialis-raise",
+  "name": "Nâng mũi chân tựa tường",
+  "nameEn": "Tibialis Raise",
+  "group": "calves",
+  "primary": [
+   "calves"
+  ],
+  "secondary": [],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "squat",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Tựa lưng vào tường, bước chân ra trước khoảng 30 cm.",
+   "Giữ gối thẳng.",
+   "Kéo mũi chân về phía ống chân, chỉ gót chạm sàn.",
+   "Hạ chậm trước khi bàn chân chạm sàn."
+  ],
+  "breathing": "Thở ra khi nâng, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Gập hông hỗ trợ",
+    "fix": "Ép mông và lưng vào tường"
+   },
+   {
+    "error": "Biên độ ngắn",
+    "fix": "Đứng gần tường hơn cho dễ"
+   }
+  ],
+  "safety": "Tập cơ cẳng chân trước, bổ trợ tốt cho người chạy bộ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "bodyweight-calf-raise",
+   "single-leg-calf-raise",
+   "ankle-knee-to-wall"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ }
+]

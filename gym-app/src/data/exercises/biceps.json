@@ -1,0 +1,1163 @@
+[
+ {
+  "id": "barbell-curl",
+  "name": "Cuốn tay trước tạ đòn",
+  "nameEn": "Barbell Curl",
+  "group": "biceps",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng thẳng, nắm thanh ngửa tay rộng bằng vai.",
+   "Giữ khuỷu sát sườn, gồng bụng.",
+   "Cuốn thanh lên đến ngang ngực.",
+   "Siết bắp tay rồi hạ chậm đến khi tay thẳng."
+  ],
+  "breathing": "Thở ra khi cuốn lên, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Ngả lưng lấy đà",
+    "fix": "Tựa lưng vào tường hoặc giảm tạ"
+   },
+   {
+    "error": "Khuỷu trôi ra trước",
+    "fix": "Ghim khuỷu cạnh sườn"
+   }
+  ],
+  "safety": "Nếu đau cổ tay với thanh thẳng, chuyển sang thanh EZ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "ez-bar-curl",
+   "dumbbell-curl",
+   "cable-curl"
+  ],
+  "easier": "dumbbell-curl",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "ez-bar-curl",
+  "name": "Cuốn tay trước thanh EZ",
+  "nameEn": "EZ-Bar Curl",
+  "group": "biceps",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "ez_bar"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Nắm phần nghiêng của thanh EZ, tay rộng bằng vai.",
+   "Đứng thẳng, khuỷu sát thân.",
+   "Cuốn thanh lên bằng lực bắp tay.",
+   "Dừng ngắn ở trên rồi hạ 2–3 giây."
+  ],
+  "breathing": "Thở ra khi cuốn, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Hạ nửa chừng",
+    "fix": "Duỗi tay gần hết ở mỗi lần"
+   },
+   {
+    "error": "Nhấc vai khi cuốn",
+    "fix": "Hạ vai, giảm tạ"
+   }
+  ],
+  "safety": "Khóa hai đầu thanh bằng vòng chặn vì thanh EZ dễ nghiêng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "barbell-curl",
+   "dumbbell-curl",
+   "cable-curl"
+  ],
+  "easier": "dumbbell-curl",
+  "harder": "barbell-curl",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "dumbbell-curl",
+  "name": "Cuốn tay trước tạ đơn",
+  "nameEn": "Dumbbell Curl",
+  "group": "biceps",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng hoặc ngồi, mỗi tay một quả tạ bên hông.",
+   "Vừa cuốn lên vừa xoay lòng bàn tay hướng lên trần.",
+   "Siết bắp tay khi tạ ngang vai.",
+   "Hạ chậm và xoay về vị trí đầu."
+  ],
+  "breathing": "Thở ra khi cuốn, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Vung tạ",
+    "fix": "Cuốn từng tay hoặc giảm tạ"
+   },
+   {
+    "error": "Khuỷu đưa ra sau",
+    "fix": "Giữ khuỷu thẳng dưới vai"
+   }
+  ],
+  "safety": "Hạ tạ có kiểm soát để bảo vệ gân khuỷu.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "ez-bar-curl",
+   "hammer-curl",
+   "cable-curl"
+  ],
+  "easier": "band-curl",
+  "harder": "incline-dumbbell-curl",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "hammer-curl",
+  "name": "Cuốn tay búa",
+  "nameEn": "Hammer Curl",
+  "group": "biceps",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng thẳng, tạ bên hông, lòng bàn tay đối nhau.",
+   "Giữ nguyên hướng bàn tay, cuốn tạ lên vai.",
+   "Dừng ngắn ở điểm cao.",
+   "Hạ chậm đến khi tay thẳng."
+  ],
+  "breathing": "Thở ra khi cuốn, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Xoay cổ tay giữa chừng",
+    "fix": "Giữ ngón cái luôn hướng lên"
+   },
+   {
+    "error": "Lắc người",
+    "fix": "Siết mông và bụng"
+   }
+  ],
+  "safety": "Phù hợp với người khó chịu cổ tay khi cuốn ngửa tay.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "rope-hammer-curl",
+   "dumbbell-curl",
+   "reverse-curl"
+  ],
+  "easier": "band-curl",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "incline-dumbbell-curl",
+  "name": "Cuốn tay trước nằm ghế dốc",
+  "nameEn": "Incline Dumbbell Curl",
+  "group": "biceps",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench_incline"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Chỉnh ghế dốc 45–60°, tựa lưng, tay thả thẳng phía sau thân.",
+   "Lòng bàn tay hướng ra trước.",
+   "Cuốn tạ lên mà cánh tay trên không di chuyển.",
+   "Hạ thật chậm để bắp tay giãn hết."
+  ],
+  "breathing": "Thở ra khi cuốn, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Khuỷu đưa ra trước",
+    "fix": "Giữ cánh tay vuông góc sàn"
+   },
+   {
+    "error": "Nhấc vai khỏi ghế",
+    "fix": "Siết nhẹ bả vai vào đệm"
+   }
+  ],
+  "safety": "Bắp tay bị kéo dài nhiều; dùng tạ nhẹ hơn cuốn đứng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "dumbbell-curl",
+   "preacher-curl",
+   "cable-curl"
+  ],
+  "easier": "dumbbell-curl",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "concentration-curl",
+  "name": "Cuốn tay tập trung",
+  "nameEn": "Concentration Curl",
+  "group": "biceps",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench_flat"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Ngồi trên ghế, hai chân dạng rộng.",
+   "Tựa mặt sau cánh tay vào mặt trong đùi.",
+   "Cuốn tạ lên vai, siết bắp tay.",
+   "Hạ chậm đến khi tay thẳng, xong thì đổi tay."
+  ],
+  "breathing": "Thở ra khi cuốn, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Ngả thân để nâng tạ",
+    "fix": "Giữ thân cố định, giảm tạ"
+   },
+   {
+    "error": "Khuỷu trượt khỏi đùi",
+    "fix": "Tì chắc ngay trên khuỷu"
+   }
+  ],
+  "safety": "Giữ lưng thẳng, gập từ hông thay vì gù lưng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "dumbbell-preacher-curl",
+   "dumbbell-curl",
+   "cable-curl"
+  ],
+  "easier": "dumbbell-curl",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "preacher-curl",
+  "name": "Cuốn tay trên ghế preacher",
+  "nameEn": "Preacher Curl",
+  "group": "biceps",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "ez_bar",
+   "preacher_bench"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Chỉnh ghế để nách tựa sát mép trên của đệm.",
+   "Nắm thanh EZ, cánh tay ép xuống đệm.",
+   "Cuốn thanh lên đến khi cẳng tay gần thẳng đứng.",
+   "Hạ chậm đến khi tay gần thẳng."
+  ],
+  "breathing": "Thở ra khi cuốn, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Duỗi tay bật mạnh ở điểm dưới",
+    "fix": "Dừng khi khuỷu còn hơi chùng"
+   },
+   {
+    "error": "Nhấc mông khỏi ghế",
+    "fix": "Giảm tạ, ngồi chắc"
+   }
+  ],
+  "safety": "Điểm thấp nhất dồn lực lớn vào gân bắp tay, không thả rơi.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "dumbbell-preacher-curl",
+   "concentration-curl",
+   "spider-curl"
+  ],
+  "easier": "dumbbell-preacher-curl",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "dumbbell-preacher-curl",
+  "name": "Cuốn một tay trên ghế preacher",
+  "nameEn": "Single-Arm Dumbbell Preacher Curl",
+  "group": "biceps",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "dumbbell",
+   "preacher_bench"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Ngồi ghế preacher, đặt một cánh tay lên đệm.",
+   "Lòng bàn tay ngửa, cầm tạ với tay gần thẳng.",
+   "Cuốn tạ lên vai, giữ cánh tay dính đệm.",
+   "Hạ chậm 3 giây rồi đổi tay."
+  ],
+  "breathing": "Thở ra khi cuốn, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Xoay vai để nâng",
+    "fix": "Giữ vai vuông góc với đệm"
+   },
+   {
+    "error": "Cổ tay gập vào",
+    "fix": "Khóa cổ tay thẳng"
+   }
+  ],
+  "safety": "Tay còn lại có thể đỡ nhẹ ở lần cuối.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "preacher-curl",
+   "concentration-curl",
+   "dumbbell-curl"
+  ],
+  "easier": "concentration-curl",
+  "harder": "preacher-curl",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "cable-curl",
+  "name": "Cuốn tay trước với cáp",
+  "nameEn": "Cable Curl",
+  "group": "biceps",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Gắn thanh thẳng hoặc thanh EZ vào ròng rọc thấp.",
+   "Đứng cách máy một bước, khuỷu sát sườn.",
+   "Cuốn thanh lên ngực.",
+   "Siết 1 giây rồi hạ chậm, cáp luôn căng."
+  ],
+  "breathing": "Thở ra khi cuốn, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Khuỷu bị cáp kéo ra trước",
+    "fix": "Lùi ít hơn và ghim khuỷu vào sườn"
+   },
+   {
+    "error": "Đứng ngả sau",
+    "fix": "Đứng thẳng, gối hơi chùng"
+   }
+  ],
+  "safety": "Chọn đầu nối xoay được để cổ tay thoải mái.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "ez-bar-curl",
+   "dumbbell-curl",
+   "rope-hammer-curl"
+  ],
+  "easier": "band-curl",
+  "harder": "barbell-curl",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "rope-hammer-curl",
+  "name": "Cuốn búa với dây thừng cáp",
+  "nameEn": "Rope Hammer Curl",
+  "group": "biceps",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Gắn dây thừng vào ròng rọc thấp.",
+   "Nắm hai đầu dây, lòng bàn tay đối nhau.",
+   "Cuốn lên ngang ngực, khuỷu cố định.",
+   "Hạ chậm đến khi tay thẳng."
+  ],
+  "breathing": "Thở ra khi cuốn, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Kéo dây bằng vai",
+    "fix": "Giữ vai hạ, chỉ gập khuỷu"
+   },
+   {
+    "error": "Biên độ ngắn",
+    "fix": "Duỗi gần hết tay ở điểm dưới"
+   }
+  ],
+  "safety": "Đứng vững hai chân vì cáp kéo người ra trước.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "hammer-curl",
+   "cable-curl",
+   "reverse-curl"
+  ],
+  "easier": "hammer-curl",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "high-cable-curl",
+  "name": "Cuốn cáp cao hai tay",
+  "nameEn": "High Cable Curl",
+  "group": "biceps",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đặt hai ròng rọc ngang vai, mỗi tay một tay cầm.",
+   "Đứng giữa, tay dang ngang, lòng bàn tay ngửa.",
+   "Cuốn hai tay về phía tai.",
+   "Siết rồi duỗi ra chậm."
+  ],
+  "breathing": "Thở ra khi cuốn, hít vào khi duỗi.",
+  "mistakes": [
+   {
+    "error": "Khuỷu rơi xuống",
+    "fix": "Giữ cánh tay ngang vai"
+   },
+   {
+    "error": "Dùng vai kéo",
+    "fix": "Giảm tạ, chỉ gập ở khuỷu"
+   }
+  ],
+  "safety": "Không khóa cứng khuỷu khi tay duỗi.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "cable-curl",
+   "concentration-curl",
+   "spider-curl"
+  ],
+  "easier": "cable-curl",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "spider-curl",
+  "name": "Cuốn tay nằm sấp ghế dốc",
+  "nameEn": "Spider Curl",
+  "group": "biceps",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "ez_bar",
+   "bench_incline"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Nằm sấp, ngực tựa lên ghế dốc 45°.",
+   "Tay cầm thanh EZ thả thẳng xuống.",
+   "Cuốn thanh lên, cánh tay giữ vuông góc sàn.",
+   "Siết 1 giây rồi hạ chậm."
+  ],
+  "breathing": "Thở ra khi cuốn, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Cánh tay đưa ra sau",
+    "fix": "Giữ cánh tay treo thẳng"
+   },
+   {
+    "error": "Nhún chân lấy đà",
+    "fix": "Ép ngực vào ghế, giảm tạ"
+   }
+  ],
+  "safety": "Chốt ghế phải khóa chắc trước khi đè người lên.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "preacher-curl",
+   "concentration-curl",
+   "ez-bar-curl"
+  ],
+  "easier": "ez-bar-curl",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "zottman-curl",
+  "name": "Cuốn tay Zottman",
+  "nameEn": "Zottman Curl",
+  "group": "biceps",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Cuốn hai quả tạ lên với lòng bàn tay ngửa.",
+   "Ở điểm cao, xoay lòng bàn tay úp xuống.",
+   "Hạ chậm 3 giây với tay úp.",
+   "Ở dưới, xoay ngửa lại rồi lặp lại."
+  ],
+  "breathing": "Thở ra khi cuốn, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Chọn tạ theo sức cuốn ngửa",
+    "fix": "Chọn tạ theo khả năng hạ úp tay"
+   },
+   {
+    "error": "Xoay vội",
+    "fix": "Dừng hẳn rồi mới xoay"
+   }
+  ],
+  "safety": "Tránh tập khi đang đau khuỷu ngoài.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "hammer-curl",
+   "reverse-curl",
+   "dumbbell-curl"
+  ],
+  "easier": "dumbbell-curl",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "band-curl",
+  "name": "Cuốn tay với dây kháng lực",
+  "nameEn": "Band Curl",
+  "group": "biceps",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "band"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng giẫm lên dây, nắm hai đầu, lòng bàn tay ngửa.",
+   "Khuỷu sát sườn.",
+   "Cuốn tay lên vai chống lại lực dây.",
+   "Hạ chậm đến khi tay thẳng."
+  ],
+  "breathing": "Thở ra khi cuốn, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Dây quá chùng ở dưới",
+    "fix": "Dạng chân rộng hơn để rút ngắn dây"
+   },
+   {
+    "error": "Hạ nhanh",
+    "fix": "Đếm 3 giây khi hạ"
+   }
+  ],
+  "safety": "Kiểm tra vết nứt trên dây trước khi tập.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "dumbbell-curl",
+   "cable-curl",
+   "trx-curl"
+  ],
+  "easier": null,
+  "harder": "dumbbell-curl",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "trx-curl",
+  "name": "Cuốn tay với dây TRX",
+  "nameEn": "TRX Biceps Curl",
+  "group": "biceps",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms",
+   "abs"
+  ],
+  "equipment": [
+   "trx"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Nắm tay cầm ngửa tay, ngả người ra sau, thân thẳng.",
+   "Giữ khuỷu cao ngang vai.",
+   "Cuốn tay cầm về trán, kéo cả người lên.",
+   "Duỗi tay chậm để hạ người."
+  ],
+  "breathing": "Thở ra khi cuốn, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Khuỷu rơi xuống thành bài chèo",
+    "fix": "Giữ khuỷu cố định ngang vai"
+   },
+   {
+    "error": "Hông gập",
+    "fix": "Siết mông và bụng"
+   }
+  ],
+  "safety": "Lùi chân lại gần tư thế đứng nếu quá nặng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "band-curl",
+   "chin-up",
+   "dumbbell-curl"
+  ],
+  "easier": "band-curl",
+  "harder": "chin-up",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ }
+]

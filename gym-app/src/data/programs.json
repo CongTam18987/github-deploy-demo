@@ -1,0 +1,1182 @@
+[
+ {
+  "id": "full-body-3",
+  "name": "Full body 3 buổi",
+  "desc": "Mỗi buổi tập toàn thân, cách nhau ít nhất một ngày nghỉ. Hợp với người bận rộn hoặc muốn nền tảng vững.",
+  "level": "Mới tập – trung cấp",
+  "weeks": null,
+  "phases": [],
+  "builtin": true,
+  "cover": "fullbody",
+  "createdAt": 0,
+  "days": [
+   {
+    "id": "full-body-3-d1",
+    "name": "Toàn thân A",
+    "items": [
+     {
+      "id": "full-body-3-d1-1",
+      "exerciseId": "back-squat",
+      "sets": 3,
+      "repMin": 6,
+      "repMax": 10,
+      "restSec": 150,
+      "supersetId": null
+     },
+     {
+      "id": "full-body-3-d1-2",
+      "exerciseId": "bench-press",
+      "sets": 3,
+      "repMin": 6,
+      "repMax": 10,
+      "restSec": 150,
+      "supersetId": null
+     },
+     {
+      "id": "full-body-3-d1-3",
+      "exerciseId": "seated-cable-row",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "full-body-3-d1-4",
+      "exerciseId": "lateral-raise",
+      "sets": 2,
+      "repMin": 12,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "full-body-3-d1-5",
+      "exerciseId": "lying-leg-curl",
+      "sets": 2,
+      "repMin": 10,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "full-body-3-d1-6",
+      "exerciseId": "plank",
+      "sets": 3,
+      "repMin": 30,
+      "repMax": 60,
+      "restSec": 45,
+      "supersetId": null
+     }
+    ]
+   },
+   {
+    "id": "full-body-3-d2",
+    "name": "Toàn thân B",
+    "items": [
+     {
+      "id": "full-body-3-d2-1",
+      "exerciseId": "romanian-deadlift",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 10,
+      "restSec": 150,
+      "supersetId": null
+     },
+     {
+      "id": "full-body-3-d2-2",
+      "exerciseId": "dumbbell-shoulder-press",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "full-body-3-d2-3",
+      "exerciseId": "lat-pulldown",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "full-body-3-d2-4",
+      "exerciseId": "leg-press",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "full-body-3-d2-5",
+      "exerciseId": "dumbbell-curl",
+      "sets": 2,
+      "repMin": 10,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": "full-body-3-d2-a"
+     },
+     {
+      "id": "full-body-3-d2-6",
+      "exerciseId": "triceps-pushdown",
+      "sets": 2,
+      "repMin": 10,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": "full-body-3-d2-a"
+     }
+    ]
+   },
+   {
+    "id": "full-body-3-d3",
+    "name": "Toàn thân C",
+    "items": [
+     {
+      "id": "full-body-3-d3-1",
+      "exerciseId": "goblet-squat",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "full-body-3-d3-2",
+      "exerciseId": "incline-dumbbell-press",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "full-body-3-d3-3",
+      "exerciseId": "dumbbell-row",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "full-body-3-d3-4",
+      "exerciseId": "hip-thrust",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 120,
+      "supersetId": null
+     },
+     {
+      "id": "full-body-3-d3-5",
+      "exerciseId": "face-pull",
+      "sets": 2,
+      "repMin": 12,
+      "repMax": 20,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "full-body-3-d3-6",
+      "exerciseId": "hanging-knee-raise",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "upper-lower-4",
+  "name": "Upper/Lower 4 buổi",
+  "desc": "Hai buổi thân trên, hai buổi thân dưới. Mỗi nhóm cơ được tập 2 lần mỗi tuần.",
+  "level": "Trung cấp",
+  "weeks": null,
+  "phases": [],
+  "builtin": true,
+  "cover": "upperlower",
+  "createdAt": 0,
+  "days": [
+   {
+    "id": "upper-lower-4-d1",
+    "name": "Thân trên A",
+    "items": [
+     {
+      "id": "upper-lower-4-d1-1",
+      "exerciseId": "bench-press",
+      "sets": 4,
+      "repMin": 5,
+      "repMax": 8,
+      "restSec": 180,
+      "supersetId": null
+     },
+     {
+      "id": "upper-lower-4-d1-2",
+      "exerciseId": "barbell-row",
+      "sets": 4,
+      "repMin": 6,
+      "repMax": 10,
+      "restSec": 150,
+      "supersetId": null
+     },
+     {
+      "id": "upper-lower-4-d1-3",
+      "exerciseId": "dumbbell-shoulder-press",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "upper-lower-4-d1-4",
+      "exerciseId": "lat-pulldown",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "upper-lower-4-d1-5",
+      "exerciseId": "ez-bar-curl",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 12,
+      "restSec": 60,
+      "supersetId": "upper-lower-4-d1-a"
+     },
+     {
+      "id": "upper-lower-4-d1-6",
+      "exerciseId": "skull-crusher",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 12,
+      "restSec": 60,
+      "supersetId": "upper-lower-4-d1-a"
+     }
+    ]
+   },
+   {
+    "id": "upper-lower-4-d2",
+    "name": "Thân dưới A",
+    "items": [
+     {
+      "id": "upper-lower-4-d2-1",
+      "exerciseId": "back-squat",
+      "sets": 4,
+      "repMin": 5,
+      "repMax": 8,
+      "restSec": 180,
+      "supersetId": null
+     },
+     {
+      "id": "upper-lower-4-d2-2",
+      "exerciseId": "romanian-deadlift",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 10,
+      "restSec": 150,
+      "supersetId": null
+     },
+     {
+      "id": "upper-lower-4-d2-3",
+      "exerciseId": "leg-press",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "upper-lower-4-d2-4",
+      "exerciseId": "lying-leg-curl",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "upper-lower-4-d2-5",
+      "exerciseId": "standing-calf-raise",
+      "sets": 4,
+      "repMin": 10,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "upper-lower-4-d2-6",
+      "exerciseId": "cable-crunch",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     }
+    ]
+   },
+   {
+    "id": "upper-lower-4-d3",
+    "name": "Thân trên B",
+    "items": [
+     {
+      "id": "upper-lower-4-d3-1",
+      "exerciseId": "incline-dumbbell-press",
+      "sets": 4,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "upper-lower-4-d3-2",
+      "exerciseId": "seated-cable-row",
+      "sets": 4,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "upper-lower-4-d3-3",
+      "exerciseId": "machine-shoulder-press",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "upper-lower-4-d3-4",
+      "exerciseId": "close-grip-pulldown",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "upper-lower-4-d3-5",
+      "exerciseId": "lateral-raise",
+      "sets": 3,
+      "repMin": 12,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "upper-lower-4-d3-6",
+      "exerciseId": "hammer-curl",
+      "sets": 2,
+      "repMin": 10,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": "upper-lower-4-d3-a"
+     },
+     {
+      "id": "upper-lower-4-d3-7",
+      "exerciseId": "rope-pushdown",
+      "sets": 2,
+      "repMin": 10,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": "upper-lower-4-d3-a"
+     }
+    ]
+   },
+   {
+    "id": "upper-lower-4-d4",
+    "name": "Thân dưới B",
+    "items": [
+     {
+      "id": "upper-lower-4-d4-1",
+      "exerciseId": "deadlift",
+      "sets": 3,
+      "repMin": 4,
+      "repMax": 6,
+      "restSec": 180,
+      "supersetId": null
+     },
+     {
+      "id": "upper-lower-4-d4-2",
+      "exerciseId": "bulgarian-split-squat",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "upper-lower-4-d4-3",
+      "exerciseId": "leg-extension",
+      "sets": 3,
+      "repMin": 12,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "upper-lower-4-d4-4",
+      "exerciseId": "hip-thrust",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 120,
+      "supersetId": null
+     },
+     {
+      "id": "upper-lower-4-d4-5",
+      "exerciseId": "seated-calf-raise",
+      "sets": 3,
+      "repMin": 12,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "upper-lower-4-d4-6",
+      "exerciseId": "plank",
+      "sets": 3,
+      "repMin": 30,
+      "repMax": 60,
+      "restSec": 45,
+      "supersetId": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ppl-6",
+  "name": "Push/Pull/Legs 6 buổi",
+  "desc": "Đẩy, kéo, chân lặp lại hai vòng mỗi tuần. Khối lượng cao, cần ngủ và ăn đủ.",
+  "level": "Trung cấp – nâng cao",
+  "weeks": null,
+  "phases": [],
+  "builtin": true,
+  "cover": "ppl",
+  "createdAt": 0,
+  "days": [
+   {
+    "id": "ppl-6-d1",
+    "name": "Đẩy A",
+    "items": [
+     {
+      "id": "ppl-6-d1-1",
+      "exerciseId": "bench-press",
+      "sets": 4,
+      "repMin": 5,
+      "repMax": 8,
+      "restSec": 180,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d1-2",
+      "exerciseId": "incline-dumbbell-press",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d1-3",
+      "exerciseId": "overhead-press",
+      "sets": 3,
+      "repMin": 6,
+      "repMax": 10,
+      "restSec": 150,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d1-4",
+      "exerciseId": "lateral-raise",
+      "sets": 3,
+      "repMin": 12,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d1-5",
+      "exerciseId": "triceps-pushdown",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     }
+    ]
+   },
+   {
+    "id": "ppl-6-d2",
+    "name": "Kéo A",
+    "items": [
+     {
+      "id": "ppl-6-d2-1",
+      "exerciseId": "barbell-row",
+      "sets": 4,
+      "repMin": 6,
+      "repMax": 10,
+      "restSec": 150,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d2-2",
+      "exerciseId": "lat-pulldown",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d2-3",
+      "exerciseId": "seated-cable-row",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d2-4",
+      "exerciseId": "face-pull",
+      "sets": 3,
+      "repMin": 12,
+      "repMax": 20,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d2-5",
+      "exerciseId": "barbell-curl",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 60,
+      "supersetId": null
+     }
+    ]
+   },
+   {
+    "id": "ppl-6-d3",
+    "name": "Chân A",
+    "items": [
+     {
+      "id": "ppl-6-d3-1",
+      "exerciseId": "back-squat",
+      "sets": 4,
+      "repMin": 5,
+      "repMax": 8,
+      "restSec": 180,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d3-2",
+      "exerciseId": "romanian-deadlift",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 10,
+      "restSec": 150,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d3-3",
+      "exerciseId": "leg-extension",
+      "sets": 3,
+      "repMin": 12,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d3-4",
+      "exerciseId": "lying-leg-curl",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d3-5",
+      "exerciseId": "standing-calf-raise",
+      "sets": 4,
+      "repMin": 10,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     }
+    ]
+   },
+   {
+    "id": "ppl-6-d4",
+    "name": "Đẩy B",
+    "items": [
+     {
+      "id": "ppl-6-d4-1",
+      "exerciseId": "dumbbell-shoulder-press",
+      "sets": 4,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d4-2",
+      "exerciseId": "machine-chest-press",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d4-3",
+      "exerciseId": "cable-fly-mid",
+      "sets": 3,
+      "repMin": 12,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d4-4",
+      "exerciseId": "cable-lateral-raise",
+      "sets": 3,
+      "repMin": 12,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d4-5",
+      "exerciseId": "overhead-cable-extension",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     }
+    ]
+   },
+   {
+    "id": "ppl-6-d5",
+    "name": "Kéo B",
+    "items": [
+     {
+      "id": "ppl-6-d5-1",
+      "exerciseId": "deadlift",
+      "sets": 3,
+      "repMin": 4,
+      "repMax": 6,
+      "restSec": 180,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d5-2",
+      "exerciseId": "pull-up",
+      "sets": 3,
+      "repMin": 5,
+      "repMax": 10,
+      "restSec": 120,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d5-3",
+      "exerciseId": "chest-supported-dumbbell-row",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d5-4",
+      "exerciseId": "reverse-pec-deck",
+      "sets": 3,
+      "repMin": 12,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d5-5",
+      "exerciseId": "hammer-curl",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 12,
+      "restSec": 60,
+      "supersetId": null
+     }
+    ]
+   },
+   {
+    "id": "ppl-6-d6",
+    "name": "Chân B",
+    "items": [
+     {
+      "id": "ppl-6-d6-1",
+      "exerciseId": "leg-press",
+      "sets": 4,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 120,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d6-2",
+      "exerciseId": "hip-thrust",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 120,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d6-3",
+      "exerciseId": "walking-lunge",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d6-4",
+      "exerciseId": "seated-leg-curl",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d6-5",
+      "exerciseId": "seated-calf-raise",
+      "sets": 4,
+      "repMin": 12,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "ppl-6-d6-6",
+      "exerciseId": "hanging-knee-raise",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "home-3",
+  "name": "Tập tại nhà 3 buổi",
+  "desc": "Không cần dụng cụ, chỉ cần khoảng sàn trống và bức tường. Khi đủ số lần ở mọi hiệp, app gợi ý chuyển sang bài khó hơn.",
+  "level": "Mọi trình độ",
+  "weeks": null,
+  "phases": [],
+  "builtin": true,
+  "cover": "home",
+  "createdAt": 0,
+  "days": [
+   {
+    "id": "home-3-d1",
+    "name": "Tại nhà A",
+    "items": [
+     {
+      "id": "home-3-d1-1",
+      "exerciseId": "bodyweight-squat",
+      "sets": 3,
+      "repMin": 12,
+      "repMax": 20,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "home-3-d1-2",
+      "exerciseId": "knee-push-up",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "home-3-d1-3",
+      "exerciseId": "glute-bridge",
+      "sets": 3,
+      "repMin": 12,
+      "repMax": 20,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "home-3-d1-4",
+      "exerciseId": "superman",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 15,
+      "restSec": 45,
+      "supersetId": null
+     },
+     {
+      "id": "home-3-d1-5",
+      "exerciseId": "dead-bug",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 45,
+      "supersetId": null
+     }
+    ]
+   },
+   {
+    "id": "home-3-d2",
+    "name": "Tại nhà B",
+    "items": [
+     {
+      "id": "home-3-d2-1",
+      "exerciseId": "reverse-lunge",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "home-3-d2-2",
+      "exerciseId": "push-up",
+      "sets": 3,
+      "repMin": 5,
+      "repMax": 15,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "home-3-d2-3",
+      "exerciseId": "prone-ytw",
+      "sets": 3,
+      "repMin": 6,
+      "repMax": 10,
+      "restSec": 45,
+      "supersetId": null
+     },
+     {
+      "id": "home-3-d2-4",
+      "exerciseId": "single-leg-glute-bridge",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "home-3-d2-5",
+      "exerciseId": "side-plank",
+      "sets": 3,
+      "repMin": 15,
+      "repMax": 40,
+      "restSec": 45,
+      "supersetId": null
+     },
+     {
+      "id": "home-3-d2-6",
+      "exerciseId": "jumping-jack",
+      "sets": 4,
+      "repMin": 30,
+      "repMax": 45,
+      "restSec": 45,
+      "supersetId": null
+     }
+    ]
+   },
+   {
+    "id": "home-3-d3",
+    "name": "Tại nhà C",
+    "items": [
+     {
+      "id": "home-3-d3-1",
+      "exerciseId": "wall-sit",
+      "sets": 3,
+      "repMin": 20,
+      "repMax": 60,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "home-3-d3-2",
+      "exerciseId": "diamond-push-up",
+      "sets": 3,
+      "repMin": 5,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "home-3-d3-3",
+      "exerciseId": "donkey-kick",
+      "sets": 3,
+      "repMin": 12,
+      "repMax": 20,
+      "restSec": 45,
+      "supersetId": null
+     },
+     {
+      "id": "home-3-d3-4",
+      "exerciseId": "bodyweight-calf-raise",
+      "sets": 3,
+      "repMin": 15,
+      "repMax": 25,
+      "restSec": 45,
+      "supersetId": null
+     },
+     {
+      "id": "home-3-d3-5",
+      "exerciseId": "bird-dog",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 45,
+      "supersetId": "home-3-d3-a"
+     },
+     {
+      "id": "home-3-d3-6",
+      "exerciseId": "reverse-crunch",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 15,
+      "restSec": 45,
+      "supersetId": "home-3-d3-a"
+     },
+     {
+      "id": "home-3-d3-7",
+      "exerciseId": "mountain-climber",
+      "sets": 4,
+      "repMin": 20,
+      "repMax": 40,
+      "restSec": 45,
+      "supersetId": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "beginner-8w",
+  "name": "Người mới 8 tuần",
+  "desc": "Ba buổi mỗi tuần, chủ yếu trên máy để học chuyển động. Số hiệp tăng dần qua từng giai đoạn, tuần 8 nhẹ lại để hồi phục.",
+  "level": "Mới tập",
+  "weeks": 8,
+  "phases": [
+   {
+    "from": 1,
+    "to": 2,
+    "title": "Làm quen",
+    "sets": 2,
+    "note": "Tạ nhẹ, tập trung đúng tư thế. Mỗi hiệp còn dư 3–4 lần."
+   },
+   {
+    "from": 3,
+    "to": 5,
+    "title": "Xây nền",
+    "sets": 3,
+    "note": "Tăng tạ khi đạt mức trần số lần ở mọi hiệp. Còn dư 2–3 lần."
+   },
+   {
+    "from": 6,
+    "to": 7,
+    "title": "Tăng khối lượng",
+    "sets": 4,
+    "note": "Thêm một hiệp cho các bài chính. Còn dư 1–2 lần."
+   },
+   {
+    "from": 8,
+    "to": 8,
+    "title": "Nhẹ lại và đánh giá",
+    "sets": 2,
+    "note": "Giảm số hiệp, giữ mức tạ vừa sức, rồi chọn giáo án tiếp theo."
+   }
+  ],
+  "builtin": true,
+  "cover": "beginner",
+  "createdAt": 0,
+  "days": [
+   {
+    "id": "beginner-8w-d1",
+    "name": "Buổi 1",
+    "items": [
+     {
+      "id": "beginner-8w-d1-1",
+      "exerciseId": "leg-press",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "beginner-8w-d1-2",
+      "exerciseId": "machine-chest-press",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "beginner-8w-d1-3",
+      "exerciseId": "seated-cable-row",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "beginner-8w-d1-4",
+      "exerciseId": "dead-bug",
+      "sets": 2,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 45,
+      "supersetId": null
+     },
+     {
+      "id": "beginner-8w-d1-5",
+      "exerciseId": "bike-steady",
+      "sets": 1,
+      "repMin": 600,
+      "repMax": 900,
+      "restSec": 0,
+      "supersetId": null
+     }
+    ]
+   },
+   {
+    "id": "beginner-8w-d2",
+    "name": "Buổi 2",
+    "items": [
+     {
+      "id": "beginner-8w-d2-1",
+      "exerciseId": "goblet-squat",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "beginner-8w-d2-2",
+      "exerciseId": "lat-pulldown",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "beginner-8w-d2-3",
+      "exerciseId": "machine-shoulder-press",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "beginner-8w-d2-4",
+      "exerciseId": "glute-bridge",
+      "sets": 3,
+      "repMin": 12,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "beginner-8w-d2-5",
+      "exerciseId": "plank",
+      "sets": 3,
+      "repMin": 20,
+      "repMax": 40,
+      "restSec": 45,
+      "supersetId": null
+     }
+    ]
+   },
+   {
+    "id": "beginner-8w-d3",
+    "name": "Buổi 3",
+    "items": [
+     {
+      "id": "beginner-8w-d3-1",
+      "exerciseId": "dumbbell-romanian-deadlift",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "beginner-8w-d3-2",
+      "exerciseId": "dumbbell-bench-press",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "beginner-8w-d3-3",
+      "exerciseId": "dumbbell-row",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "beginner-8w-d3-4",
+      "exerciseId": "leg-extension",
+      "sets": 2,
+      "repMin": 12,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "beginner-8w-d3-5",
+      "exerciseId": "lying-leg-curl",
+      "sets": 2,
+      "repMin": 12,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "beginner-8w-d3-6",
+      "exerciseId": "treadmill-incline-walk",
+      "sets": 1,
+      "repMin": 600,
+      "repMax": 900,
+      "restSec": 0,
+      "supersetId": null
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,1193 @@
+[
+ {
+  "id": "treadmill-incline-walk",
+  "name": "Đi bộ dốc trên máy chạy",
+  "nameEn": "Incline Treadmill Walk",
+  "group": "cardio",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "glutes",
+   "calves"
+  ],
+  "equipment": [
+   "treadmill"
+  ],
+  "difficulty": 1,
+  "type": "cardio",
+  "pattern": "cardio",
+  "log": "distance",
+  "unilateral": false,
+  "steps": [
+   "Kẹp dây an toàn vào áo, đứng hai bên băng rồi khởi động máy.",
+   "Bắt đầu 3–4 km/h, độ dốc 0%.",
+   "Tăng dốc dần đến 6–12% ở tốc độ vẫn nói chuyện được.",
+   "Đi thẳng lưng, tay đánh tự nhiên.",
+   "Giảm dốc và tốc độ trong 3 phút cuối."
+  ],
+  "breathing": "Thở đều bằng mũi và miệng, vẫn nói được câu ngắn.",
+  "mistakes": [
+   {
+    "error": "Vịn tay suốt buổi",
+    "fix": "Giảm dốc để đi không cần vịn"
+   },
+   {
+    "error": "Cúi nhìn điện thoại",
+    "fix": "Nhìn thẳng trước mặt"
+   }
+  ],
+  "safety": "Dừng nếu đau ngực, chóng mặt hoặc khó thở bất thường.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "10–20 phút nhẹ",
+    "rest": "không áp dụng"
+   },
+   "muscle": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "15–25 phút nhẹ",
+    "rest": "không áp dụng"
+   },
+   "fatloss": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "25–45 phút",
+    "rest": "không áp dụng"
+   },
+   "health": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "20–30 phút",
+    "rest": "không áp dụng"
+   }
+  },
+  "alternatives": [
+   "bike-steady",
+   "elliptical-steady",
+   "stair-climber"
+  ],
+  "easier": null,
+  "harder": "treadmill-run",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "treadmill-run",
+  "name": "Chạy bộ đều trên máy",
+  "nameEn": "Treadmill Run",
+  "group": "cardio",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "quads",
+   "hamstrings",
+   "calves"
+  ],
+  "equipment": [
+   "treadmill"
+  ],
+  "difficulty": 2,
+  "type": "cardio",
+  "pattern": "cardio",
+  "log": "distance",
+  "unilateral": false,
+  "steps": [
+   "Kẹp dây an toàn, đi bộ 5 phút làm nóng.",
+   "Tăng tốc đến mức chạy nhẹ nhàng, dốc 0–1%.",
+   "Tiếp đất nhẹ dưới trọng tâm, bước ngắn.",
+   "Giữ nhịp đều đến hết thời gian.",
+   "Đi bộ chậm 3–5 phút để hạ nhịp tim."
+  ],
+  "breathing": "Thở theo nhịp bước, ví dụ hít 3 bước, thở 2 bước.",
+  "mistakes": [
+   {
+    "error": "Sải chân quá dài",
+    "fix": "Tăng số bước mỗi phút, rút ngắn sải chân"
+   },
+   {
+    "error": "Tăng quãng đường đột ngột",
+    "fix": "Tăng dần từng tuần"
+   }
+  ],
+  "safety": "Không nhảy khỏi băng khi máy đang chạy nhanh.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "10–20 phút nhẹ",
+    "rest": "không áp dụng"
+   },
+   "muscle": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "15–25 phút nhẹ",
+    "rest": "không áp dụng"
+   },
+   "fatloss": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "25–45 phút",
+    "rest": "không áp dụng"
+   },
+   "health": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "20–30 phút",
+    "rest": "không áp dụng"
+   }
+  },
+  "alternatives": [
+   "bike-steady",
+   "rowing-steady",
+   "elliptical-steady"
+  ],
+  "easier": "treadmill-incline-walk",
+  "harder": "treadmill-intervals",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "treadmill-intervals",
+  "name": "Chạy biến tốc trên máy",
+  "nameEn": "Treadmill Intervals",
+  "group": "cardio",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "quads",
+   "hamstrings",
+   "calves"
+  ],
+  "equipment": [
+   "treadmill"
+  ],
+  "difficulty": 3,
+  "type": "cardio",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Làm nóng 5–8 phút từ đi bộ đến chạy nhẹ.",
+   "Chạy nhanh 30–60 giây ở mức gắng sức 8/10.",
+   "Giảm về đi bộ 60–90 giây để hồi.",
+   "Lặp lại đủ số lượt.",
+   "Đi bộ 5 phút để kết thúc."
+  ],
+  "breathing": "Thở mạnh, đều khi chạy nhanh; kéo dài hơi thở ra khi hồi.",
+  "mistakes": [
+   {
+    "error": "Quãng nghỉ quá ngắn",
+    "fix": "Nghỉ đến khi nói được câu ngắn"
+   },
+   {
+    "error": "Chạy nhanh ngay từ lượt đầu",
+    "fix": "Lượt đầu chỉ 7/10"
+   }
+  ],
+  "safety": "Không dành cho người mới hoặc có bệnh tim mạch chưa được bác sĩ cho phép.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4–6",
+    "reps": "không áp dụng",
+    "time": "20–30 giây",
+    "rest": "90–120 giây"
+   },
+   "muscle": {
+    "sets": "5–6",
+    "reps": "không áp dụng",
+    "time": "30 giây",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "6–10",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "4–6",
+    "reps": "không áp dụng",
+    "time": "20–30 giây, mức vừa",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "bike-intervals",
+   "rowing-intervals",
+   "jump-rope"
+  ],
+  "easier": "treadmill-run",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "bike-steady",
+  "name": "Đạp xe tại chỗ nhịp đều",
+  "nameEn": "Stationary Bike",
+  "group": "cardio",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "quads",
+   "glutes"
+  ],
+  "equipment": [
+   "bike"
+  ],
+  "difficulty": 1,
+  "type": "cardio",
+  "pattern": "cardio",
+  "log": "distance",
+  "unilateral": false,
+  "steps": [
+   "Chỉnh yên ngang hông khi đứng cạnh xe.",
+   "Ngồi lên, ở điểm thấp nhất gối còn hơi gập.",
+   "Đạp 80–95 vòng/phút với lực cản vừa.",
+   "Giữ nhịp tim ở mức nói chuyện được.",
+   "Đạp nhẹ 3 phút cuối."
+  ],
+  "breathing": "Thở đều, sâu.",
+  "mistakes": [
+   {
+    "error": "Yên quá thấp gây đau gối",
+    "fix": "Nâng yên đến khi gối gập khoảng 25–30° ở điểm thấp"
+   },
+   {
+    "error": "Gồng vai",
+    "fix": "Thả lỏng tay và vai"
+   }
+  ],
+  "safety": "Ít va đập, phù hợp người thừa cân hoặc đau khớp nhẹ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "10–20 phút nhẹ",
+    "rest": "không áp dụng"
+   },
+   "muscle": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "15–25 phút nhẹ",
+    "rest": "không áp dụng"
+   },
+   "fatloss": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "25–45 phút",
+    "rest": "không áp dụng"
+   },
+   "health": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "20–30 phút",
+    "rest": "không áp dụng"
+   }
+  },
+  "alternatives": [
+   "elliptical-steady",
+   "treadmill-incline-walk",
+   "rowing-steady"
+  ],
+  "easier": null,
+  "harder": "bike-intervals",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "bike-intervals",
+  "name": "Đạp xe biến tốc",
+  "nameEn": "Bike Intervals",
+  "group": "cardio",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "quads",
+   "glutes",
+   "calves"
+  ],
+  "equipment": [
+   "bike"
+  ],
+  "difficulty": 2,
+  "type": "cardio",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Đạp nhẹ 5 phút làm nóng.",
+   "Tăng lực cản, đạp mạnh 30 giây.",
+   "Đạp nhẹ 60–90 giây để hồi.",
+   "Lặp lại đủ số lượt rồi thả lỏng 5 phút."
+  ],
+  "breathing": "Thở nhanh và sâu khi đạp mạnh, chậm lại khi hồi.",
+  "mistakes": [
+   {
+    "error": "Lực cản quá nhẹ nên xóc trên yên",
+    "fix": "Tăng lực cản để kiểm soát vòng đạp"
+   },
+   {
+    "error": "Bỏ qua làm nóng",
+    "fix": "Luôn có ít nhất 5 phút"
+   }
+  ],
+  "safety": "Dừng nếu choáng hoặc đau ngực.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4–6",
+    "reps": "không áp dụng",
+    "time": "20–30 giây",
+    "rest": "90–120 giây"
+   },
+   "muscle": {
+    "sets": "5–6",
+    "reps": "không áp dụng",
+    "time": "30 giây",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "6–10",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "4–6",
+    "reps": "không áp dụng",
+    "time": "20–30 giây, mức vừa",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "rowing-intervals",
+   "treadmill-intervals",
+   "jump-rope"
+  ],
+  "easier": "bike-steady",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "elliptical-steady",
+  "name": "Tập máy elliptical",
+  "nameEn": "Elliptical Trainer",
+  "group": "cardio",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "quads",
+   "glutes",
+   "lats"
+  ],
+  "equipment": [
+   "elliptical"
+  ],
+  "difficulty": 1,
+  "type": "cardio",
+  "pattern": "cardio",
+  "log": "distance",
+  "unilateral": false,
+  "steps": [
+   "Bước lên bàn đạp, nắm tay cầm di động.",
+   "Chọn lực cản nhẹ, bắt đầu chuyển động tròn đều.",
+   "Giữ gót chạm bàn đạp, lưng thẳng.",
+   "Đẩy và kéo tay cầm cùng nhịp chân.",
+   "Giảm nhịp trong 3 phút cuối."
+  ],
+  "breathing": "Thở đều, vẫn nói chuyện được.",
+  "mistakes": [
+   {
+    "error": "Dồn người lên tay cầm",
+    "fix": "Đứng thẳng, trọng lượng trên chân"
+   },
+   {
+    "error": "Nhón mũi chân gây tê",
+    "fix": "Đặt cả bàn chân và cử động ngón chân"
+   }
+  ],
+  "safety": "Chờ bàn đạp dừng hẳn mới bước xuống.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "10–20 phút nhẹ",
+    "rest": "không áp dụng"
+   },
+   "muscle": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "15–25 phút nhẹ",
+    "rest": "không áp dụng"
+   },
+   "fatloss": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "25–45 phút",
+    "rest": "không áp dụng"
+   },
+   "health": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "20–30 phút",
+    "rest": "không áp dụng"
+   }
+  },
+  "alternatives": [
+   "bike-steady",
+   "treadmill-incline-walk",
+   "stair-climber"
+  ],
+  "easier": null,
+  "harder": "rowing-steady",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "rowing-steady",
+  "name": "Chèo máy nhịp đều",
+  "nameEn": "Steady-State Rowing",
+  "group": "cardio",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "lats",
+   "mid_back",
+   "quads",
+   "hamstrings"
+  ],
+  "equipment": [
+   "rower"
+  ],
+  "difficulty": 2,
+  "type": "cardio",
+  "pattern": "cardio",
+  "log": "distance",
+  "unilateral": false,
+  "steps": [
+   "Cài quai chân ngang khớp ngón, lực cản mức 3–5.",
+   "Bắt đầu với gối gập, tay thẳng, thân hơi nghiêng trước.",
+   "Đạp chân trước, rồi ngả thân, cuối cùng kéo tay về dưới ngực.",
+   "Trở về theo thứ tự ngược: tay, thân, chân.",
+   "Giữ 20–24 nhịp/phút."
+  ],
+  "breathing": "Thở ra khi đạp kéo, hít vào khi trở về.",
+  "mistakes": [
+   {
+    "error": "Kéo tay trước khi đạp chân",
+    "fix": "Nhớ thứ tự chân – thân – tay"
+   },
+   {
+    "error": "Gù lưng",
+    "fix": "Ngồi cao, gập từ hông"
+   }
+  ],
+  "safety": "Người đau lưng nên bắt đầu với thời gian ngắn.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "10–20 phút nhẹ",
+    "rest": "không áp dụng"
+   },
+   "muscle": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "15–25 phút nhẹ",
+    "rest": "không áp dụng"
+   },
+   "fatloss": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "25–45 phút",
+    "rest": "không áp dụng"
+   },
+   "health": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "20–30 phút",
+    "rest": "không áp dụng"
+   }
+  },
+  "alternatives": [
+   "bike-steady",
+   "elliptical-steady",
+   "treadmill-incline-walk"
+  ],
+  "easier": "elliptical-steady",
+  "harder": "rowing-intervals",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "rowing-intervals",
+  "name": "Chèo máy biến tốc",
+  "nameEn": "Rowing Intervals",
+  "group": "cardio",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "lats",
+   "mid_back",
+   "quads",
+   "hamstrings"
+  ],
+  "equipment": [
+   "rower"
+  ],
+  "difficulty": 3,
+  "type": "cardio",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Chèo nhẹ 5 phút làm nóng.",
+   "Chèo mạnh 30–60 giây, 26–30 nhịp/phút.",
+   "Chèo thật nhẹ 60–90 giây.",
+   "Lặp lại đủ số lượt rồi chèo nhẹ 3–5 phút."
+  ],
+  "breathing": "Thở ra mạnh ở mỗi lần kéo.",
+  "mistakes": [
+   {
+    "error": "Tăng nhịp mà mất kỹ thuật",
+    "fix": "Tăng lực đạp chân thay vì tăng nhịp"
+   },
+   {
+    "error": "Kéo tay lên cổ",
+    "fix": "Kéo về dưới ngực"
+   }
+  ],
+  "safety": "Cần vững kỹ thuật chèo đều trước.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4–6",
+    "reps": "không áp dụng",
+    "time": "20–30 giây",
+    "rest": "90–120 giây"
+   },
+   "muscle": {
+    "sets": "5–6",
+    "reps": "không áp dụng",
+    "time": "30 giây",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "6–10",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "4–6",
+    "reps": "không áp dụng",
+    "time": "20–30 giây, mức vừa",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "bike-intervals",
+   "treadmill-intervals",
+   "burpee"
+  ],
+  "easier": "rowing-steady",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "stair-climber",
+  "name": "Leo cầu thang trên máy",
+  "nameEn": "Stair Climber",
+  "group": "cardio",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "glutes",
+   "quads",
+   "calves"
+  ],
+  "equipment": [
+   "stair_climber"
+  ],
+  "difficulty": 2,
+  "type": "cardio",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Bước lên máy, chọn tốc độ thấp.",
+   "Đứng thẳng, đặt cả bàn chân lên bậc.",
+   "Bước đều, tay chỉ chạm nhẹ tay vịn.",
+   "Giảm tốc 2–3 phút trước khi dừng."
+  ],
+  "breathing": "Thở đều theo nhịp bước.",
+  "mistakes": [
+   {
+    "error": "Chống cả người lên tay vịn",
+    "fix": "Giảm tốc độ và đứng thẳng"
+   },
+   {
+    "error": "Chỉ đặt mũi chân",
+    "fix": "Đặt gần hết bàn chân lên bậc"
+   }
+  ],
+  "safety": "Chờ bậc dừng hẳn mới xuống. Đau gối thì đổi sang xe đạp.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "10–20 phút nhẹ",
+    "rest": "không áp dụng"
+   },
+   "muscle": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "15–25 phút nhẹ",
+    "rest": "không áp dụng"
+   },
+   "fatloss": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "25–45 phút",
+    "rest": "không áp dụng"
+   },
+   "health": {
+    "sets": "1",
+    "reps": "không áp dụng",
+    "time": "20–30 phút",
+    "rest": "không áp dụng"
+   }
+  },
+  "alternatives": [
+   "treadmill-incline-walk",
+   "elliptical-steady",
+   "bike-steady"
+  ],
+  "easier": "treadmill-incline-walk",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "jump-rope",
+  "name": "Nhảy dây",
+  "nameEn": "Jump Rope",
+  "group": "cardio",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "calves",
+   "forearms"
+  ],
+  "equipment": [
+   "jump_rope"
+  ],
+  "difficulty": 2,
+  "type": "cardio",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Chỉnh dây để hai đầu dây ngang nách khi giẫm giữa dây.",
+   "Khuỷu sát sườn, cổ tay quay dây.",
+   "Nhảy thấp 2–3 cm bằng mũi chân.",
+   "Tiếp đất nhẹ, gối hơi chùng, giữ nhịp đều."
+  ],
+  "breathing": "Thở đều, không nín khi nhảy.",
+  "mistakes": [
+   {
+    "error": "Nhảy quá cao",
+    "fix": "Chỉ nhấc đủ cho dây qua"
+   },
+   {
+    "error": "Quay dây bằng vai",
+    "fix": "Giữ tay thấp, xoay cổ tay"
+   }
+  ],
+  "safety": "Mang giày đệm, tránh sàn bê tông cứng nếu đau ống chân.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4–6",
+    "reps": "không áp dụng",
+    "time": "20–30 giây",
+    "rest": "90–120 giây"
+   },
+   "muscle": {
+    "sets": "5–6",
+    "reps": "không áp dụng",
+    "time": "30 giây",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "6–10",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "4–6",
+    "reps": "không áp dụng",
+    "time": "20–30 giây, mức vừa",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "jumping-jack",
+   "high-knees",
+   "bike-intervals"
+  ],
+  "easier": "jumping-jack",
+  "harder": "burpee",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "burpee",
+  "name": "Burpee",
+  "nameEn": "Burpee",
+  "group": "cardio",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "chest_mid",
+   "quads",
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 3,
+  "type": "cardio",
+  "pattern": "cardio",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng thẳng, ngồi xuống chống tay trước chân.",
+   "Bật hoặc bước hai chân ra sau thành plank.",
+   "Hạ ngực xuống sàn rồi đẩy lên.",
+   "Thu chân về dưới hông.",
+   "Bật nhảy nhẹ, tay đưa qua đầu."
+  ],
+  "breathing": "Thở ra khi đẩy lên và khi bật nhảy, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Võng lưng khi bật ra sau",
+    "fix": "Bước từng chân thay vì bật"
+   },
+   {
+    "error": "Tiếp đất cứng gối",
+    "fix": "Đáp bằng mũi chân rồi chùng gối"
+   }
+  ],
+  "safety": "Bỏ bước nhảy nếu đau gối hoặc mới tập.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "3–5",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "5–8",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "mountain-climber",
+   "jumping-jack",
+   "high-knees"
+  ],
+  "easier": "mountain-climber",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "mountain-climber",
+  "name": "Leo núi tại chỗ",
+  "nameEn": "Mountain Climber",
+  "group": "cardio",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "abs",
+   "delt_front",
+   "hip_flexors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "cardio",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Vào tư thế chống đẩy, tay dưới vai.",
+   "Gồng bụng, hông thấp.",
+   "Kéo một gối về ngực rồi đổi chân liên tục.",
+   "Giữ nhịp đều đến hết giờ."
+  ],
+  "breathing": "Thở ngắn, đều theo nhịp chân.",
+  "mistakes": [
+   {
+    "error": "Mông chổng cao",
+    "fix": "Hạ hông ngang vai"
+   },
+   {
+    "error": "Vai lùi sau tay",
+    "fix": "Giữ vai thẳng trên cổ tay"
+   }
+  ],
+  "safety": "Chống tay lên ghế nếu đau cổ tay.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4–6",
+    "reps": "không áp dụng",
+    "time": "20–30 giây",
+    "rest": "90–120 giây"
+   },
+   "muscle": {
+    "sets": "5–6",
+    "reps": "không áp dụng",
+    "time": "30 giây",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "6–10",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "4–6",
+    "reps": "không áp dụng",
+    "time": "20–30 giây, mức vừa",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "high-knees",
+   "jumping-jack",
+   "burpee"
+  ],
+  "easier": "jumping-jack",
+  "harder": "burpee",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "jumping-jack",
+  "name": "Bật nhảy dang tay chân",
+  "nameEn": "Jumping Jack",
+  "group": "cardio",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "calves",
+   "delt_side"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "cardio",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Đứng thẳng, chân khép, tay dọc thân.",
+   "Bật nhảy dang chân rộng hơn vai, tay đưa lên đầu.",
+   "Bật khép chân, hạ tay về.",
+   "Giữ nhịp đều, tiếp đất nhẹ."
+  ],
+  "breathing": "Thở đều theo nhịp.",
+  "mistakes": [
+   {
+    "error": "Đáp bằng gót",
+    "fix": "Đáp bằng nửa trước bàn chân"
+   },
+   {
+    "error": "Gối khóa thẳng",
+    "fix": "Chùng gối khi đáp"
+   }
+  ],
+  "safety": "Bản nhẹ: bước từng chân sang ngang thay vì nhảy.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4–6",
+    "reps": "không áp dụng",
+    "time": "20–30 giây",
+    "rest": "90–120 giây"
+   },
+   "muscle": {
+    "sets": "5–6",
+    "reps": "không áp dụng",
+    "time": "30 giây",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "6–10",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "4–6",
+    "reps": "không áp dụng",
+    "time": "20–30 giây, mức vừa",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "high-knees",
+   "jump-rope",
+   "mountain-climber"
+  ],
+  "easier": null,
+  "harder": "high-knees",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "high-knees",
+  "name": "Chạy nâng cao đùi tại chỗ",
+  "nameEn": "High Knees",
+  "group": "cardio",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "quads",
+   "calves"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "cardio",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Đứng thẳng, chân rộng bằng hông.",
+   "Nâng gối lên ngang hông, đổi chân nhanh.",
+   "Đánh tay như khi chạy.",
+   "Giữ thân thẳng, tiếp đất bằng mũi chân."
+  ],
+  "breathing": "Thở ngắn, đều.",
+  "mistakes": [
+   {
+    "error": "Ngả người ra sau",
+    "fix": "Hơi nghiêng trước, siết bụng"
+   },
+   {
+    "error": "Gối nâng thấp dần",
+    "fix": "Giảm tốc độ để giữ độ cao"
+   }
+  ],
+  "safety": "Người đau gối có thể bước nâng đùi tại chỗ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4–6",
+    "reps": "không áp dụng",
+    "time": "20–30 giây",
+    "rest": "90–120 giây"
+   },
+   "muscle": {
+    "sets": "5–6",
+    "reps": "không áp dụng",
+    "time": "30 giây",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "6–10",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "4–6",
+    "reps": "không áp dụng",
+    "time": "20–30 giây, mức vừa",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "jumping-jack",
+   "jump-rope",
+   "mountain-climber"
+  ],
+  "easier": "jumping-jack",
+  "harder": "burpee",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "box-jump",
+  "name": "Nhảy lên hộp",
+  "nameEn": "Box Jump",
+  "group": "cardio",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "quads",
+   "glutes",
+   "calves"
+  ],
+  "equipment": [
+   "plyo_box"
+  ],
+  "difficulty": 2,
+  "type": "cardio",
+  "pattern": "cardio",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng cách hộp khoảng một bàn chân rưỡi.",
+   "Hạ hông, vung tay ra sau.",
+   "Bật mạnh, vung tay lên trước.",
+   "Đáp nhẹ cả bàn chân trên hộp, gối chùng.",
+   "Đứng thẳng rồi bước xuống từng chân."
+  ],
+  "breathing": "Hít vào khi lấy đà, thở ra khi bật.",
+  "mistakes": [
+   {
+    "error": "Chọn hộp quá cao nên đáp co rúm",
+    "fix": "Hạ hộp đến khi đáp ở tư thế nửa squat"
+   },
+   {
+    "error": "Nhảy lùi xuống",
+    "fix": "Luôn bước xuống"
+   }
+  ],
+  "safety": "Dừng khi chân đã mỏi để tránh vấp cẳng chân; ưu tiên hộp xốp.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "3–5",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "5–8",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "burpee",
+   "high-knees",
+   "step-up"
+  ],
+  "easier": "step-up",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ }
+]

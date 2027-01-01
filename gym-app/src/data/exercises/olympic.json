@@ -1,0 +1,812 @@
+[
+ {
+  "id": "clean-and-jerk",
+  "name": "Cử đẩy",
+  "nameEn": "Clean and Jerk",
+  "group": "olympic",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "quads",
+   "glutes",
+   "traps",
+   "delt_front"
+  ],
+  "equipment": [
+   "barbell",
+   "plates"
+  ],
+  "difficulty": 3,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng rộng bằng hông, thanh trên giữa bàn chân, lưng phẳng.",
+   "Kéo thanh qua gối rồi duỗi bùng nổ hông, gối, cổ chân.",
+   "Chui nhanh xuống dưới, xoay khuỷu đón thanh trên vai trước.",
+   "Đứng lên, lấy lại hơi và thăng bằng.",
+   "Nhún gối đẩy thanh qua đầu, chân tách trước sau, rồi thu chân đứng thẳng."
+  ],
+  "breathing": "Hít sâu trước khi kéo và lấy hơi lại trước khi đẩy; thở ra khi đã đứng vững.",
+  "mistakes": [
+   {
+    "error": "Kéo bằng tay quá sớm",
+    "fix": "Giữ tay thẳng đến khi hông duỗi hết"
+   },
+   {
+    "error": "Thanh vòng xa người",
+    "fix": "Kéo thanh sát đùi"
+   }
+  ],
+  "safety": "Cần huấn luyện viên hướng dẫn trực tiếp, sàn cử tạ và bánh tạ cao su.",
+  "bail": "Hụt thanh: đẩy thanh ra trước hoặc sau và nhảy tránh về hướng ngược lại. Không cố đỡ thanh đang rơi; giữ khu vực quanh sàn trống.",
+  "prescription": {
+   "strength": {
+    "sets": "4–6",
+    "reps": "1–3",
+    "time": "không áp dụng",
+    "rest": "2–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "3–5",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "3–5, không tập tới mệt lả",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "3–5, tạ nhẹ để học kỹ thuật",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "power-clean",
+   "push-jerk",
+   "push-press"
+  ],
+  "easier": "power-clean",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": true,
+  "loadedCarry": false
+ },
+ {
+  "id": "snatch",
+  "name": "Cử giật",
+  "nameEn": "Snatch",
+  "group": "olympic",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "quads",
+   "glutes",
+   "traps",
+   "delt_side"
+  ],
+  "equipment": [
+   "barbell",
+   "plates"
+  ],
+  "difficulty": 3,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Nắm thanh rất rộng, lưng phẳng, vai hơi trước thanh.",
+   "Kéo thanh sát ống chân qua gối.",
+   "Duỗi bùng nổ hông khi thanh ở nếp hông.",
+   "Kéo người xuống dưới, đón thanh với tay khóa trên đầu ở tư thế squat sâu.",
+   "Đứng lên với thanh ổn định trên đầu."
+  ],
+  "breathing": "Hít sâu trước khi kéo, thở ra khi đã đứng thẳng.",
+  "mistakes": [
+   {
+    "error": "Giật thanh khỏi sàn",
+    "fix": "Nhấc đều, tăng tốc sau khi qua gối"
+   },
+   {
+    "error": "Gập khuỷu sớm",
+    "fix": "Coi tay như dây nối"
+   }
+  ],
+  "safety": "Cần huấn luyện viên hướng dẫn trực tiếp; vai, hông, cổ chân phải đủ linh hoạt.",
+  "bail": "Hụt ra trước: đẩy thanh ra trước, nhảy lùi. Hụt ra sau: thả tay, bước nhanh về trước.",
+  "prescription": {
+   "strength": {
+    "sets": "4–6",
+    "reps": "1–3",
+    "time": "không áp dụng",
+    "rest": "2–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "3–5",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "3–5, không tập tới mệt lả",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "3–5, tạ nhẹ để học kỹ thuật",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "power-snatch",
+   "hang-snatch",
+   "overhead-squat"
+  ],
+  "easier": "power-snatch",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": true,
+  "loadedCarry": false
+ },
+ {
+  "id": "power-clean",
+  "name": "Power clean",
+  "nameEn": "Power Clean",
+  "group": "olympic",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings",
+   "traps",
+   "quads"
+  ],
+  "equipment": [
+   "barbell",
+   "plates"
+  ],
+  "difficulty": 3,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Vào tư thế như deadlift, hông cao hơn chút, tay ngoài gối.",
+   "Kéo thanh qua gối, giữ sát người.",
+   "Duỗi bùng nổ hông và nhún vai.",
+   "Xoay khuỷu nhanh, đón thanh trên vai trước ở tư thế squat nông.",
+   "Đứng thẳng rồi hạ thanh có kiểm soát."
+  ],
+  "breathing": "Hít sâu trước khi kéo, thở ra khi đứng thẳng.",
+  "mistakes": [
+   {
+    "error": "Cuốn thanh bằng tay",
+    "fix": "Tập kéo cao trước, khuỷu xoay sau khi nhún vai"
+   },
+   {
+    "error": "Đáp chân quá rộng",
+    "fix": "Đáp rộng bằng vai"
+   }
+  ],
+  "safety": "Cần huấn luyện viên hướng dẫn; học với thanh không hoặc ống nhựa.",
+  "bail": "Không đón được thì đẩy thanh ra trước và lùi lại, để bánh cao su rơi xuống sàn.",
+  "prescription": {
+   "strength": {
+    "sets": "4–6",
+    "reps": "1–3",
+    "time": "không áp dụng",
+    "rest": "2–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "3–5",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "3–5, không tập tới mệt lả",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "3–5, tạ nhẹ để học kỹ thuật",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "hang-power-clean",
+   "clean-pull",
+   "kettlebell-swing"
+  ],
+  "easier": "hang-power-clean",
+  "harder": "clean-and-jerk",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": true,
+  "loadedCarry": false
+ },
+ {
+  "id": "power-snatch",
+  "name": "Power snatch",
+  "nameEn": "Power Snatch",
+  "group": "olympic",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings",
+   "traps",
+   "delt_side"
+  ],
+  "equipment": [
+   "barbell",
+   "plates"
+  ],
+  "difficulty": 3,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Nắm thanh rộng, lưng phẳng.",
+   "Kéo thanh sát chân đến nếp hông.",
+   "Duỗi bùng nổ hông, nhún vai.",
+   "Đón thanh tay khóa trên đầu ở tư thế squat nông.",
+   "Đứng thẳng rồi hạ thanh."
+  ],
+  "breathing": "Hít sâu trước khi kéo, thở ra khi đứng vững.",
+  "mistakes": [
+   {
+    "error": "Thanh vòng xa mặt",
+    "fix": "Kéo khuỷu lên cao sát thân"
+   },
+   {
+    "error": "Ép đẩy tay ở cuối",
+    "fix": "Giảm tạ, đón thanh với tay khóa ngay"
+   }
+  ],
+  "safety": "Cần huấn luyện viên hướng dẫn và khoảng trống quanh sàn.",
+  "bail": "Hụt thì đẩy thanh ra trước rồi nhảy lùi; hụt ra sau thì buông và bước tới.",
+  "prescription": {
+   "strength": {
+    "sets": "4–6",
+    "reps": "1–3",
+    "time": "không áp dụng",
+    "rest": "2–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "3–5",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "3–5, không tập tới mệt lả",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "3–5, tạ nhẹ để học kỹ thuật",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "hang-snatch",
+   "power-clean",
+   "kettlebell-swing"
+  ],
+  "easier": "hang-snatch",
+  "harder": "snatch",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": true,
+  "loadedCarry": false
+ },
+ {
+  "id": "hang-power-clean",
+  "name": "Power clean từ trên gối",
+  "nameEn": "Hang Power Clean",
+  "group": "olympic",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "glutes",
+   "traps",
+   "quads"
+  ],
+  "equipment": [
+   "barbell",
+   "plates"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng thẳng cầm thanh trước đùi.",
+   "Gập hông hạ thanh xuống ngay trên gối.",
+   "Duỗi mạnh hông, nhún vai.",
+   "Xoay khuỷu đón thanh trên vai trước, gối chùng.",
+   "Đứng thẳng rồi hạ thanh về đùi."
+  ],
+  "breathing": "Hít sâu khi ở trên gối, thở ra khi đón xong.",
+  "mistakes": [
+   {
+    "error": "Ngồi squat thay vì gập hông",
+    "fix": "Đẩy hông ra sau khi hạ"
+   },
+   {
+    "error": "Khuỷu thấp khi đón",
+    "fix": "Xoay khuỷu nhanh ra trước"
+   }
+  ],
+  "safety": "Cần huấn luyện viên hướng dẫn; biến thể dễ học nhất của clean.",
+  "bail": "Không đón được thì để thanh rơi ra trước, lùi chân lại.",
+  "prescription": {
+   "strength": {
+    "sets": "4–6",
+    "reps": "1–3",
+    "time": "không áp dụng",
+    "rest": "2–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "3–5",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "3–5, không tập tới mệt lả",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "3–5, tạ nhẹ để học kỹ thuật",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "power-clean",
+   "clean-pull",
+   "kettlebell-swing"
+  ],
+  "easier": "clean-pull",
+  "harder": "power-clean",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": true,
+  "loadedCarry": false
+ },
+ {
+  "id": "hang-snatch",
+  "name": "Cử giật từ trên gối",
+  "nameEn": "Hang Snatch",
+  "group": "olympic",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "glutes",
+   "traps",
+   "delt_side"
+  ],
+  "equipment": [
+   "barbell",
+   "plates"
+  ],
+  "difficulty": 3,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Cầm thanh tay rộng, đứng thẳng.",
+   "Gập hông hạ thanh đến trên gối.",
+   "Duỗi bùng nổ hông, kéo khuỷu lên cao.",
+   "Chui xuống đón thanh với tay khóa trên đầu.",
+   "Đứng lên vững vàng."
+  ],
+  "breathing": "Hít sâu trước khi duỗi, thở ra khi đứng.",
+  "mistakes": [
+   {
+    "error": "Nhảy ra trước",
+    "fix": "Giữ áp lực đều bàn chân"
+   },
+   {
+    "error": "Tay chùng khi đón",
+    "fix": "Giảm tạ và tập overhead squat"
+   }
+  ],
+  "safety": "Cần huấn luyện viên hướng dẫn trực tiếp.",
+  "bail": "Hụt ra trước thì đẩy thanh đi và lùi; hụt ra sau thì buông và bước tới.",
+  "prescription": {
+   "strength": {
+    "sets": "4–6",
+    "reps": "1–3",
+    "time": "không áp dụng",
+    "rest": "2–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "3–5",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "3–5, không tập tới mệt lả",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "3–5, tạ nhẹ để học kỹ thuật",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "power-snatch",
+   "hang-power-clean",
+   "overhead-squat"
+  ],
+  "easier": "hang-power-clean",
+  "harder": "power-snatch",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": true,
+  "loadedCarry": false
+ },
+ {
+  "id": "push-press",
+  "name": "Đẩy vai có nhún gối",
+  "nameEn": "Push Press",
+  "group": "olympic",
+  "primary": [
+   "delt_front"
+  ],
+  "secondary": [
+   "triceps",
+   "quads",
+   "glutes"
+  ],
+  "equipment": [
+   "barbell",
+   "power_rack"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Thanh tựa trên vai trước, chân rộng bằng hông.",
+   "Nhún gối xuống 5–10 cm, thân thẳng.",
+   "Bật mạnh chân, truyền lực đẩy thanh lên.",
+   "Khóa tay trên đầu rồi hạ về vai, chùng gối đỡ."
+  ],
+  "breathing": "Hít sâu trước khi nhún, thở ra khi thanh qua đầu.",
+  "mistakes": [
+   {
+    "error": "Nhún quá sâu và chúi trước",
+    "fix": "Nhún ngắn, gót chạm sàn"
+   },
+   {
+    "error": "Đẩy tay trước khi chân bật",
+    "fix": "Đợi hông duỗi hết rồi đẩy"
+   }
+  ],
+  "safety": "Nên có huấn luyện viên chỉnh nhịp nhún; cần đẩy vai đứng vững trước.",
+  "bail": "Đẩy không nổi thì hạ thanh về vai, chùng gối đỡ; nếu mất kiểm soát thì đẩy thanh ra trước và lùi lại.",
+  "prescription": {
+   "strength": {
+    "sets": "4–6",
+    "reps": "1–3",
+    "time": "không áp dụng",
+    "rest": "2–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "3–5",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "3–5, không tập tới mệt lả",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "3–5, tạ nhẹ để học kỹ thuật",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "overhead-press",
+   "push-jerk",
+   "standing-dumbbell-press"
+  ],
+  "easier": "overhead-press",
+  "harder": "push-jerk",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": true,
+  "loadedCarry": false
+ },
+ {
+  "id": "push-jerk",
+  "name": "Đẩy giật hai chân",
+  "nameEn": "Push Jerk",
+  "group": "olympic",
+  "primary": [
+   "delt_front"
+  ],
+  "secondary": [
+   "triceps",
+   "quads",
+   "glutes"
+  ],
+  "equipment": [
+   "barbell",
+   "power_rack"
+  ],
+  "difficulty": 3,
+  "type": "compound",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Thanh tựa vai trước, chân rộng bằng hông.",
+   "Nhún gối ngắn rồi bật mạnh.",
+   "Khi thanh rời vai, chùng gối lần hai để chui xuống dưới.",
+   "Đón thanh với tay khóa, rồi đứng thẳng."
+  ],
+  "breathing": "Hít sâu trước khi nhún, thở ra khi đứng thẳng.",
+  "mistakes": [
+   {
+    "error": "Dùng tay ấn nốt đoạn cuối",
+    "fix": "Chui xuống nhanh hơn, giảm tạ"
+   },
+   {
+    "error": "Chân nhảy quá rộng",
+    "fix": "Chỉ dịch chân vài cm"
+   }
+  ],
+  "safety": "Cần huấn luyện viên hướng dẫn trực tiếp.",
+  "bail": "Hụt thì đẩy thanh ra trước và nhảy lùi, không kéo thanh về vai.",
+  "prescription": {
+   "strength": {
+    "sets": "4–6",
+    "reps": "1–3",
+    "time": "không áp dụng",
+    "rest": "2–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "3–5",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "3–5, không tập tới mệt lả",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "3–5, tạ nhẹ để học kỹ thuật",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "push-press",
+   "clean-and-jerk",
+   "overhead-press"
+  ],
+  "easier": "push-press",
+  "harder": "clean-and-jerk",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": true,
+  "loadedCarry": false
+ },
+ {
+  "id": "clean-pull",
+  "name": "Kéo clean",
+  "nameEn": "Clean Pull",
+  "group": "olympic",
+  "primary": [
+   "traps"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings",
+   "quads"
+  ],
+  "equipment": [
+   "barbell",
+   "plates"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Vào tư thế clean, lưng phẳng, vai trên thanh.",
+   "Kéo thanh đều qua gối.",
+   "Duỗi mạnh hông, gối và cổ chân, nhún vai lên cao.",
+   "Giữ tay thẳng, rồi hạ thanh về sàn."
+  ],
+  "breathing": "Hít sâu trước khi kéo, thở ra khi hạ.",
+  "mistakes": [
+   {
+    "error": "Gập tay kéo",
+    "fix": "Giữ tay như dây"
+   },
+   {
+    "error": "Tăng tốc quá sớm",
+    "fix": "Chậm khỏi sàn, nhanh sau gối"
+   }
+  ],
+  "safety": "Cần huấn luyện viên hướng dẫn; là bước đệm để học clean.",
+  "bail": "Mất lưng thẳng thì buông thanh cho rơi xuống sàn và lùi lại.",
+  "prescription": {
+   "strength": {
+    "sets": "4–6",
+    "reps": "1–3",
+    "time": "không áp dụng",
+    "rest": "2–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "3–5",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "3–5, không tập tới mệt lả",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "3–5, tạ nhẹ để học kỹ thuật",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "hang-power-clean",
+   "rack-pull",
+   "deadlift"
+  ],
+  "easier": "trap-bar-deadlift",
+  "harder": "hang-power-clean",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": true,
+  "loadedCarry": false
+ },
+ {
+  "id": "overhead-squat",
+  "name": "Squat giữ tạ trên đầu",
+  "nameEn": "Overhead Squat",
+  "group": "olympic",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "delt_side",
+   "abs",
+   "mid_back"
+  ],
+  "equipment": [
+   "barbell",
+   "power_rack"
+  ],
+  "difficulty": 3,
+  "type": "compound",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Nắm thanh rộng, đưa thanh lên khóa tay trên đầu.",
+   "Đẩy thanh lên chủ động, thanh trên giữa bàn chân.",
+   "Ngồi xuống chậm, ngực cao.",
+   "Đứng lên mà thanh không lệch."
+  ],
+  "breathing": "Hít sâu trước khi xuống, thở ra khi lên.",
+  "mistakes": [
+   {
+    "error": "Thanh trôi ra trước",
+    "fix": "Đẩy nách hướng ra trước, giảm tạ"
+   },
+   {
+    "error": "Gót nhấc",
+    "fix": "Tập linh hoạt cổ chân"
+   }
+  ],
+  "safety": "Cần huấn luyện viên hướng dẫn. Bắt đầu với ống nhựa hoặc thanh nhẹ.",
+  "bail": "Mất thăng bằng thì đẩy thanh ra trước hoặc sau và bước về hướng ngược lại; đặt thanh an toàn dưới đáy squat khi tập trong rack.",
+  "prescription": {
+   "strength": {
+    "sets": "4–6",
+    "reps": "1–3",
+    "time": "không áp dụng",
+    "rest": "2–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "3–5",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "3–5, không tập tới mệt lả",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "3–5, tạ nhẹ để học kỹ thuật",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "front-squat",
+   "goblet-squat",
+   "snatch"
+  ],
+  "easier": "goblet-squat",
+  "harder": "snatch",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": true,
+  "loadedCarry": false
+ }
+]

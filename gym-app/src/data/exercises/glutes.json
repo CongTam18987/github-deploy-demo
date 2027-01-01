@@ -1,0 +1,1177 @@
+[
+ {
+  "id": "hip-thrust",
+  "name": "Đẩy hông tạ đòn",
+  "nameEn": "Barbell Hip Thrust",
+  "group": "glutes",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "quads"
+  ],
+  "equipment": [
+   "barbell",
+   "bench_flat"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Ngồi tựa lưng trên vào cạnh ghế, lăn thanh có lót đệm lên nếp hông.",
+   "Đặt chân rộng bằng vai sao cho ở điểm cao gối gập 90°.",
+   "Gồng bụng, cằm hơi thu.",
+   "Đẩy hông lên đến khi thân song song sàn, siết mông 1 giây.",
+   "Hạ hông chậm gần chạm sàn."
+  ],
+  "breathing": "Thở ra khi đẩy lên, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Ưỡn lưng dưới ở trên cùng",
+    "fix": "Hạ xương sườn, siết mông thay vì ngửa lưng"
+   },
+   {
+    "error": "Đạp bằng mũi chân",
+    "fix": "Đẩy qua gót, lùi chân nếu cần"
+   }
+  ],
+  "safety": "Ghế phải tựa tường hoặc cố định để không lật.",
+  "bail": "Đẩy không nổi thì hạ hông để bánh tạ chạm sàn, rồi lăn thanh về phía bàn chân. Dùng bánh tạ cỡ lớn để có khoảng hở cho chân.",
+  "prescription": {
+   "strength": {
+    "sets": "4–5",
+    "reps": "3–6",
+    "time": "không áp dụng",
+    "rest": "3–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "machine-hip-thrust",
+   "smith-hip-thrust",
+   "dumbbell-hip-thrust"
+  ],
+  "easier": "dumbbell-hip-thrust",
+  "harder": "single-leg-hip-thrust",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "machine-hip-thrust",
+  "name": "Đẩy hông trên máy",
+  "nameEn": "Machine Hip Thrust",
+  "group": "glutes",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "quads"
+  ],
+  "equipment": [
+   "hip_thrust"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Ngồi vào máy, tựa lưng trên vào đệm, cài đai hoặc đệm hông.",
+   "Chân đặt giữa bàn đỡ, rộng bằng vai.",
+   "Đẩy hông lên đến khi thân thẳng, siết mông.",
+   "Hạ chậm, không để tạ chạm nhau."
+  ],
+  "breathing": "Thở ra khi đẩy, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Chân đặt quá xa làm đùi sau gánh",
+    "fix": "Kéo chân gần hơn để gối gập 90°"
+   },
+   {
+    "error": "Ngửa cổ",
+    "fix": "Giữ cằm thu nhẹ"
+   }
+  ],
+  "safety": "Mở chốt khi đã vào đúng tư thế, đóng chốt trước khi ra.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "hip-thrust",
+   "smith-hip-thrust",
+   "glute-bridge"
+  ],
+  "easier": "glute-bridge",
+  "harder": "hip-thrust",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "dumbbell-hip-thrust",
+  "name": "Đẩy hông tạ đơn",
+  "nameEn": "Dumbbell Hip Thrust",
+  "group": "glutes",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench_flat"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Tựa lưng trên vào cạnh ghế, đặt tạ ngang hông và giữ bằng hai tay.",
+   "Chân rộng bằng hông, gối gập.",
+   "Đẩy hông lên đến khi thân song song sàn.",
+   "Siết mông 1 giây rồi hạ chậm."
+  ],
+  "breathing": "Thở ra khi đẩy, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Tạ lăn khỏi hông",
+    "fix": "Lót khăn và giữ bằng hai tay"
+   },
+   {
+    "error": "Ưỡn lưng",
+    "fix": "Cuộn nhẹ xương chậu khi siết mông"
+   }
+  ],
+  "safety": "Đặt ghế sát tường.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "glute-bridge",
+   "hip-thrust",
+   "frog-pump"
+  ],
+  "easier": "glute-bridge",
+  "harder": "hip-thrust",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "glute-bridge",
+  "name": "Cầu mông",
+  "nameEn": "Glute Bridge",
+  "group": "glutes",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "hinge",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Nằm ngửa, gối gập, gót gần mông.",
+   "Ép lưng dưới nhẹ xuống sàn.",
+   "Đạp gót nâng hông đến khi vai, hông, gối thẳng hàng.",
+   "Siết mông 2 giây rồi hạ chậm."
+  ],
+  "breathing": "Thở ra khi nâng, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Nâng bằng lưng dưới",
+    "fix": "Cuộn xương chậu trước khi nâng"
+   },
+   {
+    "error": "Gối bè ra hoặc chụm",
+    "fix": "Giữ gối rộng bằng hông"
+   }
+  ],
+  "safety": "An toàn cho đa số người mới; dừng nếu đau lưng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "frog-pump",
+   "dumbbell-hip-thrust",
+   "single-leg-glute-bridge"
+  ],
+  "easier": null,
+  "harder": "single-leg-glute-bridge",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "single-leg-glute-bridge",
+  "name": "Cầu mông một chân",
+  "nameEn": "Single-Leg Glute Bridge",
+  "group": "glutes",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "hinge",
+  "log": "reps",
+  "unilateral": true,
+  "steps": [
+   "Nằm ngửa, một chân gập đặt trên sàn, chân kia duỗi.",
+   "Gồng bụng, hai hông ngang nhau.",
+   "Đạp gót nâng hông lên thẳng hàng.",
+   "Giữ 1 giây, hạ chậm rồi đổi chân."
+  ],
+  "breathing": "Thở ra khi nâng, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Hông lệch xuống một bên",
+    "fix": "Đặt tay lên hai hông để kiểm tra"
+   },
+   {
+    "error": "Chuột rút đùi sau",
+    "fix": "Kéo gót gần mông hơn"
+   }
+  ],
+  "safety": "Quay lại bản hai chân nếu thấy đau lưng dưới.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "glute-bridge",
+   "single-leg-hip-thrust",
+   "donkey-kick"
+  ],
+  "easier": "glute-bridge",
+  "harder": "single-leg-hip-thrust",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "cable-glute-kickback",
+  "name": "Đá mông sau với cáp",
+  "nameEn": "Cable Glute Kickback",
+  "group": "glutes",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Gắn đai cổ chân vào ròng rọc thấp, đứng đối diện máy.",
+   "Vịn tay vào cột, thân hơi nghiêng trước.",
+   "Đá chân ra sau đến khi mông siết hết.",
+   "Đưa chân về chậm rồi đổi bên."
+  ],
+  "breathing": "Thở ra khi đá, hít vào khi về.",
+  "mistakes": [
+   {
+    "error": "Ưỡn lưng để đá cao hơn",
+    "fix": "Gồng bụng, dừng khi mông siết hết"
+   },
+   {
+    "error": "Vung chân",
+    "fix": "Giảm tạ, giữ 1 giây ở cuối"
+   }
+  ],
+  "safety": "Chân trụ hơi chùng gối.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "donkey-kick",
+   "cable-pull-through",
+   "machine-hip-thrust"
+  ],
+  "easier": "donkey-kick",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "cable-pull-through",
+  "name": "Kéo cáp qua hai chân",
+  "nameEn": "Cable Pull-Through",
+  "group": "glutes",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "lower_back"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Gắn dây thừng vào ròng rọc thấp, quay lưng lại máy, dây luồn giữa hai chân.",
+   "Bước lên vài bước cho cáp căng.",
+   "Đẩy hông ra sau, tay theo dây qua giữa chân.",
+   "Đẩy hông ra trước đứng thẳng, siết mông."
+  ],
+  "breathing": "Hít vào khi gập, thở ra khi đứng.",
+  "mistakes": [
+   {
+    "error": "Kéo dây bằng tay",
+    "fix": "Coi tay như dây nối, chỉ hông làm việc"
+   },
+   {
+    "error": "Ngả sau ở cuối",
+    "fix": "Dừng ở tư thế đứng thẳng"
+   }
+  ],
+  "safety": "Đứng chân rộng để không bị kéo ngã ra sau.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "kettlebell-deadlift",
+   "dumbbell-romanian-deadlift",
+   "hip-thrust"
+  ],
+  "easier": "glute-bridge",
+  "harder": "kettlebell-swing",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "sumo-deadlift",
+  "name": "Deadlift chân rộng (Sumo)",
+  "nameEn": "Sumo Deadlift",
+  "group": "glutes",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "adductors",
+   "quads",
+   "lower_back",
+   "hamstrings"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 3,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng rộng gấp rưỡi đến gấp đôi vai, mũi chân xoay ra, thanh sát ống chân.",
+   "Hạ hông, nắm thanh trong hai gối, tay thẳng dưới vai.",
+   "Đẩy gối ra ngoài, ưỡn ngực, kéo căng thanh.",
+   "Đạp sàn đứng lên, khóa hông và gối cùng lúc.",
+   "Hạ thanh có kiểm soát về sàn."
+  ],
+  "breathing": "Hít sâu gồng bụng trước khi kéo, thở ra khi đứng thẳng.",
+  "mistakes": [
+   {
+    "error": "Gối sụp vào trong",
+    "fix": "Thu hẹp chân và đẩy gối theo mũi chân"
+   },
+   {
+    "error": "Hông bật lên sớm",
+    "fix": "Giữ ngực cao, kéo căng thanh trước"
+   }
+  ],
+  "safety": "Cần háng linh hoạt; khởi động kỹ cơ đùi trong.",
+  "bail": "Kéo không nổi thì để thanh trở về sàn với lưng thẳng. Giữ mũi chân xa bánh tạ khi hạ.",
+  "prescription": {
+   "strength": {
+    "sets": "4–5",
+    "reps": "3–6",
+    "time": "không áp dụng",
+    "rest": "3–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "deadlift",
+   "trap-bar-deadlift",
+   "sumo-squat"
+  ],
+  "easier": "sumo-squat",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "sumo-squat",
+  "name": "Squat chân rộng ôm tạ",
+  "nameEn": "Dumbbell Sumo Squat",
+  "group": "glutes",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "adductors",
+   "quads"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng rộng hơn vai nhiều, mũi chân xoay ra 45°.",
+   "Hai tay giữ một quả tạ dựng giữa hai chân.",
+   "Hạ thẳng người xuống, gối đẩy theo mũi chân.",
+   "Đạp gót đứng lên, siết mông."
+  ],
+  "breathing": "Hít vào khi xuống, thở ra khi lên.",
+  "mistakes": [
+   {
+    "error": "Gối đổ vào trong",
+    "fix": "Giảm độ rộng chân"
+   },
+   {
+    "error": "Cúi người",
+    "fix": "Giữ thân thẳng đứng, mắt nhìn trước"
+   }
+  ],
+  "safety": "Dừng nếu thấy nhói ở háng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "goblet-squat",
+   "cable-hip-adduction",
+   "sumo-deadlift"
+  ],
+  "easier": "bodyweight-squat",
+  "harder": "sumo-deadlift",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "donkey-kick",
+  "name": "Quỳ đá chân sau",
+  "nameEn": "Donkey Kick",
+  "group": "glutes",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "hinge",
+  "log": "reps",
+  "unilateral": true,
+  "steps": [
+   "Quỳ bốn điểm, tay dưới vai, gối dưới hông.",
+   "Gồng bụng, lưng phẳng.",
+   "Nâng một chân gập 90° lên đến khi đùi ngang thân.",
+   "Siết mông rồi hạ chậm, xong thì đổi bên."
+  ],
+  "breathing": "Thở ra khi nâng, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Võng lưng",
+    "fix": "Giảm độ cao của chân"
+   },
+   {
+    "error": "Nghiêng hông",
+    "fix": "Giữ hai hông song song sàn"
+   }
+  ],
+  "safety": "Lót đệm dưới gối.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "glute-bridge",
+   "cable-glute-kickback",
+   "frog-pump"
+  ],
+  "easier": null,
+  "harder": "cable-glute-kickback",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "curtsy-lunge",
+  "name": "Bước chéo chân ra sau",
+  "nameEn": "Curtsy Lunge",
+  "group": "glutes",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "quads",
+   "abductors",
+   "adductors"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Đứng rộng bằng hông, tạ hai bên hông.",
+   "Bước một chân chéo ra sau chân kia.",
+   "Hạ người đến khi đùi trước gần song song sàn.",
+   "Đạp chân trước trở về, đổi bên."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi lên.",
+  "mistakes": [
+   {
+    "error": "Xoay hông theo chân sau",
+    "fix": "Giữ hông và ngực hướng thẳng trước"
+   },
+   {
+    "error": "Gối trước vặn vào trong",
+    "fix": "Bước chéo ít hơn"
+   }
+  ],
+  "safety": "Người từng đau gối nên chọn bước lùi thẳng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "reverse-lunge",
+   "bulgarian-split-squat",
+   "step-up"
+  ],
+  "easier": "reverse-lunge",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 4,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "frog-pump",
+  "name": "Cầu mông chụm gót",
+  "nameEn": "Frog Pump",
+  "group": "glutes",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "adductors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "hinge",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Nằm ngửa, hai lòng bàn chân áp vào nhau, gối mở sang bên.",
+   "Kéo gót gần mông, cằm thu nhẹ.",
+   "Ép hai bàn chân vào nhau và nâng hông.",
+   "Siết mông 1 giây rồi hạ."
+  ],
+  "breathing": "Thở ra khi nâng, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Nâng bằng lưng",
+    "fix": "Nâng thấp hơn, siết mông trước"
+   },
+   {
+    "error": "Gối khép lại",
+    "fix": "Giữ gối mở suốt hiệp"
+   }
+  ],
+  "safety": "Bỏ qua bài này nếu háng khó chịu khi mở gối.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "glute-bridge",
+   "donkey-kick",
+   "dumbbell-hip-thrust"
+  ],
+  "easier": "glute-bridge",
+  "harder": "dumbbell-hip-thrust",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "single-leg-hip-thrust",
+  "name": "Đẩy hông một chân",
+  "nameEn": "Single-Leg Hip Thrust",
+  "group": "glutes",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "abs"
+  ],
+  "equipment": [
+   "bench_flat"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "hinge",
+  "log": "reps",
+  "unilateral": true,
+  "steps": [
+   "Tựa lưng trên vào cạnh ghế, một chân đặt sàn, chân kia nhấc lên.",
+   "Gồng bụng, hông ngang.",
+   "Đẩy gót nâng hông đến khi thân song song sàn.",
+   "Giữ 1 giây rồi hạ chậm, đổi chân."
+  ],
+  "breathing": "Thở ra khi đẩy, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Hông xoay",
+    "fix": "Giảm biên độ, giữ hai hông cân"
+   },
+   {
+    "error": "Ghế trượt",
+    "fix": "Kê ghế sát tường"
+   }
+  ],
+  "safety": "Làm chủ bản hai chân trước.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "single-leg-glute-bridge",
+   "hip-thrust",
+   "bulgarian-split-squat"
+  ],
+  "easier": "single-leg-glute-bridge",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "smith-hip-thrust",
+  "name": "Đẩy hông máy Smith",
+  "nameEn": "Smith Machine Hip Thrust",
+  "group": "glutes",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "quads"
+  ],
+  "equipment": [
+   "smith",
+   "bench_flat"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đặt ghế phẳng ngang phía sau thanh, bọc đệm cho thanh.",
+   "Tựa lưng trên vào ghế, thanh nằm ở nếp hông.",
+   "Mở khóa, đẩy hông lên song song sàn.",
+   "Siết mông 1 giây rồi hạ chậm."
+  ],
+  "breathing": "Thở ra khi đẩy, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Ghế lệch khiến thanh ép bụng",
+    "fix": "Dịch ghế để thanh đúng nếp hông"
+   },
+   {
+    "error": "Không dùng đệm",
+    "fix": "Bọc đệm dày để tránh bầm"
+   }
+  ],
+  "safety": "Cài chốt an toàn ngay trên mức hông khi ngồi.",
+  "bail": "Xoay thanh móc vào khấc gần nhất khi mỏi; chốt an toàn giữ thanh không đè lên bụng.",
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "hip-thrust",
+   "machine-hip-thrust",
+   "dumbbell-hip-thrust"
+  ],
+  "easier": "machine-hip-thrust",
+  "harder": "hip-thrust",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "glute-back-extension",
+  "name": "Duỗi hông tập trung mông trên ghế 45°",
+  "nameEn": "Glute-Focused Back Extension",
+  "group": "glutes",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "lower_back"
+  ],
+  "equipment": [
+   "back_extension_bench"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "hinge",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Chỉnh đệm thấp hơn nếp hông, mũi chân xoay ra 30–45°.",
+   "Khoanh tay, hơi cuộn lưng trên, cằm thu.",
+   "Hạ thân xuống bằng cách gập hông.",
+   "Ép hông vào đệm để nâng lên, siết mông mạnh."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi nâng.",
+  "mistakes": [
+   {
+    "error": "Ưỡn lưng ở trên",
+    "fix": "Giữ lưng trên hơi cuộn, dừng khi thân thẳng"
+   },
+   {
+    "error": "Làm nhanh",
+    "fix": "Dừng 1 giây ở điểm siết"
+   }
+  ],
+  "safety": "Thêm tạ chỉ khi làm được 15 lần có kiểm soát.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "back-extension",
+   "hip-thrust",
+   "cable-pull-through"
+  ],
+  "easier": "glute-bridge",
+  "harder": "hip-thrust",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ }
+]

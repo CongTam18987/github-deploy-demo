@@ -1,0 +1,1184 @@
+[
+ {
+  "id": "incline-push-up",
+  "name": "Hít đất tay kê cao",
+  "nameEn": "Incline Push-Up",
+  "group": "calisthenics",
+  "primary": [
+   "chest_mid"
+  ],
+  "secondary": [
+   "triceps",
+   "delt_front",
+   "abs"
+  ],
+  "equipment": [
+   "bench_flat"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "push",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Đặt hai tay lên ghế hoặc mặt bàn chắc, rộng hơn vai.",
+   "Bước chân ra sau, thân thẳng.",
+   "Hạ ngực xuống gần mép ghế.",
+   "Đẩy lên đến khi tay thẳng."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy.",
+  "mistakes": [
+   {
+    "error": "Hông võng",
+    "fix": "Siết mông và bụng"
+   },
+   {
+    "error": "Khuỷu bè ngang",
+    "fix": "Chếch khuỷu 45°"
+   }
+  ],
+  "safety": "Ghế kê sát tường. Điểm kê càng cao càng dễ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "knee-push-up",
+   "band-chest-press",
+   "machine-chest-press"
+  ],
+  "easier": null,
+  "harder": "knee-push-up",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "knee-push-up",
+  "name": "Hít đất chống gối",
+  "nameEn": "Knee Push-Up",
+  "group": "calisthenics",
+  "primary": [
+   "chest_mid"
+  ],
+  "secondary": [
+   "triceps",
+   "delt_front"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "push",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Chống tay rộng hơn vai, gối đặt trên đệm.",
+   "Thân thẳng từ gối đến đầu.",
+   "Hạ ngực gần chạm sàn.",
+   "Đẩy lên đến khi tay thẳng."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy.",
+  "mistakes": [
+   {
+    "error": "Gập hông, chổng mông",
+    "fix": "Đẩy hông ra trước"
+   },
+   {
+    "error": "Chỉ hạ nửa chừng",
+    "fix": "Chạm ngực vào khối kê thấp"
+   }
+  ],
+  "safety": "Lót đệm dày dưới gối.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "incline-push-up",
+   "push-up",
+   "dumbbell-floor-press"
+  ],
+  "easier": "incline-push-up",
+  "harder": "push-up",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "push-up",
+  "name": "Hít đất",
+  "nameEn": "Push-Up",
+  "group": "calisthenics",
+  "primary": [
+   "chest_mid"
+  ],
+  "secondary": [
+   "triceps",
+   "delt_front",
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "push",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Chống tay rộng hơn vai một chút, chân duỗi.",
+   "Siết bụng và mông, thân thành đường thẳng.",
+   "Hạ ngực gần chạm sàn, khuỷu chếch 45°.",
+   "Đẩy sàn đến khi tay thẳng."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy.",
+  "mistakes": [
+   {
+    "error": "Lưng võng",
+    "fix": "Quay lại bản kê tay cao"
+   },
+   {
+    "error": "Cổ chúi xuống",
+    "fix": "Nhìn sàn cách tay 20 cm"
+   },
+   {
+    "error": "Khuỷu bè 90°",
+    "fix": "Khép khuỷu lại"
+   }
+  ],
+  "safety": "Đau cổ tay thì chống lên hai quả tạ hoặc tay cầm.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "knee-push-up",
+   "bench-press",
+   "dumbbell-bench-press"
+  ],
+  "easier": "knee-push-up",
+  "harder": "diamond-push-up",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "diamond-push-up",
+  "name": "Hít đất kim cương",
+  "nameEn": "Diamond Push-Up",
+  "group": "calisthenics",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest_mid",
+   "delt_front"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "push",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Chống tay dưới ngực, ngón cái và ngón trỏ tạo hình thoi.",
+   "Thân thẳng, chân hơi rộng.",
+   "Hạ ngực chạm tay, khuỷu sát thân.",
+   "Đẩy lên thẳng tay."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy.",
+  "mistakes": [
+   {
+    "error": "Tay đặt trước mặt",
+    "fix": "Đặt tay dưới xương ức"
+   },
+   {
+    "error": "Khuỷu bè ra",
+    "fix": "Khép khuỷu về phía sườn"
+   }
+  ],
+  "safety": "Cổ tay khó chịu thì tách hai tay ra 10 cm.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "close-grip-bench-press",
+   "bench-dip",
+   "push-up"
+  ],
+  "easier": "push-up",
+  "harder": "archer-push-up",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "archer-push-up",
+  "name": "Hít đất cung thủ",
+  "nameEn": "Archer Push-Up",
+  "group": "calisthenics",
+  "primary": [
+   "chest_mid"
+  ],
+  "secondary": [
+   "triceps",
+   "delt_front",
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 3,
+  "type": "compound",
+  "pattern": "push",
+  "log": "reps",
+  "unilateral": true,
+  "steps": [
+   "Chống tay rất rộng, mũi tay hơi xoay ra.",
+   "Hạ người về một tay, tay kia duỗi thẳng.",
+   "Giữ hông và vai song song sàn.",
+   "Đẩy về giữa rồi đổi bên."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy.",
+  "mistakes": [
+   {
+    "error": "Xoay thân",
+    "fix": "Dang chân rộng hơn"
+   },
+   {
+    "error": "Khuỷu duỗi bị gập",
+    "fix": "Dồn ít trọng lượng hơn, giảm biên độ"
+   }
+  ],
+  "safety": "Cần làm được khoảng 20 cái hít đất chuẩn trước.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "diamond-push-up",
+   "single-arm-dumbbell-bench",
+   "decline-push-up"
+  ],
+  "easier": "diamond-push-up",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "scapular-pull-up",
+  "name": "Kéo bả vai trên xà",
+  "nameEn": "Scapular Pull-Up",
+  "group": "calisthenics",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "traps",
+   "forearms"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Treo người trên xà, tay thẳng.",
+   "Không gập khuỷu, kéo bả vai xuống và ra sau.",
+   "Ngực nhích lên vài cm, giữ 1 giây.",
+   "Thả chậm về treo."
+  ],
+  "breathing": "Thở ra khi kéo bả vai, hít vào khi thả.",
+  "mistakes": [
+   {
+    "error": "Gập khuỷu",
+    "fix": "Nghĩ tới việc hạ vai xa tai"
+   },
+   {
+    "error": "Đung đưa",
+    "fix": "Siết bụng, chân khép"
+   }
+  ],
+  "safety": "Đặt chân lên bục nếu chưa treo được lâu.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "dead-hang",
+   "band-pulldown",
+   "straight-arm-pulldown"
+  ],
+  "easier": "dead-hang",
+  "harder": "inverted-row",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "inverted-row",
+  "name": "Kéo người dưới thanh ngang",
+  "nameEn": "Inverted Row",
+  "group": "calisthenics",
+  "primary": [
+   "mid_back"
+  ],
+  "secondary": [
+   "lats",
+   "biceps",
+   "abs"
+  ],
+  "equipment": [
+   "barbell",
+   "power_rack"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Đặt thanh trên rack ngang hông, khóa chắc.",
+   "Nằm dưới, nắm thanh rộng hơn vai, thân thẳng.",
+   "Kéo ngực chạm thanh.",
+   "Hạ chậm đến khi tay thẳng."
+  ],
+  "breathing": "Thở ra khi kéo, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Hông võng",
+    "fix": "Siết mông"
+   },
+   {
+    "error": "Chỉ kéo bằng tay",
+    "fix": "Ép bả vai trước khi gập khuỷu"
+   }
+  ],
+  "safety": "Kiểm tra thanh nằm sâu trong móc và không lăn.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "trx-row",
+   "seated-cable-row",
+   "band-row"
+  ],
+  "easier": "trx-row",
+  "harder": "negative-pull-up",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "negative-pull-up",
+  "name": "Hít xà chiều hạ",
+  "nameEn": "Negative Pull-Up",
+  "group": "calisthenics",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "mid_back"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng trên bục, nắm xà, cằm trên xà.",
+   "Nhấc chân khỏi bục, giữ 1 giây.",
+   "Hạ người thật chậm 3–5 giây đến khi tay thẳng.",
+   "Bước lên bục và lặp lại."
+  ],
+  "breathing": "Hít vào trước khi hạ, thở ra đều khi hạ.",
+  "mistakes": [
+   {
+    "error": "Rơi nhanh nửa dưới",
+    "fix": "Giảm số lần, giữ đủ thời gian hạ"
+   },
+   {
+    "error": "Nhảy khỏi xà",
+    "fix": "Dùng bục để lên và xuống"
+   }
+  ],
+  "safety": "Dễ đau mỏi; chỉ cần 3–5 lần mỗi hiệp lúc đầu.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "assisted-pull-up",
+   "lat-pulldown",
+   "inverted-row"
+  ],
+  "easier": "inverted-row",
+  "harder": "chin-up",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "chin-up",
+  "name": "Hít xà tay ngửa",
+  "nameEn": "Chin-Up",
+  "group": "calisthenics",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "mid_back"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Nắm xà ngửa tay, rộng bằng vai.",
+   "Hạ bả vai, siết bụng.",
+   "Kéo người lên đến khi cằm qua xà.",
+   "Hạ chậm đến khi tay thẳng."
+  ],
+  "breathing": "Thở ra khi kéo, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Vươn cổ qua xà",
+    "fix": "Kéo ngực về phía xà"
+   },
+   {
+    "error": "Vung chân",
+    "fix": "Khép chân, siết mông"
+   }
+  ],
+  "safety": "Đau mặt trong khuỷu thì đổi sang tay cầm song song.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "close-grip-pulldown",
+   "assisted-pull-up",
+   "pull-up"
+  ],
+  "easier": "negative-pull-up",
+  "harder": "pull-up",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "pull-up",
+  "name": "Hít xà tay úp",
+  "nameEn": "Pull-Up",
+  "group": "calisthenics",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "mid_back",
+   "biceps",
+   "forearms"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Nắm xà úp tay, rộng hơn vai một chút.",
+   "Hạ bả vai trước, siết bụng.",
+   "Kéo khuỷu xuống đến khi cằm qua xà.",
+   "Hạ có kiểm soát đến khi tay thẳng."
+  ],
+  "breathing": "Thở ra khi kéo, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Đá chân lấy đà",
+    "fix": "Quay lại bản có hỗ trợ"
+   },
+   {
+    "error": "Không duỗi hết tay",
+    "fix": "Giảm số lần, làm đủ biên độ"
+   }
+  ],
+  "safety": "Kiểm tra xà gắn chắc trước khi treo.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "lat-pulldown",
+   "assisted-pull-up",
+   "chin-up"
+  ],
+  "easier": "chin-up",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "parallel-bar-dip",
+  "name": "Dips trên xà kép",
+  "nameEn": "Parallel Bar Dip",
+  "group": "calisthenics",
+  "primary": [
+   "chest_lower"
+  ],
+  "secondary": [
+   "triceps",
+   "delt_front"
+  ],
+  "equipment": [
+   "dip_bars"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "push",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Nắm hai thanh, tay thẳng, vai hạ.",
+   "Hơi nghiêng thân ra trước để ngực tham gia nhiều hơn.",
+   "Hạ người đến khi cánh tay song song sàn.",
+   "Đẩy lên đến khi tay thẳng."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy.",
+  "mistakes": [
+   {
+    "error": "Xuống quá sâu",
+    "fix": "Dừng khi vai ngang khuỷu"
+   },
+   {
+    "error": "Vai nhô lên tai",
+    "fix": "Đẩy vai xuống trước khi hạ"
+   }
+  ],
+  "safety": "Đau trước vai thì đổi sang assisted dip hoặc đẩy ngực dốc xuống.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "assisted-dip",
+   "decline-dumbbell-press",
+   "bench-dip"
+  ],
+  "easier": "bench-dip",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "assisted-pistol-squat",
+  "name": "Squat một chân có vịn",
+  "nameEn": "Assisted Pistol Squat",
+  "group": "calisthenics",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "abs"
+  ],
+  "equipment": [
+   "trx"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "squat",
+  "log": "reps",
+  "unilateral": true,
+  "steps": [
+   "Nắm dây TRX ngang ngực, đứng một chân.",
+   "Duỗi chân kia ra trước.",
+   "Ngồi xuống chậm, dây chỉ hỗ trợ thăng bằng.",
+   "Đạp gót đứng lên rồi đổi chân."
+  ],
+  "breathing": "Hít vào khi xuống, thở ra khi lên.",
+  "mistakes": [
+   {
+    "error": "Kéo bằng tay quá nhiều",
+    "fix": "Giảm độ sâu để chân làm việc"
+   },
+   {
+    "error": "Gối đổ vào trong",
+    "fix": "Đẩy gối theo mũi chân"
+   }
+  ],
+  "safety": "Dừng nếu đau trước gối.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "bulgarian-split-squat",
+   "step-up",
+   "trx-squat"
+  ],
+  "easier": "bulgarian-split-squat",
+  "harder": "pistol-squat",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "pistol-squat",
+  "name": "Squat một chân (Pistol)",
+  "nameEn": "Pistol Squat",
+  "group": "calisthenics",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "abs",
+   "hip_flexors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 3,
+  "type": "compound",
+  "pattern": "squat",
+  "log": "reps",
+  "unilateral": true,
+  "steps": [
+   "Đứng một chân, tay đưa ra trước.",
+   "Duỗi chân kia ra trước khỏi sàn.",
+   "Ngồi xuống chậm đến hết độ sâu, gót chạm sàn.",
+   "Siết bụng, đạp đứng lên rồi đổi chân."
+  ],
+  "breathing": "Hít sâu khi xuống, thở ra khi lên.",
+  "mistakes": [
+   {
+    "error": "Gót nhấc",
+    "fix": "Tập cổ chân hoặc kê gót"
+   },
+   {
+    "error": "Rơi tự do ở đáy",
+    "fix": "Tập ngồi xuống hộp thấp dần"
+   }
+  ],
+  "safety": "Cần gối và cổ chân khỏe; tập phía trước ghế để có chỗ ngồi khi hụt.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "assisted-pistol-squat",
+   "bulgarian-split-squat",
+   "step-up"
+  ],
+  "easier": "assisted-pistol-squat",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "tucked-l-sit",
+  "name": "L-sit co gối",
+  "nameEn": "Tucked L-Sit",
+  "group": "calisthenics",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "triceps"
+  ],
+  "equipment": [
+   "dip_bars"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Chống hai tay trên xà kép, khuỷu thẳng.",
+   "Đẩy vai xuống, xa tai.",
+   "Co gối lên ngang hông.",
+   "Giữ yên rồi hạ chân chậm."
+  ],
+  "breathing": "Thở ngắn, đều.",
+  "mistakes": [
+   {
+    "error": "Vai rút lên tai",
+    "fix": "Đẩy mạnh tay xuống"
+   },
+   {
+    "error": "Lưng tròn sụp",
+    "fix": "Ưỡn nhẹ ngực"
+   }
+  ],
+  "safety": "Cổ tay khó chịu thì giảm thời gian giữ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "không áp dụng",
+    "time": "20–40 giây, biến thể khó",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "30–60 giây",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "không áp dụng",
+    "time": "15–30 giây",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "hanging-knee-raise",
+   "hollow-hold",
+   "lying-leg-raise"
+  ],
+  "easier": "hollow-hold",
+  "harder": "l-sit",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "l-sit",
+  "name": "L-sit",
+  "nameEn": "L-Sit",
+  "group": "calisthenics",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "quads",
+   "triceps"
+  ],
+  "equipment": [
+   "dip_bars"
+  ],
+  "difficulty": 3,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Chống tay trên xà kép, khuỷu khóa, vai đẩy xuống.",
+   "Siết đùi trước, duỗi thẳng hai chân.",
+   "Nâng chân song song sàn tạo hình chữ L.",
+   "Giữ đến khi chân bắt đầu hạ thì dừng."
+  ],
+  "breathing": "Thở ngắn, không nín.",
+  "mistakes": [
+   {
+    "error": "Gối chùng",
+    "fix": "Duỗi từng chân luân phiên trước"
+   },
+   {
+    "error": "Ngả người ra sau",
+    "fix": "Đẩy hông ra trước ngang tay"
+   }
+  ],
+  "safety": "Chuột rút đùi trước hay gặp; nghỉ và duỗi nhẹ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "không áp dụng",
+    "time": "20–40 giây, biến thể khó",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "30–60 giây",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "không áp dụng",
+    "time": "15–30 giây",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "tucked-l-sit",
+   "hanging-leg-raise",
+   "hollow-hold"
+  ],
+  "easier": "tucked-l-sit",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ }
+]

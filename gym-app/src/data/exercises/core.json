@@ -1,0 +1,1548 @@
+[
+ {
+  "id": "plank",
+  "name": "Plank",
+  "nameEn": "Front Plank",
+  "group": "core",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques",
+   "glutes"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Chống hai cẳng tay, khuỷu dưới vai.",
+   "Duỗi chân, mũi chân chống sàn.",
+   "Siết bụng và mông để thân thành đường thẳng.",
+   "Giữ tư thế, mắt nhìn xuống sàn."
+  ],
+  "breathing": "Thở đều, hơi ngắn mà vẫn giữ bụng gồng.",
+  "mistakes": [
+   {
+    "error": "Võng lưng",
+    "fix": "Cuộn nhẹ xương chậu, siết mông"
+   },
+   {
+    "error": "Chổng mông cao",
+    "fix": "Hạ hông ngang vai"
+   }
+  ],
+  "safety": "Dừng khi lưng dưới bắt đầu mỏi hơn bụng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "không áp dụng",
+    "time": "20–40 giây, biến thể khó",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "30–60 giây",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "không áp dụng",
+    "time": "15–30 giây",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "dead-bug",
+   "side-plank",
+   "hollow-hold"
+  ],
+  "easier": "dead-bug",
+  "harder": "ab-wheel-rollout",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "side-plank",
+  "name": "Plank nghiêng",
+  "nameEn": "Side Plank",
+  "group": "core",
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs",
+   "abductors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "time",
+  "unilateral": true,
+  "steps": [
+   "Nằm nghiêng, khuỷu đặt dưới vai, chân chồng lên nhau.",
+   "Nâng hông đến khi thân thẳng.",
+   "Siết bụng bên dưới, tay kia chống hông.",
+   "Giữ hết thời gian rồi đổi bên."
+  ],
+  "breathing": "Thở đều, không nín.",
+  "mistakes": [
+   {
+    "error": "Hông tụt",
+    "fix": "Đặt gối dưới xuống sàn cho dễ hơn"
+   },
+   {
+    "error": "Xoay ngực xuống",
+    "fix": "Giữ vai và hông xếp chồng"
+   }
+  ],
+  "safety": "Đau vai thì chuyển sang pallof press.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "không áp dụng",
+    "time": "20–40 giây, biến thể khó",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "30–60 giây",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "không áp dụng",
+    "time": "15–30 giây",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "pallof-press",
+   "plank",
+   "cable-woodchop"
+  ],
+  "easier": null,
+  "harder": "copenhagen-plank",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "crunch",
+  "name": "Gập bụng",
+  "nameEn": "Crunch",
+  "group": "core",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Nằm ngửa, gối gập, tay đặt nhẹ sau tai.",
+   "Ép lưng dưới xuống sàn.",
+   "Cuộn vai lên khỏi sàn, xương sườn tiến về hông.",
+   "Hạ chậm từng đốt lưng."
+  ],
+  "breathing": "Thở ra khi cuộn lên, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Kéo cổ bằng tay",
+    "fix": "Để khoảng cách một nắm tay giữa cằm và ngực"
+   },
+   {
+    "error": "Bật người lên",
+    "fix": "Cuộn chậm, biên độ ngắn"
+   }
+  ],
+  "safety": "Người đang đau lưng hoặc cổ nên chọn dead bug.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "12–20",
+    "time": "không áp dụng",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "reverse-crunch",
+   "swiss-ball-crunch",
+   "machine-crunch"
+  ],
+  "easier": "dead-bug",
+  "harder": "swiss-ball-crunch",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "reverse-crunch",
+  "name": "Gập bụng ngược",
+  "nameEn": "Reverse Crunch",
+  "group": "core",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Nằm ngửa, gối gập 90°, đùi vuông góc sàn.",
+   "Tay đặt cạnh hông.",
+   "Cuộn hông khỏi sàn, đưa gối về ngực.",
+   "Hạ hông chậm, không thả chân."
+  ],
+  "breathing": "Thở ra khi cuộn, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Vung chân",
+    "fix": "Bắt đầu chuyển động từ xương chậu"
+   },
+   {
+    "error": "Lưng cong khi hạ",
+    "fix": "Giảm biên độ hạ chân"
+   }
+  ],
+  "safety": "Giữ cổ và vai thả lỏng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "12–20",
+    "time": "không áp dụng",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "crunch",
+   "lying-leg-raise",
+   "hanging-knee-raise"
+  ],
+  "easier": "crunch",
+  "harder": "lying-leg-raise",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "bicycle-crunch",
+  "name": "Gập bụng đạp xe",
+  "nameEn": "Bicycle Crunch",
+  "group": "core",
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs",
+   "hip_flexors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Nằm ngửa, tay sau tai, chân nhấc khỏi sàn.",
+   "Xoay vai đưa khuỷu về phía gối đối diện.",
+   "Đồng thời duỗi thẳng chân kia.",
+   "Đổi bên nhịp nhàng, chậm và rõ."
+  ],
+  "breathing": "Thở ra mỗi lần xoay, hít vào khi đi qua giữa.",
+  "mistakes": [
+   {
+    "error": "Chỉ vung khuỷu",
+    "fix": "Xoay cả lồng ngực"
+   },
+   {
+    "error": "Đạp quá nhanh",
+    "fix": "Giữ 1 giây mỗi bên"
+   }
+  ],
+  "safety": "Không kéo mạnh gáy.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "12–20",
+    "time": "không áp dụng",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "russian-twist",
+   "cable-woodchop",
+   "crunch"
+  ],
+  "easier": "crunch",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "dead-bug",
+  "name": "Dead bug",
+  "nameEn": "Dead Bug",
+  "group": "core",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "obliques"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "reps",
+  "unilateral": true,
+  "steps": [
+   "Nằm ngửa, tay thẳng lên trần, gối gập 90° trên hông.",
+   "Ép lưng dưới xuống sàn.",
+   "Hạ tay và chân đối diện gần chạm sàn.",
+   "Trở về rồi đổi bên."
+  ],
+  "breathing": "Thở ra khi duỗi, hít vào khi thu về.",
+  "mistakes": [
+   {
+    "error": "Lưng dưới hở khỏi sàn",
+    "fix": "Chỉ duỗi chân đến mức còn giữ được lưng"
+   },
+   {
+    "error": "Làm quá nhanh",
+    "fix": "Mỗi bên 3 giây"
+   }
+  ],
+  "safety": "Phù hợp với hầu hết người mới và người nhạy cảm lưng dưới.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "12–20",
+    "time": "không áp dụng",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "bird-dog",
+   "plank",
+   "hollow-hold"
+  ],
+  "easier": null,
+  "harder": "plank",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "bird-dog",
+  "name": "Bird dog",
+  "nameEn": "Bird Dog",
+  "group": "core",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "lower_back",
+   "glutes"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "reps",
+  "unilateral": true,
+  "steps": [
+   "Quỳ bốn điểm, lưng phẳng.",
+   "Gồng bụng, duỗi tay và chân đối diện.",
+   "Giữ 2–3 giây khi thân thành đường thẳng.",
+   "Thu về chậm rồi đổi bên."
+  ],
+  "breathing": "Thở ra khi duỗi, hít vào khi thu về.",
+  "mistakes": [
+   {
+    "error": "Hông xoay",
+    "fix": "Tưởng tượng giữ ly nước trên lưng"
+   },
+   {
+    "error": "Nâng chân quá cao",
+    "fix": "Dừng khi chân ngang hông"
+   }
+  ],
+  "safety": "Lót đệm dưới gối.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "12–20",
+    "time": "không áp dụng",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "dead-bug",
+   "superman",
+   "plank"
+  ],
+  "easier": "cat-cow",
+  "harder": "superman",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "hanging-knee-raise",
+  "name": "Treo xà nâng gối",
+  "nameEn": "Hanging Knee Raise",
+  "group": "core",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "forearms"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Treo người trên xà, tay rộng bằng vai, vai hơi kéo xuống.",
+   "Gồng bụng để người không đung đưa.",
+   "Cuộn hông nâng gối lên ngang ngực.",
+   "Hạ chân chậm về thẳng."
+  ],
+  "breathing": "Thở ra khi nâng, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Đung đưa",
+    "fix": "Dừng hẳn ở dưới trước lần sau"
+   },
+   {
+    "error": "Chỉ gập hông",
+    "fix": "Cuộn xương chậu lên ở cuối nhịp"
+   }
+  ],
+  "safety": "Dùng bục để lên xuống xà.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "12–20",
+    "time": "không áp dụng",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "lying-leg-raise",
+   "reverse-crunch",
+   "machine-crunch"
+  ],
+  "easier": "lying-leg-raise",
+  "harder": "hanging-leg-raise",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "hanging-leg-raise",
+  "name": "Treo xà nâng chân thẳng",
+  "nameEn": "Hanging Leg Raise",
+  "group": "core",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "forearms"
+  ],
+  "equipment": [
+   "pullup_bar"
+  ],
+  "difficulty": 3,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Treo người trên xà, siết vai và bụng.",
+   "Giữ chân thẳng, khép lại.",
+   "Nâng chân đến ngang hông hoặc cao hơn.",
+   "Hạ chậm 3 giây, không để vung."
+  ],
+  "breathing": "Thở ra khi nâng, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Lấy đà bằng vung chân",
+    "fix": "Giảm số lần hoặc gập gối"
+   },
+   {
+    "error": "Ưỡn lưng ở dưới",
+    "fix": "Giữ bụng gồng cả khi chân thẳng xuống"
+   }
+  ],
+  "safety": "Dừng nếu đau vai khi treo.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "12–20",
+    "time": "không áp dụng",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "hanging-knee-raise",
+   "tucked-l-sit",
+   "lying-leg-raise"
+  ],
+  "easier": "hanging-knee-raise",
+  "harder": "l-sit",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "lying-leg-raise",
+  "name": "Nằm nâng chân",
+  "nameEn": "Lying Leg Raise",
+  "group": "core",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Nằm ngửa, chân duỗi thẳng, tay cạnh hông.",
+   "Ép lưng dưới xuống sàn.",
+   "Nâng hai chân đến vuông góc sàn.",
+   "Hạ chậm, dừng trước khi lưng hở sàn."
+  ],
+  "breathing": "Thở ra khi nâng, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Lưng cong khi hạ",
+    "fix": "Gập gối hoặc dừng cao hơn"
+   },
+   {
+    "error": "Thả rơi chân",
+    "fix": "Hạ trong 3 giây"
+   }
+  ],
+  "safety": "Đau lưng dưới thì đổi sang reverse crunch.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "12–20",
+    "time": "không áp dụng",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "reverse-crunch",
+   "hanging-knee-raise",
+   "flutter-kick"
+  ],
+  "easier": "reverse-crunch",
+  "harder": "hanging-knee-raise",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "russian-twist",
+  "name": "Xoay thân kiểu Nga",
+  "nameEn": "Russian Twist",
+  "group": "core",
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs"
+  ],
+  "equipment": [
+   "plates"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Ngồi gập gối, ngả thân ra sau khoảng 45°, lưng thẳng.",
+   "Hai tay giữ bánh tạ trước ngực.",
+   "Xoay lồng ngực sang một bên.",
+   "Xoay sang bên kia, mỗi lượt trái phải tính một lần."
+  ],
+  "breathing": "Thở ra khi xoay, hít vào khi qua giữa.",
+  "mistakes": [
+   {
+    "error": "Chỉ vung tay",
+    "fix": "Xoay vai và ngực theo tay"
+   },
+   {
+    "error": "Gù lưng",
+    "fix": "Ngồi thẳng hơn, để gót chạm sàn"
+   }
+  ],
+  "safety": "Không hợp với người có vấn đề đĩa đệm; chọn pallof press thay thế.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "12–20",
+    "time": "không áp dụng",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "bicycle-crunch",
+   "cable-woodchop",
+   "pallof-press"
+  ],
+  "easier": "bicycle-crunch",
+  "harder": "cable-woodchop",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "cable-crunch",
+  "name": "Gập bụng với cáp quỳ",
+  "nameEn": "Kneeling Cable Crunch",
+  "group": "core",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Gắn dây thừng vào ròng rọc cao, quỳ cách máy một bước.",
+   "Giữ dây hai bên đầu, hông cố định.",
+   "Cuộn thân đưa khuỷu về phía đùi.",
+   "Siết bụng 1 giây rồi lên chậm."
+  ],
+  "breathing": "Thở ra khi cuộn, hít vào khi lên.",
+  "mistakes": [
+   {
+    "error": "Ngồi mông xuống gót",
+    "fix": "Giữ hông cao và bất động"
+   },
+   {
+    "error": "Kéo bằng tay",
+    "fix": "Khóa tay cạnh đầu"
+   }
+  ],
+  "safety": "Lót đệm dưới gối, chọn tạ vừa phải.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "machine-crunch",
+   "swiss-ball-crunch",
+   "crunch"
+  ],
+  "easier": "machine-crunch",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "machine-crunch",
+  "name": "Gập bụng trên máy",
+  "nameEn": "Machine Crunch",
+  "group": "core",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [],
+  "equipment": [
+   "ab_crunch"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Chỉnh ghế để trục máy ngang bụng.",
+   "Ngồi sát, khuỷu hoặc ngực tựa vào đệm.",
+   "Cuộn thân về trước bằng bụng.",
+   "Giữ 1 giây rồi trở lại chậm."
+  ],
+  "breathing": "Thở ra khi cuộn, hít vào khi về.",
+  "mistakes": [
+   {
+    "error": "Kéo bằng tay",
+    "fix": "Thả lỏng tay, nghĩ xương sườn về hông"
+   },
+   {
+    "error": "Thả tạ va nhau",
+    "fix": "Dừng trước khi tạ chạm"
+   }
+  ],
+  "safety": "Tránh tạ quá nặng làm gập cổ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "cable-crunch",
+   "crunch",
+   "swiss-ball-crunch"
+  ],
+  "easier": "crunch",
+  "harder": "cable-crunch",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "ab-wheel-rollout",
+  "name": "Lăn con lăn bụng",
+  "nameEn": "Ab Wheel Rollout",
+  "group": "core",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "lats",
+   "obliques"
+  ],
+  "equipment": [
+   "ab_wheel"
+  ],
+  "difficulty": 3,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Quỳ trên đệm, hai tay nắm con lăn dưới vai.",
+   "Siết mông và cuộn nhẹ xương chậu.",
+   "Lăn ra trước đến khi lưng còn giữ được thẳng.",
+   "Dùng bụng kéo con lăn về."
+  ],
+  "breathing": "Hít vào khi lăn ra, thở ra khi kéo về.",
+  "mistakes": [
+   {
+    "error": "Võng lưng",
+    "fix": "Lăn ngắn lại, tập trước bức tường để chặn"
+   },
+   {
+    "error": "Kéo về bằng hông",
+    "fix": "Giữ hông mở, siết bụng trước"
+   }
+  ],
+  "safety": "Dừng ngay nếu đau lưng dưới.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "12–20",
+    "time": "không áp dụng",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "plank",
+   "hollow-hold",
+   "cable-crunch"
+  ],
+  "easier": "plank",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "swiss-ball-crunch",
+  "name": "Gập bụng trên bóng",
+  "nameEn": "Swiss Ball Crunch",
+  "group": "core",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques"
+  ],
+  "equipment": [
+   "swiss_ball"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Ngồi lên bóng rồi bước ra đến khi bóng đỡ lưng dưới.",
+   "Chân rộng, tay đặt sau tai.",
+   "Để lưng trên duỗi theo bóng.",
+   "Cuộn vai lên, siết bụng rồi hạ chậm."
+  ],
+  "breathing": "Thở ra khi cuộn, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Bóng lăn",
+    "fix": "Mở chân rộng hoặc tựa chân vào tường"
+   },
+   {
+    "error": "Kéo cổ",
+    "fix": "Giữ tay nhẹ ở tai"
+   }
+  ],
+  "safety": "Dùng bóng chống nổ đúng kích cỡ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "12–20",
+    "time": "không áp dụng",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "crunch",
+   "cable-crunch",
+   "machine-crunch"
+  ],
+  "easier": "crunch",
+  "harder": "cable-crunch",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "pallof-press",
+  "name": "Đẩy cáp chống xoay",
+  "nameEn": "Pallof Press",
+  "group": "core",
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Đặt ròng rọc ngang ngực, đứng nghiêng cạnh máy.",
+   "Hai tay giữ tay cầm sát ngực, bước ra cho cáp căng.",
+   "Đẩy tay thẳng ra trước, không để thân xoay.",
+   "Giữ 2 giây rồi thu về, xong thì đổi bên."
+  ],
+  "breathing": "Thở ra khi đẩy, hít vào khi thu về.",
+  "mistakes": [
+   {
+    "error": "Người bị kéo xoay về máy",
+    "fix": "Giảm tạ, đứng chân rộng hơn"
+   },
+   {
+    "error": "Nhún vai",
+    "fix": "Hạ vai, tay ngang ngực"
+   }
+  ],
+  "safety": "Lựa chọn tốt cho người không muốn gập xoay cột sống.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "side-plank",
+   "cable-woodchop",
+   "dead-bug"
+  ],
+  "easier": "side-plank",
+  "harder": "cable-woodchop",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "cable-woodchop",
+  "name": "Bổ củi với cáp",
+  "nameEn": "Cable Woodchop",
+  "group": "core",
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs",
+   "delt_side"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "core",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Đặt ròng rọc cao, đứng nghiêng, hai tay nắm một tay cầm.",
+   "Chân rộng hơn vai, tay gần thẳng.",
+   "Kéo chéo xuống về phía gối đối diện, xoay hông và chân sau.",
+   "Trở lên chậm, xong thì đổi bên."
+  ],
+  "breathing": "Thở ra khi kéo, hít vào khi về.",
+  "mistakes": [
+   {
+    "error": "Chỉ kéo bằng tay",
+    "fix": "Xoay từ hông và lồng ngực"
+   },
+   {
+    "error": "Bàn chân sau dính sàn",
+    "fix": "Cho gót sau xoay theo"
+   }
+  ],
+  "safety": "Dùng tạ nhẹ, không giật.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "pallof-press",
+   "russian-twist",
+   "bicycle-crunch"
+  ],
+  "easier": "pallof-press",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "decline-sit-up",
+  "name": "Gập bụng ghế dốc xuống",
+  "nameEn": "Decline Sit-Up",
+  "group": "core",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "equipment": [
+   "bench_decline"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Khóa chân vào đệm ghế dốc.",
+   "Khoanh tay trước ngực.",
+   "Hạ lưng chậm đến gần chạm ghế.",
+   "Cuộn người lên đến khi thân vuông góc đùi."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi lên.",
+  "mistakes": [
+   {
+    "error": "Giật người",
+    "fix": "Hạ 3 giây, lên đều"
+   },
+   {
+    "error": "Lưng ưỡn",
+    "fix": "Cuộn từng đốt sống"
+   }
+  ],
+  "safety": "Dễ chóng mặt khi đầu thấp; ngồi dậy từ từ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "12–20",
+    "time": "không áp dụng",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "crunch",
+   "cable-crunch",
+   "swiss-ball-crunch"
+  ],
+  "easier": "crunch",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "flutter-kick",
+  "name": "Đá chân cắt kéo",
+  "nameEn": "Flutter Kick",
+  "group": "core",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Nằm ngửa, tay dưới mông, lưng dưới ép sàn.",
+   "Nhấc hai chân khỏi sàn khoảng 20–30 cm.",
+   "Đá chân luân phiên lên xuống biên độ nhỏ.",
+   "Giữ nhịp đều đến hết giờ."
+  ],
+  "breathing": "Thở ngắn và đều.",
+  "mistakes": [
+   {
+    "error": "Lưng cong",
+    "fix": "Nâng chân cao hơn"
+   },
+   {
+    "error": "Gồng cổ",
+    "fix": "Đặt đầu xuống sàn"
+   }
+  ],
+  "safety": "Dừng nếu lưng dưới mỏi trước bụng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "không áp dụng",
+    "time": "20–40 giây, biến thể khó",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "30–60 giây",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "không áp dụng",
+    "time": "15–30 giây",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "lying-leg-raise",
+   "hollow-hold",
+   "reverse-crunch"
+  ],
+  "easier": "reverse-crunch",
+  "harder": "hollow-hold",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "hollow-hold",
+  "name": "Giữ thân lòng chảo",
+  "nameEn": "Hollow Body Hold",
+  "group": "core",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "obliques"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Nằm ngửa, ép lưng dưới xuống sàn.",
+   "Nhấc vai và hai chân khỏi sàn.",
+   "Duỗi tay qua đầu, chân thẳng.",
+   "Giữ hình lòng chảo đến khi lưng sắp hở sàn."
+  ],
+  "breathing": "Thở ngắn, giữ bụng gồng.",
+  "mistakes": [
+   {
+    "error": "Lưng hở sàn",
+    "fix": "Gập gối hoặc đưa tay về cạnh hông"
+   },
+   {
+    "error": "Gập cổ",
+    "fix": "Giữ cằm cách ngực một nắm tay"
+   }
+  ],
+  "safety": "Chia thành nhiều lần 10–15 giây nếu cần.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "không áp dụng",
+    "time": "20–40 giây, biến thể khó",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "30–60 giây",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "không áp dụng",
+    "time": "15–30 giây",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "plank",
+   "dead-bug",
+   "tucked-l-sit"
+  ],
+  "easier": "dead-bug",
+  "harder": "tucked-l-sit",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ }
+]

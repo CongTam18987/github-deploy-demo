@@ -1,0 +1,1177 @@
+[
+ {
+  "id": "romanian-deadlift",
+  "name": "Deadlift kiểu Romania",
+  "nameEn": "Romanian Deadlift",
+  "group": "hamstrings",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "glutes",
+   "lower_back",
+   "forearms"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng thẳng cầm thanh trước đùi, tay ngoài hông một chút.",
+   "Gối hơi chùng và giữ nguyên góc.",
+   "Đẩy hông ra sau, thanh trượt sát đùi xuống giữa cẳng chân.",
+   "Dừng khi đùi sau căng hết mà lưng còn thẳng.",
+   "Đẩy hông ra trước đứng lên, siết mông."
+  ],
+  "breathing": "Hít vào gồng bụng khi hạ, thở ra khi đứng lên.",
+  "mistakes": [
+   {
+    "error": "Gập gối thành squat",
+    "fix": "Khóa góc gối, chỉ hông di chuyển"
+   },
+   {
+    "error": "Lưng tròn để xuống sâu hơn",
+    "fix": "Dừng sớm, biên độ theo độ dẻo đùi sau"
+   },
+   {
+    "error": "Thanh xa chân",
+    "fix": "Siết xô, kéo thanh áp vào đùi"
+   }
+  ],
+  "safety": "Bắt đầu nhẹ vì đùi sau dễ đau mỏi sau buổi đầu.",
+  "bail": "Giữ không nổi thì hạ thanh xuống sàn hoặc thanh an toàn với lưng thẳng; không vặn người khi buông.",
+  "prescription": {
+   "strength": {
+    "sets": "4–5",
+    "reps": "3–6",
+    "time": "không áp dụng",
+    "rest": "3–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "dumbbell-romanian-deadlift",
+   "smith-romanian-deadlift",
+   "good-morning"
+  ],
+  "easier": "dumbbell-romanian-deadlift",
+  "harder": "stiff-leg-deadlift",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "dumbbell-romanian-deadlift",
+  "name": "Deadlift Romania tạ đơn",
+  "nameEn": "Dumbbell Romanian Deadlift",
+  "group": "hamstrings",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "glutes",
+   "lower_back"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng thẳng, hai quả tạ trước đùi.",
+   "Chùng gối nhẹ, ngực ưỡn.",
+   "Đẩy hông ra sau, tạ trượt sát chân đến dưới gối.",
+   "Siết mông đứng lên."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi lên.",
+  "mistakes": [
+   {
+    "error": "Cúi lưng thay vì đẩy hông",
+    "fix": "Tập chạm mông vào tường phía sau"
+   },
+   {
+    "error": "Tạ đưa ra trước",
+    "fix": "Giữ tạ sát ống chân"
+   }
+  ],
+  "safety": "Dừng nếu thấy tê hoặc đau chạy dọc chân.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "romanian-deadlift",
+   "kettlebell-deadlift",
+   "lying-leg-curl"
+  ],
+  "easier": "kettlebell-deadlift",
+  "harder": "romanian-deadlift",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "single-leg-romanian-deadlift",
+  "name": "Deadlift Romania một chân",
+  "nameEn": "Single-Leg Romanian Deadlift",
+  "group": "hamstrings",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "glutes",
+   "lower_back",
+   "abs"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Đứng trên một chân, tay đối diện cầm tạ.",
+   "Gối trụ hơi chùng.",
+   "Gập hông, đưa chân sau ra sau thành đường thẳng với thân.",
+   "Hạ tạ đến giữa cẳng chân rồi đứng lên, xong thì đổi chân."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi lên.",
+  "mistakes": [
+   {
+    "error": "Hông mở xoay ra ngoài",
+    "fix": "Giữ hai hông hướng xuống sàn"
+   },
+   {
+    "error": "Mất thăng bằng",
+    "fix": "Vịn nhẹ tường hoặc để mũi chân sau chạm sàn"
+   }
+  ],
+  "safety": "Tập không tạ đến khi giữ được thăng bằng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "dumbbell-romanian-deadlift",
+   "single-leg-glute-bridge",
+   "romanian-deadlift"
+  ],
+  "easier": "dumbbell-romanian-deadlift",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "stiff-leg-deadlift",
+  "name": "Deadlift chân thẳng",
+  "nameEn": "Stiff-Leg Deadlift",
+  "group": "hamstrings",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "lower_back",
+   "glutes"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 3,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng rộng bằng hông, thanh trên sàn sát chân.",
+   "Gối gần thẳng nhưng không khóa.",
+   "Gập hông nắm thanh, lưng phẳng, hông cao.",
+   "Kéo thanh lên bằng cách duỗi hông.",
+   "Hạ thanh về sàn có kiểm soát."
+  ],
+  "breathing": "Hít sâu trước khi kéo, thở ra khi đứng thẳng.",
+  "mistakes": [
+   {
+    "error": "Khóa cứng gối",
+    "fix": "Chùng gối khoảng 10–15°"
+   },
+   {
+    "error": "Lưng tròn khi chạm sàn",
+    "fix": "Kê bánh tạ cao lên"
+   }
+  ],
+  "safety": "Chỉ dành cho người đã vững deadlift Romania.",
+  "bail": "Kéo không nổi thì trả thanh về sàn, lưng giữ thẳng; không giật lại lần nữa.",
+  "prescription": {
+   "strength": {
+    "sets": "4–5",
+    "reps": "3–6",
+    "time": "không áp dụng",
+    "rest": "3–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "romanian-deadlift",
+   "good-morning",
+   "dumbbell-romanian-deadlift"
+  ],
+  "easier": "romanian-deadlift",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "good-morning",
+  "name": "Gập hông với tạ đòn sau vai",
+  "nameEn": "Barbell Good Morning",
+  "group": "hamstrings",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "lower_back",
+   "glutes"
+  ],
+  "equipment": [
+   "barbell",
+   "power_rack"
+  ],
+  "difficulty": 3,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đặt thanh trên cầu vai như squat, đứng rộng bằng hông.",
+   "Gồng bụng, gối chùng nhẹ.",
+   "Đẩy hông ra sau, hạ thân đến khi gần song song sàn.",
+   "Siết mông đưa thân thẳng lên."
+  ],
+  "breathing": "Hít sâu khi gập, thở ra khi thẳng người.",
+  "mistakes": [
+   {
+    "error": "Dùng tạ nặng như squat",
+    "fix": "Bắt đầu với thanh không"
+   },
+   {
+    "error": "Lưng mất độ thẳng",
+    "fix": "Giảm biên độ"
+   }
+  ],
+  "safety": "Không phù hợp khi có vấn đề đĩa đệm hoặc đang đau lưng.",
+  "bail": "Tập trong rack, thanh an toàn đặt ngang bụng khi gập; không lên được thì hạ thanh tựa vào đó.",
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "romanian-deadlift",
+   "back-extension",
+   "dumbbell-romanian-deadlift"
+  ],
+  "easier": "back-extension",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "lying-leg-curl",
+  "name": "Cuốn đùi sau nằm",
+  "nameEn": "Lying Leg Curl",
+  "group": "hamstrings",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "calves"
+  ],
+  "equipment": [
+   "lying_leg_curl"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Nằm sấp, khớp gối ngang trục quay, đệm trên gót chân.",
+   "Nắm tay vịn, ép hông xuống đệm.",
+   "Cuốn gót về phía mông.",
+   "Siết 1 giây rồi hạ chậm 3 giây."
+  ],
+  "breathing": "Thở ra khi cuốn, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Hông nhấc khỏi đệm",
+    "fix": "Giảm tạ, ép xương mu xuống"
+   },
+   {
+    "error": "Thả tạ rơi",
+    "fix": "Hạ chậm đến gần thẳng gối"
+   }
+  ],
+  "safety": "Nếu chuột rút, dừng và duỗi nhẹ trước khi làm tiếp.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "seated-leg-curl",
+   "swiss-ball-leg-curl",
+   "dumbbell-leg-curl"
+  ],
+  "easier": "band-leg-curl",
+  "harder": "single-leg-curl",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "seated-leg-curl",
+  "name": "Cuốn đùi sau ngồi",
+  "nameEn": "Seated Leg Curl",
+  "group": "hamstrings",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "calves"
+  ],
+  "equipment": [
+   "seated_leg_curl"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Chỉnh lưng ghế để gối trùng trục quay, kẹp đệm đùi chắc.",
+   "Đệm chân đặt ngay trên gót.",
+   "Gập gối kéo đệm xuống dưới ghế.",
+   "Giữ 1 giây rồi duỗi chậm."
+  ],
+  "breathing": "Thở ra khi gập, hít vào khi duỗi.",
+  "mistakes": [
+   {
+    "error": "Đệm đùi lỏng làm người trồi lên",
+    "fix": "Siết đệm đùi vừa khít"
+   },
+   {
+    "error": "Ngồi trượt xuống",
+    "fix": "Ngồi sát lưng ghế"
+   }
+  ],
+  "safety": "Chỉnh giới hạn duỗi để gối không bị kéo quá thẳng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "lying-leg-curl",
+   "swiss-ball-leg-curl",
+   "band-leg-curl"
+  ],
+  "easier": "band-leg-curl",
+  "harder": "single-leg-curl",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "single-leg-curl",
+  "name": "Cuốn đùi sau nằm một chân",
+  "nameEn": "Single-Leg Lying Curl",
+  "group": "hamstrings",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "calves"
+  ],
+  "equipment": [
+   "lying_leg_curl"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Nằm máy cuốn đùi, chọn khoảng nửa mức tạ hai chân.",
+   "Ép hông xuống, chân không tập thả lỏng.",
+   "Cuốn một gót về mông.",
+   "Hạ chậm 3 giây, xong thì đổi chân."
+  ],
+  "breathing": "Thở ra khi cuốn, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Xoay hông",
+    "fix": "Ép đều hai bên hông xuống đệm"
+   },
+   {
+    "error": "Tập chân mạnh trước",
+    "fix": "Bắt đầu bằng chân yếu"
+   }
+  ],
+  "safety": "Để ý đệm không đè lên gân gót.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "lying-leg-curl",
+   "seated-leg-curl",
+   "single-leg-romanian-deadlift"
+  ],
+  "easier": "lying-leg-curl",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "nordic-curl",
+  "name": "Nordic curl",
+  "nameEn": "Nordic Hamstring Curl",
+  "group": "hamstrings",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "glutes",
+   "calves"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 3,
+  "type": "isolation",
+  "pattern": "hinge",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Quỳ trên đệm, nhờ bạn tập giữ chặt hai cổ chân.",
+   "Siết mông, thân thẳng từ gối đến đầu.",
+   "Hạ người ra trước thật chậm bằng đùi sau.",
+   "Khi không giữ được nữa, chống tay xuống sàn rồi đẩy nhẹ để trở lại."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi trở lại.",
+  "mistakes": [
+   {
+    "error": "Gập hông khi hạ",
+    "fix": "Siết mông, giữ hông mở"
+   },
+   {
+    "error": "Rơi tự do nửa dưới",
+    "fix": "Kê nệm cao phía trước để rút ngắn biên độ"
+   }
+  ],
+  "safety": "Rất nặng với đùi sau; 2–3 hiệp ít lần là đủ cho người mới tập bài này.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "lying-leg-curl",
+   "swiss-ball-leg-curl",
+   "trx-leg-curl"
+  ],
+  "easier": "swiss-ball-leg-curl",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "swiss-ball-leg-curl",
+  "name": "Cuốn đùi sau với bóng",
+  "nameEn": "Swiss Ball Leg Curl",
+  "group": "hamstrings",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "glutes",
+   "abs"
+  ],
+  "equipment": [
+   "swiss_ball"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "hinge",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Nằm ngửa, gót chân đặt trên bóng, tay dang rộng.",
+   "Nâng hông thành đường thẳng từ vai đến gót.",
+   "Cuốn gót kéo bóng về mông, hông vẫn cao.",
+   "Duỗi chân chậm trở lại."
+  ],
+  "breathing": "Thở ra khi cuốn, hít vào khi duỗi.",
+  "mistakes": [
+   {
+    "error": "Hông tụt xuống",
+    "fix": "Siết mông, giảm số lần"
+   },
+   {
+    "error": "Bóng lăn lệch",
+    "fix": "Mở tay rộng và ép lòng bàn tay xuống sàn"
+   }
+  ],
+  "safety": "Tập trên thảm, bóng bơm đủ căng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "trx-leg-curl",
+   "lying-leg-curl",
+   "band-leg-curl"
+  ],
+  "easier": "glute-bridge",
+  "harder": "nordic-curl",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "trx-leg-curl",
+  "name": "Cuốn đùi sau với dây TRX",
+  "nameEn": "TRX Hamstring Curl",
+  "group": "hamstrings",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "glutes",
+   "abs"
+  ],
+  "equipment": [
+   "trx"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "hinge",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Hạ dây xuống ngang giữa cẳng chân, nằm ngửa, luồn gót vào quai.",
+   "Nâng hông khỏi sàn.",
+   "Cuốn gót về mông.",
+   "Duỗi chân chậm, hông vẫn giữ cao."
+  ],
+  "breathing": "Thở ra khi cuốn, hít vào khi duỗi.",
+  "mistakes": [
+   {
+    "error": "Hông rơi ở cuối hiệp",
+    "fix": "Dừng hiệp khi hông bắt đầu tụt"
+   },
+   {
+    "error": "Dây lắc ngang",
+    "fix": "Giữ hai chân ép đều vào quai"
+   }
+  ],
+  "safety": "Luồn gót chắc trong quai trước khi nâng hông.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "swiss-ball-leg-curl",
+   "lying-leg-curl",
+   "seated-leg-curl"
+  ],
+  "easier": "swiss-ball-leg-curl",
+  "harder": "nordic-curl",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "band-leg-curl",
+  "name": "Cuốn đùi sau với dây kháng lực",
+  "nameEn": "Band Leg Curl",
+  "group": "hamstrings",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "calves"
+  ],
+  "equipment": [
+   "band"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "hinge",
+  "log": "reps",
+  "unilateral": true,
+  "steps": [
+   "Neo dây sát sàn, vòng đầu kia quanh cổ chân.",
+   "Nằm sấp, chân duỗi, dây căng nhẹ.",
+   "Gập gối kéo gót về mông.",
+   "Hạ chậm rồi đổi chân khi đủ."
+  ],
+  "breathing": "Thở ra khi gập, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Hông nhấc lên",
+    "fix": "Ép hông xuống sàn"
+   },
+   {
+    "error": "Dây bật về nhanh",
+    "fix": "Hạ 3 giây"
+   }
+  ],
+  "safety": "Che mắt khỏi hướng dây và kiểm tra điểm neo.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "lying-leg-curl",
+   "swiss-ball-leg-curl",
+   "dumbbell-leg-curl"
+  ],
+  "easier": null,
+  "harder": "lying-leg-curl",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "kettlebell-deadlift",
+  "name": "Deadlift tạ ấm",
+  "nameEn": "Kettlebell Deadlift",
+  "group": "hamstrings",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "glutes",
+   "lower_back"
+  ],
+  "equipment": [
+   "kettlebell"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đặt tạ ấm giữa hai bàn chân, đứng rộng bằng hông.",
+   "Đẩy hông ra sau, hơi gập gối, nắm quai hai tay.",
+   "Ưỡn ngực, siết nách, gồng bụng.",
+   "Đạp sàn đứng thẳng, siết mông rồi hạ tạ về chỗ cũ."
+  ],
+  "breathing": "Hít vào trước khi nhấc, thở ra khi đứng.",
+  "mistakes": [
+   {
+    "error": "Squat quá thấp",
+    "fix": "Đẩy hông ra sau thay vì hạ thẳng xuống"
+   },
+   {
+    "error": "Với tạ phía trước mũi chân",
+    "fix": "Đặt tạ giữa hai mắt cá"
+   }
+  ],
+  "safety": "Bài học nền tảng cho kỹ thuật gập hông; ưu tiên đúng trước khi nặng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "dumbbell-romanian-deadlift",
+   "trap-bar-deadlift",
+   "romanian-deadlift"
+  ],
+  "easier": null,
+  "harder": "dumbbell-romanian-deadlift",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "smith-romanian-deadlift",
+  "name": "Deadlift Romania máy Smith",
+  "nameEn": "Smith Machine Romanian Deadlift",
+  "group": "hamstrings",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "glutes",
+   "lower_back"
+  ],
+  "equipment": [
+   "smith"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Chỉnh thanh ngang đùi, đứng sát thanh.",
+   "Mở khóa, đứng thẳng, gối chùng nhẹ.",
+   "Đẩy hông ra sau, hạ thanh đến dưới gối.",
+   "Siết mông đứng lên."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi lên.",
+  "mistakes": [
+   {
+    "error": "Đứng xa thanh",
+    "fix": "Đặt thanh trên giữa bàn chân"
+   },
+   {
+    "error": "Khóa thanh giữa chừng vì xoay cổ tay",
+    "fix": "Giữ cổ tay cố định suốt hiệp"
+   }
+  ],
+  "safety": "Cài chốt an toàn ngay dưới điểm thấp nhất.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "romanian-deadlift",
+   "dumbbell-romanian-deadlift",
+   "lying-leg-curl"
+  ],
+  "easier": "dumbbell-romanian-deadlift",
+  "harder": "romanian-deadlift",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "dumbbell-leg-curl",
+  "name": "Cuốn đùi sau kẹp tạ đơn",
+  "nameEn": "Lying Dumbbell Leg Curl",
+  "group": "hamstrings",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "calves"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench_flat"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Nằm sấp trên ghế phẳng, gối ngay mép ghế.",
+   "Nhờ bạn tập đặt tạ dựng đứng giữa hai bàn chân, kẹp chặt.",
+   "Cuốn gót lên đến khi cẳng chân gần thẳng đứng.",
+   "Hạ chậm đến gần thẳng gối."
+  ],
+  "breathing": "Thở ra khi cuốn, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Tạ trượt giữa chân",
+    "fix": "Kẹp đầu tạ bằng lòng bàn chân, dùng tạ nhẹ"
+   },
+   {
+    "error": "Cuốn qua phương thẳng đứng",
+    "fix": "Dừng trước khi tạ nghiêng về mông"
+   }
+  ],
+  "safety": "Dùng tạ nhẹ và thả tạ sang sàn phía sau khi mỏi.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "lying-leg-curl",
+   "swiss-ball-leg-curl",
+   "band-leg-curl"
+  ],
+  "easier": "band-leg-curl",
+  "harder": "lying-leg-curl",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ }
+]

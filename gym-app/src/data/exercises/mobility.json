@@ -1,0 +1,1555 @@
+[
+ {
+  "id": "cat-cow",
+  "name": "Mèo – bò",
+  "nameEn": "Cat-Cow",
+  "group": "mobility",
+  "primary": [
+   "lower_back"
+  ],
+  "secondary": [
+   "abs",
+   "mid_back"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "mobility",
+  "pattern": "mobility",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Quỳ bốn điểm, tay dưới vai, gối dưới hông.",
+   "Hít vào, hạ bụng, mở ngực, mắt nhìn trước.",
+   "Thở ra, cuộn tròn lưng lên trần, cằm thu.",
+   "Chuyển động chậm, đi qua từng đốt sống."
+  ],
+  "breathing": "Hít vào khi võng lưng, thở ra khi cuộn lưng.",
+  "mistakes": [
+   {
+    "error": "Chỉ gập cổ",
+    "fix": "Bắt đầu chuyển động từ xương chậu"
+   },
+   {
+    "error": "Làm vội",
+    "fix": "Mỗi chiều một hơi thở trọn"
+   }
+  ],
+  "safety": "Giữ trong biên độ dễ chịu.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "muscle": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "fatloss": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "health": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   }
+  },
+  "alternatives": [
+   "quadruped-thoracic-rotation",
+   "childs-pose",
+   "standing-torso-rotation"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "quadruped-thoracic-rotation",
+  "name": "Xoay lưng trên quỳ bốn điểm",
+  "nameEn": "Quadruped Thoracic Rotation",
+  "group": "mobility",
+  "primary": [
+   "mid_back"
+  ],
+  "secondary": [
+   "obliques"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "mobility",
+  "pattern": "mobility",
+  "log": "reps",
+  "unilateral": true,
+  "steps": [
+   "Quỳ bốn điểm, đặt một tay sau đầu.",
+   "Xoay khuỷu xuống về phía tay chống.",
+   "Mở khuỷu lên trần, mắt nhìn theo.",
+   "Đủ số lần thì đổi bên."
+  ],
+  "breathing": "Hít vào khi khép, thở ra khi mở.",
+  "mistakes": [
+   {
+    "error": "Hông lắc theo",
+    "fix": "Giữ hông yên, hơi ngồi về gót"
+   },
+   {
+    "error": "Ép quá mạnh",
+    "fix": "Dừng ở mức căng nhẹ"
+   }
+  ],
+  "safety": "Không tập nếu xoay lưng gây đau nhói.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "muscle": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "fatloss": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "health": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   }
+  },
+  "alternatives": [
+   "open-book",
+   "cat-cow",
+   "standing-torso-rotation"
+  ],
+  "easier": "open-book",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "worlds-greatest-stretch",
+  "name": "Bước dài xoay thân mở hông",
+  "nameEn": "World's Greatest Stretch",
+  "group": "mobility",
+  "primary": [
+   "hip_flexors"
+  ],
+  "secondary": [
+   "mid_back",
+   "hamstrings",
+   "adductors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "mobility",
+  "pattern": "mobility",
+  "log": "reps",
+  "unilateral": true,
+  "steps": [
+   "Bước một chân dài ra trước, hai tay chống trong bàn chân trước.",
+   "Hạ hông, chân sau thẳng.",
+   "Hạ khuỷu gần sàn rồi xoay mở tay lên trần.",
+   "Chống tay lại, duỗi gối trước để căng đùi sau.",
+   "Đổi bên."
+  ],
+  "breathing": "Thở ra khi xoay mở và khi duỗi gối.",
+  "mistakes": [
+   {
+    "error": "Gối sau chùng",
+    "fix": "Siết mông sau và đẩy gót ra xa"
+   },
+   {
+    "error": "Xoay bằng vai",
+    "fix": "Xoay cả lồng ngực"
+   }
+  ],
+  "safety": "Đặt gối sau xuống sàn nếu thấy khó.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "muscle": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "fatloss": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "health": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   }
+  },
+  "alternatives": [
+   "inchworm",
+   "walking-knee-hug",
+   "lateral-lunge-shift"
+  ],
+  "easier": "walking-knee-hug",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "hip-cars",
+  "name": "Xoay tròn khớp hông quỳ",
+  "nameEn": "Quadruped Hip CARs",
+  "group": "mobility",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "abductors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "mobility",
+  "pattern": "mobility",
+  "log": "reps",
+  "unilateral": true,
+  "steps": [
+   "Quỳ bốn điểm, gồng bụng.",
+   "Nâng gối sang bên.",
+   "Đưa gối vòng ra sau và lên cao.",
+   "Kéo về vị trí đầu, rồi đổi chiều và đổi chân."
+  ],
+  "breathing": "Thở chậm, đều.",
+  "mistakes": [
+   {
+    "error": "Nghiêng cả người",
+    "fix": "Thu nhỏ vòng xoay"
+   },
+   {
+    "error": "Làm nhanh",
+    "fix": "Mỗi vòng 5–6 giây"
+   }
+  ],
+  "safety": "Không đi qua điểm gây kẹt hoặc đau trước hông.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "muscle": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "fatloss": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "health": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   }
+  },
+  "alternatives": [
+   "ninety-ninety-switch",
+   "leg-swing-front",
+   "adductor-rock-back"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "ninety-ninety-switch",
+  "name": "Chuyển hông 90/90",
+  "nameEn": "90/90 Hip Switch",
+  "group": "mobility",
+  "primary": [
+   "abductors"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "mobility",
+  "pattern": "mobility",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Ngồi trên sàn, hai gối gập 90°, chân trước chân sau.",
+   "Chống tay phía sau.",
+   "Xoay hai gối sang bên kia, gót giữ tại chỗ.",
+   "Giữ 1 giây mỗi bên rồi lặp lại."
+  ],
+  "breathing": "Thở ra khi chuyển bên.",
+  "mistakes": [
+   {
+    "error": "Nhấc mông nhiều",
+    "fix": "Chống tay xa hơn, ngả thân ra sau"
+   },
+   {
+    "error": "Ép gối xuống sàn",
+    "fix": "Dừng ở mức cơ cho phép"
+   }
+  ],
+  "safety": "Người từng mổ hông hoặc gối nên hỏi bác sĩ trước.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "muscle": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "fatloss": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "health": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   }
+  },
+  "alternatives": [
+   "hip-cars",
+   "adductor-rock-back",
+   "figure-four-stretch"
+  ],
+  "easier": "hip-cars",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "ankle-knee-to-wall",
+  "name": "Đưa gối chạm tường",
+  "nameEn": "Knee-to-Wall Ankle Mobilization",
+  "group": "mobility",
+  "primary": [
+   "calves"
+  ],
+  "secondary": [],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "mobility",
+  "pattern": "mobility",
+  "log": "reps",
+  "unilateral": true,
+  "steps": [
+   "Đứng trước tường, một mũi chân cách tường vài cm.",
+   "Giữ gót chạm sàn.",
+   "Đưa gối ra trước chạm tường.",
+   "Trở về, lùi chân dần nếu quá dễ rồi đổi bên."
+  ],
+  "breathing": "Thở ra khi đưa gối tới.",
+  "mistakes": [
+   {
+    "error": "Gót nhấc lên",
+    "fix": "Đưa chân gần tường hơn"
+   },
+   {
+    "error": "Gối đổ vào trong",
+    "fix": "Hướng gối về ngón chân thứ hai"
+   }
+  ],
+  "safety": "Đau kẹt phía trước cổ chân thì giảm biên độ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "muscle": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "fatloss": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "health": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   }
+  },
+  "alternatives": [
+   "deep-squat-pry",
+   "standing-calf-stretch",
+   "leg-swing-front"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "arm-circles",
+  "name": "Xoay tròn cánh tay",
+  "nameEn": "Arm Circles",
+  "group": "mobility",
+  "primary": [
+   "delt_side"
+  ],
+  "secondary": [
+   "rotator_cuff",
+   "delt_front"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "mobility",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Đứng thẳng, dang hai tay ngang vai.",
+   "Xoay vòng nhỏ về trước, tăng dần kích thước.",
+   "Nửa thời gian sau xoay ngược ra sau.",
+   "Giữ vai hạ, thân yên."
+  ],
+  "breathing": "Thở đều.",
+  "mistakes": [
+   {
+    "error": "Nhún vai",
+    "fix": "Hạ vai, cổ dài"
+   },
+   {
+    "error": "Xoay quá nhanh",
+    "fix": "Giữ nhịp kiểm soát được"
+   }
+  ],
+  "safety": "Thu nhỏ vòng nếu vai kêu kèm đau.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–2",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "muscle": {
+    "sets": "1–2",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "fatloss": {
+    "sets": "1–2",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "health": {
+    "sets": "1–2",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   }
+  },
+  "alternatives": [
+   "band-dislocate",
+   "wall-slide",
+   "scapular-push-up"
+  ],
+  "easier": null,
+  "harder": "band-dislocate",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "band-dislocate",
+  "name": "Đưa dây qua đầu ra sau",
+  "nameEn": "Band Shoulder Pass-Through",
+  "group": "mobility",
+  "primary": [
+   "rotator_cuff"
+  ],
+  "secondary": [
+   "delt_front",
+   "chest_mid"
+  ],
+  "equipment": [
+   "band"
+  ],
+  "difficulty": 1,
+  "type": "mobility",
+  "pattern": "mobility",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Nắm dây rộng gấp rưỡi vai trước đùi.",
+   "Tay thẳng, đưa dây lên qua đầu.",
+   "Tiếp tục ra sau đến mông nếu thoải mái.",
+   "Đưa ngược lại chậm."
+  ],
+  "breathing": "Hít vào khi đưa lên, thở ra khi qua sau.",
+  "mistakes": [
+   {
+    "error": "Gập khuỷu",
+    "fix": "Nắm rộng hơn"
+   },
+   {
+    "error": "Ưỡn lưng",
+    "fix": "Gồng bụng, giữ xương sườn xuống"
+   }
+  ],
+  "safety": "Người từng trật khớp vai không nên ép biên độ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "muscle": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "fatloss": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "health": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   }
+  },
+  "alternatives": [
+   "arm-circles",
+   "wall-slide",
+   "chest-doorway-stretch"
+  ],
+  "easier": "arm-circles",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "leg-swing-front",
+  "name": "Đá lăng chân trước sau",
+  "nameEn": "Front-to-Back Leg Swing",
+  "group": "mobility",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "glutes"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "mobility",
+  "pattern": "mobility",
+  "log": "reps",
+  "unilateral": true,
+  "steps": [
+   "Đứng cạnh tường, một tay vịn.",
+   "Đá chân ngoài ra trước, gối gần thẳng.",
+   "Để chân lăng ra sau tự nhiên.",
+   "Tăng biên độ dần rồi đổi chân."
+  ],
+  "breathing": "Thở đều theo nhịp.",
+  "mistakes": [
+   {
+    "error": "Gù lưng theo chân",
+    "fix": "Giữ thân thẳng, giảm biên độ"
+   },
+   {
+    "error": "Đá mạnh ngay",
+    "fix": "5 lần đầu thật nhẹ"
+   }
+  ],
+  "safety": "Không dùng khi đang căng cơ đùi sau.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "muscle": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "fatloss": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "health": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   }
+  },
+  "alternatives": [
+   "leg-swing-side",
+   "inchworm",
+   "walking-knee-hug"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "leg-swing-side",
+  "name": "Đá lăng chân sang ngang",
+  "nameEn": "Lateral Leg Swing",
+  "group": "mobility",
+  "primary": [
+   "adductors"
+  ],
+  "secondary": [
+   "abductors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "mobility",
+  "pattern": "mobility",
+  "log": "reps",
+  "unilateral": true,
+  "steps": [
+   "Đứng đối diện tường, hai tay vịn.",
+   "Đưa một chân sang ngang.",
+   "Lăng chéo qua trước chân trụ.",
+   "Tăng biên độ dần rồi đổi bên."
+  ],
+  "breathing": "Thở đều theo nhịp.",
+  "mistakes": [
+   {
+    "error": "Xoay hông theo chân",
+    "fix": "Giữ hông hướng vào tường"
+   },
+   {
+    "error": "Chân trụ khóa cứng",
+    "fix": "Chùng nhẹ gối trụ"
+   }
+  ],
+  "safety": "Khởi động nhẹ toàn thân trước khi đá rộng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "muscle": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "fatloss": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "health": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   }
+  },
+  "alternatives": [
+   "leg-swing-front",
+   "lateral-lunge-shift",
+   "adductor-rock-back"
+  ],
+  "easier": null,
+  "harder": "lateral-lunge-shift",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "deep-squat-pry",
+  "name": "Ngồi squat sâu mở hông",
+  "nameEn": "Deep Squat Pry",
+  "group": "mobility",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "adductors",
+   "calves",
+   "glutes"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "mobility",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Đứng rộng hơn vai, mũi chân xoay ra.",
+   "Ngồi xuống sâu nhất có thể, gót chạm sàn.",
+   "Dùng khuỷu đẩy gối ra ngoài.",
+   "Lắc nhẹ trọng lượng sang hai bên."
+  ],
+  "breathing": "Thở chậm, thả lỏng khi thở ra.",
+  "mistakes": [
+   {
+    "error": "Gót nhấc",
+    "fix": "Kê gót hoặc vịn cột"
+   },
+   {
+    "error": "Gù lưng hẳn",
+    "fix": "Ưỡn ngực, ngồi cao hơn"
+   }
+  ],
+  "safety": "Người đau gối có thể ngồi trên khối kê thấp.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–2",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "muscle": {
+    "sets": "1–2",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "fatloss": {
+    "sets": "1–2",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "health": {
+    "sets": "1–2",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   }
+  },
+  "alternatives": [
+   "ankle-knee-to-wall",
+   "adductor-rock-back",
+   "ninety-ninety-switch"
+  ],
+  "easier": "adductor-rock-back",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "inchworm",
+  "name": "Sâu đo",
+  "nameEn": "Inchworm",
+  "group": "mobility",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "abs",
+   "delt_front"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "mobility",
+  "pattern": "mobility",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng thẳng, gập hông đặt tay xuống sàn.",
+   "Bước tay ra trước đến tư thế plank.",
+   "Giữ 1 giây, siết bụng.",
+   "Bước chân ngắn về phía tay rồi đứng lên."
+  ],
+  "breathing": "Thở ra khi cúi, hít vào khi ở plank.",
+  "mistakes": [
+   {
+    "error": "Khóa cứng gối",
+    "fix": "Chùng gối đủ để tay chạm sàn"
+   },
+   {
+    "error": "Hông võng ở plank",
+    "fix": "Siết mông"
+   }
+  ],
+  "safety": "Dễ chóng mặt khi đứng dậy nhanh; làm chậm.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "muscle": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "fatloss": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "health": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   }
+  },
+  "alternatives": [
+   "worlds-greatest-stretch",
+   "leg-swing-front",
+   "cat-cow"
+  ],
+  "easier": "cat-cow",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "wrist-circles",
+  "name": "Xoay cổ tay",
+  "nameEn": "Wrist Circles",
+  "group": "mobility",
+  "primary": [
+   "forearms"
+  ],
+  "secondary": [],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "mobility",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Đan hai bàn tay hoặc nắm hờ.",
+   "Xoay cổ tay theo vòng tròn chậm.",
+   "Nửa thời gian sau đổi chiều.",
+   "Kết thúc bằng mở nắm bàn tay vài lần."
+  ],
+  "breathing": "Thở đều.",
+  "mistakes": [
+   {
+    "error": "Xoay bằng khuỷu",
+    "fix": "Giữ cẳng tay yên"
+   },
+   {
+    "error": "Gồng ngón tay",
+    "fix": "Thả lỏng bàn tay"
+   }
+  ],
+  "safety": "Làm trước các bài đẩy, hít đất hoặc front squat.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–2",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "muscle": {
+    "sets": "1–2",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "fatloss": {
+    "sets": "1–2",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "health": {
+    "sets": "1–2",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   }
+  },
+  "alternatives": [
+   "forearm-flexor-stretch",
+   "forearm-extensor-stretch",
+   "arm-circles"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "scapular-push-up",
+  "name": "Chống đẩy bả vai",
+  "nameEn": "Scapular Push-Up",
+  "group": "mobility",
+  "primary": [
+   "rotator_cuff"
+  ],
+  "secondary": [
+   "chest_mid",
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "mobility",
+  "pattern": "mobility",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Vào tư thế plank cao, tay thẳng.",
+   "Để ngực hạ nhẹ, hai bả vai chụm lại.",
+   "Đẩy sàn để bả vai tách ra, lưng trên hơi tròn.",
+   "Khuỷu thẳng suốt động tác."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy.",
+  "mistakes": [
+   {
+    "error": "Gập khuỷu",
+    "fix": "Khóa khuỷu, biên độ chỉ vài cm"
+   },
+   {
+    "error": "Võng hông",
+    "fix": "Siết bụng và mông"
+   }
+  ],
+  "safety": "Chống gối nếu chưa giữ được plank.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "muscle": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "fatloss": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "health": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   }
+  },
+  "alternatives": [
+   "wall-slide",
+   "arm-circles",
+   "band-dislocate"
+  ],
+  "easier": "wall-slide",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "open-book",
+  "name": "Mở sách nằm nghiêng",
+  "nameEn": "Open Book",
+  "group": "mobility",
+  "primary": [
+   "mid_back"
+  ],
+  "secondary": [
+   "chest_mid",
+   "obliques"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "mobility",
+  "pattern": "mobility",
+  "log": "reps",
+  "unilateral": true,
+  "steps": [
+   "Nằm nghiêng, gối gập 90°, hai tay duỗi trước ngực.",
+   "Mở tay trên sang phía sau, mắt nhìn theo.",
+   "Dừng 2 giây, thở ra cho vai hạ xuống.",
+   "Khép lại rồi đổi bên khi đủ."
+  ],
+  "breathing": "Thở ra khi mở, hít vào khi khép.",
+  "mistakes": [
+   {
+    "error": "Gối tách nhau",
+    "fix": "Kẹp gối hoặc khăn giữa hai gối"
+   },
+   {
+    "error": "Ép vai chạm sàn",
+    "fix": "Để trọng lực làm việc"
+   }
+  ],
+  "safety": "Kê đầu bằng gối để cổ thoải mái.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "muscle": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "fatloss": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "health": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   }
+  },
+  "alternatives": [
+   "quadruped-thoracic-rotation",
+   "cat-cow",
+   "chest-doorway-stretch"
+  ],
+  "easier": null,
+  "harder": "quadruped-thoracic-rotation",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "standing-torso-rotation",
+  "name": "Đứng xoay thân",
+  "nameEn": "Standing Torso Rotation",
+  "group": "mobility",
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "lower_back"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "mobility",
+  "pattern": "mobility",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Đứng rộng bằng vai, gối hơi chùng.",
+   "Để tay thả lỏng hoặc đặt trước ngực.",
+   "Xoay thân nhẹ sang hai bên.",
+   "Cho gót chân sau xoay theo."
+  ],
+  "breathing": "Thở đều theo nhịp xoay.",
+  "mistakes": [
+   {
+    "error": "Vặn mạnh lưng dưới",
+    "fix": "Xoay từ hông và lồng ngực"
+   },
+   {
+    "error": "Khóa gối",
+    "fix": "Chùng gối"
+   }
+  ],
+  "safety": "Giữ nhẹ nhàng, không giật ở cuối biên độ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–2",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "muscle": {
+    "sets": "1–2",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "fatloss": {
+    "sets": "1–2",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "health": {
+    "sets": "1–2",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   }
+  },
+  "alternatives": [
+   "quadruped-thoracic-rotation",
+   "cat-cow",
+   "leg-swing-side"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "walking-knee-hug",
+  "name": "Bước ôm gối",
+  "nameEn": "Walking Knee Hug",
+  "group": "mobility",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "calves"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "mobility",
+  "pattern": "mobility",
+  "log": "reps",
+  "unilateral": true,
+  "steps": [
+   "Đứng thẳng, nâng một gối lên.",
+   "Hai tay ôm gối kéo về ngực.",
+   "Nhón nhẹ chân trụ, giữ 1 giây.",
+   "Bước tới và đổi chân."
+  ],
+  "breathing": "Thở ra khi ôm gối.",
+  "mistakes": [
+   {
+    "error": "Ngả lưng ra sau",
+    "fix": "Đứng cao, siết mông chân trụ"
+   },
+   {
+    "error": "Kéo vào xương bánh chè",
+    "fix": "Ôm dưới gối hoặc sau đùi"
+   }
+  ],
+  "safety": "Đi gần tường nếu thăng bằng kém.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "muscle": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "fatloss": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "health": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   }
+  },
+  "alternatives": [
+   "leg-swing-front",
+   "worlds-greatest-stretch",
+   "hip-cars"
+  ],
+  "easier": null,
+  "harder": "worlds-greatest-stretch",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "lateral-lunge-shift",
+  "name": "Chuyển trọng tâm sang hai bên",
+  "nameEn": "Lateral Lunge Shift",
+  "group": "mobility",
+  "primary": [
+   "adductors"
+  ],
+  "secondary": [
+   "quads",
+   "glutes"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "mobility",
+  "pattern": "mobility",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng rộng gấp đôi vai, mũi chân hướng trước.",
+   "Ngồi sang một bên, chân kia duỗi thẳng.",
+   "Giữ hông thấp, chuyển sang bên đối diện.",
+   "Lặp lại nhịp nhàng."
+  ],
+  "breathing": "Thở ra khi ngồi xuống mỗi bên.",
+  "mistakes": [
+   {
+    "error": "Gót nhấc",
+    "fix": "Ngồi cao hơn"
+   },
+   {
+    "error": "Gối đổ vào trong",
+    "fix": "Đẩy gối theo mũi chân"
+   }
+  ],
+  "safety": "Tăng độ sâu dần, tránh căng đột ngột đùi trong.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "muscle": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "fatloss": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "health": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   }
+  },
+  "alternatives": [
+   "leg-swing-side",
+   "adductor-rock-back",
+   "deep-squat-pry"
+  ],
+  "easier": "adductor-rock-back",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "wall-slide",
+  "name": "Trượt tay trên tường",
+  "nameEn": "Wall Slide",
+  "group": "mobility",
+  "primary": [
+   "rotator_cuff"
+  ],
+  "secondary": [
+   "traps",
+   "delt_side"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "mobility",
+  "pattern": "mobility",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng tựa lưng vào tường, gối hơi chùng.",
+   "Đặt mu bàn tay và khuỷu sát tường, tạo hình chữ W.",
+   "Trượt tay lên thành chữ Y.",
+   "Kéo khuỷu xuống về vị trí đầu."
+  ],
+  "breathing": "Thở ra khi trượt lên, hít vào khi xuống.",
+  "mistakes": [
+   {
+    "error": "Lưng dưới rời tường",
+    "fix": "Gồng bụng, giảm độ cao"
+   },
+   {
+    "error": "Nhún vai",
+    "fix": "Nghĩ tới hạ bả vai khi tay đi lên"
+   }
+  ],
+  "safety": "Tay không chạm tường cũng được, miễn không đau.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "muscle": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "fatloss": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "health": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   }
+  },
+  "alternatives": [
+   "scapular-push-up",
+   "band-dislocate",
+   "arm-circles"
+  ],
+  "easier": null,
+  "harder": "scapular-push-up",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "adductor-rock-back",
+  "name": "Quỳ duỗi chân lùi hông",
+  "nameEn": "Adductor Rock-Back",
+  "group": "mobility",
+  "primary": [
+   "adductors"
+  ],
+  "secondary": [
+   "glutes"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "mobility",
+  "pattern": "mobility",
+  "log": "reps",
+  "unilateral": true,
+  "steps": [
+   "Quỳ bốn điểm, duỗi một chân sang ngang.",
+   "Giữ lưng phẳng.",
+   "Đẩy hông lùi về gót đến khi đùi trong căng.",
+   "Trở lại rồi đổi bên khi đủ."
+  ],
+  "breathing": "Thở ra khi lùi hông.",
+  "mistakes": [
+   {
+    "error": "Lưng tròn",
+    "fix": "Dừng trước khi lưng cong"
+   },
+   {
+    "error": "Chân duỗi trôi ra trước",
+    "fix": "Giữ bàn chân ngang gối quỳ"
+   }
+  ],
+  "safety": "Lót đệm dưới gối quỳ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "muscle": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "fatloss": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   },
+   "health": {
+    "sets": "1–2",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "15–30 giây, hoặc chuyển bài ngay"
+   }
+  },
+  "alternatives": [
+   "lateral-lunge-shift",
+   "butterfly-stretch",
+   "deep-squat-pry"
+  ],
+  "easier": null,
+  "harder": "lateral-lunge-shift",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ }
+]

@@ -1,0 +1,1985 @@
+[
+ {
+  "id": "bench-press",
+  "name": "Đẩy ngực tạ đòn ghế phẳng",
+  "nameEn": "Barbell Bench Press",
+  "group": "chest",
+  "primary": [
+   "chest_mid"
+  ],
+  "secondary": [
+   "triceps",
+   "delt_front"
+  ],
+  "equipment": [
+   "barbell",
+   "power_rack",
+   "bench_flat"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Nằm ghế sao cho mắt thẳng dưới thanh đòn, hai bàn chân đặt chắc trên sàn.",
+   "Kéo bả vai ra sau và ép xuống ghế, nắm thanh rộng hơn vai một chút, ngón cái vòng kín quanh thanh.",
+   "Nhấc thanh khỏi móc, đưa ra thẳng trên khớp vai rồi khóa khuỷu tay.",
+   "Hạ thanh có kiểm soát xuống ngang núm vú, khuỷu tay chếch khoảng 45–70° so với thân.",
+   "Chạm nhẹ ngực rồi đẩy lên, hơi chếch về phía mặt cho đến khi tay thẳng."
+  ],
+  "breathing": "Hít sâu và gồng bụng trước khi hạ, thở ra khi đã đẩy qua đoạn nặng nhất.",
+  "mistakes": [
+   {
+    "error": "Khuỷu tay bè ngang 90° gây ép khớp vai",
+    "fix": "Khép khuỷu vào gần thân hơn và hạ thanh thấp hơn một chút trên ngực"
+   },
+   {
+    "error": "Nảy thanh trên ngực lấy đà",
+    "fix": "Giảm tạ, dừng nửa giây khi thanh chạm ngực"
+   },
+   {
+    "error": "Nhấc mông khỏi ghế",
+    "fix": "Đặt chân gần ghế hơn và đạp gót xuống sàn khi đẩy"
+   }
+  ],
+  "safety": "Không nắm kiểu hở ngón cái vì thanh có thể trượt xuống cổ hoặc ngực. Nên có người đỡ khi tập nặng.",
+  "bail": "Trong power rack: đặt thanh an toàn ngay dưới mức ngực khi bạn ưỡn lưng; đẩy không nổi thì xẹp ngực xuống để thanh nằm lên thanh an toàn. Không có thanh an toàn và không có người đỡ: đừng khóa vòng chặn bánh tạ, nghiêng thanh cho bánh tạ trượt ra từng bên một.",
+  "prescription": {
+   "strength": {
+    "sets": "4–5",
+    "reps": "3–6",
+    "time": "không áp dụng",
+    "rest": "3–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "dumbbell-bench-press",
+   "machine-chest-press",
+   "smith-bench-press"
+  ],
+  "easier": "machine-chest-press",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "dumbbell-bench-press",
+  "name": "Đẩy ngực tạ đơn ghế phẳng",
+  "nameEn": "Dumbbell Bench Press",
+  "group": "chest",
+  "primary": [
+   "chest_mid"
+  ],
+  "secondary": [
+   "triceps",
+   "delt_front"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench_flat"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Ngồi mép ghế, dựng hai quả tạ trên đùi.",
+   "Ngả người ra sau, dùng đùi hất nhẹ từng quả tạ lên ngang ngực.",
+   "Ép bả vai xuống ghế, lòng bàn tay hướng về phía chân hoặc hơi chếch vào nhau.",
+   "Hạ tạ sang hai bên ngực đến khi thấy ngực căng, cẳng tay luôn vuông góc sàn.",
+   "Đẩy tạ lên và hơi khép lại phía trên ngực, không đập hai quả vào nhau."
+  ],
+  "breathing": "Hít vào khi hạ tạ, thở ra khi đẩy lên.",
+  "mistakes": [
+   {
+    "error": "Hạ quá sâu khiến vai bị kéo ra trước",
+    "fix": "Dừng khi khuỷu tay ngang hoặc thấp hơn ghế một chút"
+   },
+   {
+    "error": "Cổ tay gập ra sau",
+    "fix": "Giữ quả tạ nằm thẳng trên cẳng tay"
+   }
+  ],
+  "safety": "Kết thúc hiệp bằng cách đưa tạ về đùi rồi ngồi dậy, không thả tạ sang hai bên khi đang nằm.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "bench-press",
+   "machine-chest-press",
+   "dumbbell-floor-press"
+  ],
+  "easier": "machine-chest-press",
+  "harder": "bench-press",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "incline-bench-press",
+  "name": "Đẩy ngực trên tạ đòn ghế dốc lên",
+  "nameEn": "Incline Barbell Bench Press",
+  "group": "chest",
+  "primary": [
+   "chest_upper"
+  ],
+  "secondary": [
+   "delt_front",
+   "triceps"
+  ],
+  "equipment": [
+   "barbell",
+   "power_rack",
+   "bench_incline"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Chỉnh lưng ghế dốc 30–45°, đặt móc đỡ sao cho với tới thanh mà vai không rời ghế.",
+   "Ép bả vai vào ghế, nắm thanh rộng hơn vai một chút.",
+   "Nhấc thanh ra thẳng trên phần ngực trên.",
+   "Hạ thanh xuống ngay dưới xương đòn, cẳng tay vuông góc sàn.",
+   "Đẩy thẳng lên đến khi tay duỗi hết."
+  ],
+  "breathing": "Hít sâu trước khi hạ, thở ra ở nửa trên của nhịp đẩy.",
+  "mistakes": [
+   {
+    "error": "Ghế dựng quá cao làm vai trước gánh hết",
+    "fix": "Hạ ghế về khoảng 30°"
+   },
+   {
+    "error": "Hạ thanh xuống giữa ngực",
+    "fix": "Đưa điểm chạm lên cao, ngay dưới xương đòn"
+   }
+  ],
+  "safety": "Mức tạ thường nhẹ hơn ghế phẳng; bắt đầu thấp rồi tăng dần.",
+  "bail": "Đặt thanh an toàn của rack ngang ngực trên. Đẩy không nổi thì hạ thanh lên thanh an toàn rồi trượt người ra; tập ngoài rack thì cần người đỡ đứng sau đầu ghế.",
+  "prescription": {
+   "strength": {
+    "sets": "4–5",
+    "reps": "3–6",
+    "time": "không áp dụng",
+    "rest": "3–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "incline-dumbbell-press",
+   "smith-incline-press",
+   "low-cable-fly"
+  ],
+  "easier": "incline-dumbbell-press",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "incline-dumbbell-press",
+  "name": "Đẩy ngực trên tạ đơn ghế dốc lên",
+  "nameEn": "Incline Dumbbell Press",
+  "group": "chest",
+  "primary": [
+   "chest_upper"
+  ],
+  "secondary": [
+   "delt_front",
+   "triceps"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench_incline"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Chỉnh ghế dốc khoảng 30°, ngồi xuống với hai quả tạ đặt trên đùi.",
+   "Ngả lưng, dùng đùi đưa tạ lên ngang vai.",
+   "Siết bả vai, hạ tạ sang hai bên ngực trên đến khi khuỷu thấp hơn vai một chút.",
+   "Đẩy tạ lên thẳng trên vai, hai quả tạ tiến gần nhau."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy.",
+  "mistakes": [
+   {
+    "error": "Ưỡn lưng thành tư thế ghế phẳng",
+    "fix": "Giữ mông và lưng trên bám ghế, giảm tạ nếu cần"
+   },
+   {
+    "error": "Khuỷu bè ngang vai",
+    "fix": "Chếch khuỷu vào thân khoảng 45–60°"
+   }
+  ],
+  "safety": "Chỉnh chốt ghế khóa hẳn trước khi nằm.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "incline-bench-press",
+   "smith-incline-press",
+   "low-cable-fly"
+  ],
+  "easier": "machine-chest-press",
+  "harder": "incline-bench-press",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "decline-bench-press",
+  "name": "Đẩy ngực dưới tạ đòn ghế dốc xuống",
+  "nameEn": "Decline Barbell Bench Press",
+  "group": "chest",
+  "primary": [
+   "chest_lower"
+  ],
+  "secondary": [
+   "triceps",
+   "delt_front"
+  ],
+  "equipment": [
+   "barbell",
+   "power_rack",
+   "bench_decline"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Móc hai chân chắc vào đệm giữ chân rồi từ từ nằm xuống.",
+   "Nắm thanh rộng hơn vai, siết bả vai.",
+   "Nhờ người đỡ đưa thanh ra thẳng trên ngực dưới.",
+   "Hạ thanh xuống phần ngực dưới, khuỷu chếch 45°.",
+   "Đẩy lên thẳng đến khi khóa khuỷu, rồi đặt thanh lại móc."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy; tránh nín thở lâu vì đầu đang thấp.",
+  "mistakes": [
+   {
+    "error": "Hạ thanh về phía cổ",
+    "fix": "Nhắm điểm chạm ngay dưới núm vú"
+   },
+   {
+    "error": "Chân lỏng khiến người trượt",
+    "fix": "Chỉnh đệm giữ chân sát mu bàn chân trước khi nằm"
+   }
+  ],
+  "safety": "Người cao huyết áp hoặc hay chóng mặt nên chọn ghế phẳng vì tư thế này dồn máu lên đầu.",
+  "bail": "Luôn có người đỡ hoặc đặt thanh an toàn của rack ngang mức ngực dưới. Đẩy không nổi thì hạ thanh xuống thanh an toàn, không lăn thanh về phía mặt.",
+  "prescription": {
+   "strength": {
+    "sets": "4–5",
+    "reps": "3–6",
+    "time": "không áp dụng",
+    "rest": "3–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "decline-dumbbell-press",
+   "cable-crossover",
+   "parallel-bar-dip"
+  ],
+  "easier": "decline-dumbbell-press",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "decline-dumbbell-press",
+  "name": "Đẩy ngực dưới tạ đơn ghế dốc xuống",
+  "nameEn": "Decline Dumbbell Press",
+  "group": "chest",
+  "primary": [
+   "chest_lower"
+  ],
+  "secondary": [
+   "triceps",
+   "delt_front"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench_decline"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Khóa chân vào đệm, giữ hai quả tạ sát ngực khi nằm xuống.",
+   "Đưa tạ lên thẳng trên ngực dưới, siết bả vai.",
+   "Hạ tạ sang hai bên ngực dưới, cẳng tay vuông góc sàn.",
+   "Đẩy lên, hai quả tạ tiến gần nhau rồi giữ nửa giây."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy.",
+  "mistakes": [
+   {
+    "error": "Tạ trôi về phía mặt",
+    "fix": "Giữ tạ trên đường thẳng của ngực dưới"
+   },
+   {
+    "error": "Hạ tạ quá nhanh",
+    "fix": "Đếm 2–3 giây khi hạ"
+   }
+  ],
+  "safety": "Nhờ người đưa tạ và nhận tạ nếu dùng mức nặng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "decline-bench-press",
+   "cable-crossover",
+   "parallel-bar-dip"
+  ],
+  "easier": "dumbbell-bench-press",
+  "harder": "decline-bench-press",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "smith-bench-press",
+  "name": "Đẩy ngực ghế phẳng máy Smith",
+  "nameEn": "Smith Machine Bench Press",
+  "group": "chest",
+  "primary": [
+   "chest_mid"
+  ],
+  "secondary": [
+   "triceps",
+   "delt_front"
+  ],
+  "equipment": [
+   "smith",
+   "bench_flat"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Kéo ghế phẳng vào giữa máy Smith sao cho thanh rơi đúng ngang núm vú.",
+   "Đặt chốt an toàn của máy ngay trên mức ngực.",
+   "Siết bả vai, nắm thanh rộng hơn vai, xoay thanh để mở khóa.",
+   "Hạ thanh chậm đến gần chạm ngực.",
+   "Đẩy lên đến khi tay gần thẳng; hết hiệp thì xoay móc khóa lại."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy.",
+  "mistakes": [
+   {
+    "error": "Đặt ghế lệch khiến thanh rơi vào cổ hoặc bụng",
+    "fix": "Hạ thử thanh không tạ để canh vị trí ghế trước"
+   },
+   {
+    "error": "Khóa móc nửa vời",
+    "fix": "Nhìn cả hai móc đã vào chốt rồi mới buông tay"
+   }
+  ],
+  "safety": "Thanh Smith chạy theo ray cố định; nếu vai thấy cấn hãy dịch ghế hoặc đổi sang tạ đơn.",
+  "bail": "Chốt an toàn phải nằm cao hơn cổ. Đẩy không nổi thì xoay cổ tay để móc thanh vào khấc gần nhất.",
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "bench-press",
+   "machine-chest-press",
+   "dumbbell-bench-press"
+  ],
+  "easier": "machine-chest-press",
+  "harder": "bench-press",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "smith-incline-press",
+  "name": "Đẩy ngực trên máy Smith",
+  "nameEn": "Smith Machine Incline Press",
+  "group": "chest",
+  "primary": [
+   "chest_upper"
+  ],
+  "secondary": [
+   "delt_front",
+   "triceps"
+  ],
+  "equipment": [
+   "smith",
+   "bench_incline"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đặt ghế dốc 30° trong máy, canh thanh rơi ngay dưới xương đòn.",
+   "Cài chốt an toàn cao hơn ngực một chút.",
+   "Ép bả vai vào ghế, mở khóa thanh.",
+   "Hạ thanh chậm xuống ngực trên.",
+   "Đẩy lên, giữ vai không nhô khỏi ghế."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy.",
+  "mistakes": [
+   {
+    "error": "Ghế đặt quá xa làm thanh rơi vào bụng trên",
+    "fix": "Dịch ghế về phía thanh"
+   },
+   {
+    "error": "Nhún vai khi đẩy",
+    "fix": "Giữ vai ép xuống, xa tai"
+   }
+  ],
+  "safety": "Kiểm tra chốt an toàn trước mỗi buổi vì người trước có thể đã đổi vị trí.",
+  "bail": "Chốt an toàn đặt ngang ngực trên; khi kiệt sức, xoay cổ tay móc thanh vào khấc gần nhất.",
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "incline-bench-press",
+   "incline-dumbbell-press",
+   "low-cable-fly"
+  ],
+  "easier": "incline-dumbbell-press",
+  "harder": "incline-bench-press",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "machine-chest-press",
+  "name": "Đẩy ngực trên máy",
+  "nameEn": "Machine Chest Press",
+  "group": "chest",
+  "primary": [
+   "chest_mid"
+  ],
+  "secondary": [
+   "triceps",
+   "delt_front"
+  ],
+  "equipment": [
+   "chest_press"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Chỉnh ghế để tay cầm ngang giữa ngực.",
+   "Ngồi tựa hết lưng, hai bàn chân đặt phẳng trên sàn.",
+   "Siết bả vai vào đệm, nắm tay cầm với cổ tay thẳng.",
+   "Đẩy tay cầm ra trước đến khi tay gần thẳng.",
+   "Đưa về chậm đến khi ngực căng, không để chồng tạ chạm nhau."
+  ],
+  "breathing": "Thở ra khi đẩy, hít vào khi đưa về.",
+  "mistakes": [
+   {
+    "error": "Ghế quá thấp làm vai nhô lên",
+    "fix": "Nâng ghế để tay cầm ngang giữa ngực"
+   },
+   {
+    "error": "Lưng rời đệm khi đẩy",
+    "fix": "Giảm tạ và ép bả vai vào đệm"
+   }
+  ],
+  "safety": "Dùng bàn đạp hỗ trợ (nếu máy có) để lấy tay cầm ra, tránh giật vai ở nhịp đầu.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "dumbbell-bench-press",
+   "smith-bench-press",
+   "cable-fly-mid"
+  ],
+  "easier": "band-chest-press",
+  "harder": "dumbbell-bench-press",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "pec-deck-fly",
+  "name": "Ép ngực máy pec deck",
+  "nameEn": "Pec Deck Fly",
+  "group": "chest",
+  "primary": [
+   "chest_mid"
+  ],
+  "secondary": [
+   "delt_front"
+  ],
+  "equipment": [
+   "pec_deck"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Chỉnh ghế để tay cầm hoặc đệm tay ngang giữa ngực.",
+   "Tựa lưng sát đệm, khuỷu hơi gập.",
+   "Ép hai tay lại phía trước theo hình vòng cung.",
+   "Siết ngực 1 giây khi hai tay gần chạm nhau.",
+   "Mở ra chậm đến khi ngực căng vừa phải."
+  ],
+  "breathing": "Thở ra khi ép vào, hít vào khi mở ra.",
+  "mistakes": [
+   {
+    "error": "Mở tay quá sâu ra sau vai",
+    "fix": "Chỉnh chốt giới hạn biên độ của máy"
+   },
+   {
+    "error": "Dùng đà thân người",
+    "fix": "Giữ lưng dính đệm và giảm tạ"
+   }
+  ],
+  "safety": "Người từng trật khớp vai nên giới hạn độ mở và hỏi chuyên viên trước.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "cable-fly-mid",
+   "dumbbell-fly",
+   "squeeze-press"
+  ],
+  "easier": null,
+  "harder": "cable-fly-mid",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "cable-crossover",
+  "name": "Ép cáp từ trên xuống",
+  "nameEn": "High-to-Low Cable Crossover",
+  "group": "chest",
+  "primary": [
+   "chest_lower"
+  ],
+  "secondary": [
+   "chest_mid",
+   "delt_front"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đặt hai ròng rọc cao hơn đầu, gắn tay cầm đơn.",
+   "Đứng giữa hai cột, bước một chân lên trước, người hơi ngả trước.",
+   "Khuỷu hơi gập, kéo hai tay xuống và vào trước hông.",
+   "Siết ngực dưới 1 giây.",
+   "Để tay mở ra chậm đến ngang vai."
+  ],
+  "breathing": "Thở ra khi ép xuống, hít vào khi mở ra.",
+  "mistakes": [
+   {
+    "error": "Gập duỗi khuỷu như bài đẩy",
+    "fix": "Khóa góc khuỷu cố định suốt hiệp"
+   },
+   {
+    "error": "Lùi quá xa khiến vai bị kéo giật",
+    "fix": "Bước lên trước vừa đủ để cáp căng"
+   }
+  ],
+  "safety": "Lấy tay cầm từng bên một để không bị kéo lệch người.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "decline-dumbbell-press",
+   "cable-fly-mid",
+   "pec-deck-fly"
+  ],
+  "easier": "pec-deck-fly",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "low-cable-fly",
+  "name": "Ép cáp từ dưới lên",
+  "nameEn": "Low-to-High Cable Fly",
+  "group": "chest",
+  "primary": [
+   "chest_upper"
+  ],
+  "secondary": [
+   "delt_front"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Hạ hai ròng rọc xuống gần sàn, gắn tay cầm đơn.",
+   "Đứng giữa, bước lên nửa bước, lòng bàn tay hướng ra trước.",
+   "Giữ khuỷu hơi gập, đưa hai tay vòng lên và chụm lại ngang mắt.",
+   "Siết phần ngực trên 1 giây.",
+   "Hạ tay xuống chậm về cạnh hông."
+  ],
+  "breathing": "Thở ra khi đưa tay lên, hít vào khi hạ xuống.",
+  "mistakes": [
+   {
+    "error": "Nhấc vai lên tai",
+    "fix": "Hạ vai và nghĩ đến việc khép cánh tay vào nhau"
+   },
+   {
+    "error": "Biến thành bài nâng vai trước",
+    "fix": "Cho hai tay đi vào giữa thân chứ không chỉ đi lên"
+   }
+  ],
+  "safety": "Chọn mức tạ nhẹ, khớp vai dễ bị căng khi tay ở phía sau thân.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "incline-dumbbell-press",
+   "incline-dumbbell-fly",
+   "smith-incline-press"
+  ],
+  "easier": "pec-deck-fly",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "cable-fly-mid",
+  "name": "Ép cáp ngang ngực",
+  "nameEn": "Mid Cable Fly",
+  "group": "chest",
+  "primary": [
+   "chest_mid"
+  ],
+  "secondary": [
+   "delt_front"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đặt ròng rọc ngang ngực, mỗi tay một tay cầm.",
+   "Bước lên trước cho cáp căng, chân trước chân sau.",
+   "Mở tay sang hai bên, khuỷu hơi gập, ngực ưỡn.",
+   "Ép hai tay lại trước ngực như ôm thân cây.",
+   "Giữ 1 giây rồi mở ra có kiểm soát."
+  ],
+  "breathing": "Thở ra khi ép, hít vào khi mở.",
+  "mistakes": [
+   {
+    "error": "Thân đổ theo cáp",
+    "fix": "Gồng bụng, chia trọng lượng đều hai chân"
+   },
+   {
+    "error": "Duỗi thẳng khuỷu",
+    "fix": "Giữ khuỷu gập khoảng 15–20°"
+   }
+  ],
+  "safety": "Dừng mở tay khi bàn tay ngang với thân, không kéo ra sau.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "pec-deck-fly",
+   "dumbbell-fly",
+   "cable-crossover"
+  ],
+  "easier": "pec-deck-fly",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "dumbbell-fly",
+  "name": "Ép ngực tạ đơn ghế phẳng",
+  "nameEn": "Dumbbell Fly",
+  "group": "chest",
+  "primary": [
+   "chest_mid"
+  ],
+  "secondary": [
+   "delt_front"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench_flat"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Nằm ghế phẳng, đưa hai quả tạ lên trên ngực, lòng bàn tay đối nhau.",
+   "Gập nhẹ khuỷu và giữ nguyên góc đó.",
+   "Mở tay sang hai bên theo vòng cung đến khi ngực căng.",
+   "Ép tay về vị trí ban đầu bằng lực ngực."
+  ],
+  "breathing": "Hít vào khi mở, thở ra khi ép lại.",
+  "mistakes": [
+   {
+    "error": "Dùng tạ quá nặng nên biến thành bài đẩy",
+    "fix": "Chọn khoảng một nửa mức tạ đẩy ngực"
+   },
+   {
+    "error": "Hạ tay thấp hơn ghế",
+    "fix": "Dừng khi khuỷu ngang mặt ghế"
+   }
+  ],
+  "safety": "Vai chịu lực lớn nhất ở điểm thấp; hạ chậm và không giật.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "pec-deck-fly",
+   "cable-fly-mid",
+   "squeeze-press"
+  ],
+  "easier": "pec-deck-fly",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "incline-dumbbell-fly",
+  "name": "Ép ngực trên tạ đơn ghế dốc lên",
+  "nameEn": "Incline Dumbbell Fly",
+  "group": "chest",
+  "primary": [
+   "chest_upper"
+  ],
+  "secondary": [
+   "delt_front"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench_incline"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Chỉnh ghế dốc 30°, nằm tựa, tạ ở trên ngực trên.",
+   "Lòng bàn tay đối nhau, khuỷu hơi gập.",
+   "Mở tay vòng cung sang hai bên đến ngang vai.",
+   "Ép tay lại phía trên xương đòn, siết ngực trên."
+  ],
+  "breathing": "Hít vào khi mở, thở ra khi ép lại.",
+  "mistakes": [
+   {
+    "error": "Ghế quá dựng",
+    "fix": "Hạ ghế về 20–30° để ngực làm việc thay vì vai"
+   },
+   {
+    "error": "Cổ tay ngửa ra",
+    "fix": "Giữ cổ tay thẳng hàng cẳng tay"
+   }
+  ],
+  "safety": "Bắt đầu với mức tạ rất nhẹ để quen quỹ đạo.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "low-cable-fly",
+   "incline-dumbbell-press",
+   "dumbbell-fly"
+  ],
+  "easier": "dumbbell-fly",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "dumbbell-pullover",
+  "name": "Kéo tạ đơn qua đầu",
+  "nameEn": "Dumbbell Pullover",
+  "group": "chest",
+  "primary": [
+   "chest_mid"
+  ],
+  "secondary": [
+   "lats",
+   "triceps"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench_flat"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Nằm dọc trên ghế phẳng, đầu sát mép ghế, hai tay đỡ một quả tạ dựng đứng trên ngực.",
+   "Khuỷu hơi gập, xương sườn ép xuống.",
+   "Đưa tạ ra sau đầu theo vòng cung đến khi ngực và xô căng.",
+   "Kéo tạ về trên ngực bằng chính quỹ đạo cũ."
+  ],
+  "breathing": "Hít vào khi đưa tạ ra sau, thở ra khi kéo về.",
+  "mistakes": [
+   {
+    "error": "Lưng dưới cong vồng lên",
+    "fix": "Gồng bụng, đặt chân lên ghế nếu cần"
+   },
+   {
+    "error": "Gập khuỷu nhiều dần",
+    "fix": "Khóa góc khuỷu từ đầu đến cuối"
+   }
+  ],
+  "safety": "Kiểm tra đầu tạ vặn chặt vì quả tạ đi ngang qua mặt.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "dumbbell-fly",
+   "straight-arm-pulldown",
+   "pec-deck-fly"
+  ],
+  "easier": null,
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "floor-press",
+  "name": "Đẩy ngực tạ đòn nằm sàn",
+  "nameEn": "Barbell Floor Press",
+  "group": "chest",
+  "primary": [
+   "chest_mid"
+  ],
+  "secondary": [
+   "triceps",
+   "delt_front"
+  ],
+  "equipment": [
+   "barbell",
+   "power_rack"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đặt móc rack thấp, nằm trên sàn sao cho thanh ngang mắt.",
+   "Gập gối, hai bàn chân đặt trên sàn, siết bả vai.",
+   "Nhấc thanh ra thẳng trên ngực.",
+   "Hạ thanh đến khi bắp tay sau chạm nhẹ xuống sàn, dừng nửa giây.",
+   "Đẩy lên đến khi khóa khuỷu."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy.",
+  "mistakes": [
+   {
+    "error": "Đập khuỷu xuống sàn",
+    "fix": "Hạ chậm 2 giây và chạm sàn thật nhẹ"
+   },
+   {
+    "error": "Khuỷu bè ngang",
+    "fix": "Chếch khuỷu 45° so với thân"
+   }
+  ],
+  "safety": "Biên độ ngắn nên dễ chọn tạ quá nặng; tăng tạ từ từ.",
+  "bail": "Đặt thanh an toàn ở mức thấp nhất, trên bề dày của ngực. Không có rack thì dùng tạ đơn để có thể đặt tạ sang hai bên.",
+  "prescription": {
+   "strength": {
+    "sets": "4–5",
+    "reps": "3–6",
+    "time": "không áp dụng",
+    "rest": "3–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "dumbbell-floor-press",
+   "bench-press",
+   "smith-bench-press"
+  ],
+  "easier": "dumbbell-floor-press",
+  "harder": "bench-press",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "dumbbell-floor-press",
+  "name": "Đẩy ngực tạ đơn nằm sàn",
+  "nameEn": "Dumbbell Floor Press",
+  "group": "chest",
+  "primary": [
+   "chest_mid"
+  ],
+  "secondary": [
+   "triceps",
+   "delt_front"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Ngồi trên sàn, tạ đặt sát hông, rồi ôm tạ vào ngực và nằm xuống.",
+   "Gập gối, bàn chân phẳng, tạ ở trên ngực.",
+   "Hạ tạ đến khi bắp tay sau chạm sàn.",
+   "Dừng ngắn rồi đẩy lên thẳng."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy.",
+  "mistakes": [
+   {
+    "error": "Thả rơi khuỷu xuống sàn",
+    "fix": "Kiểm soát nhịp hạ trong 2 giây"
+   },
+   {
+    "error": "Lưng cong khỏi sàn",
+    "fix": "Ép xương sườn xuống, gồng bụng"
+   }
+  ],
+  "safety": "Khi xong, ôm tạ vào ngực rồi lăn người sang bên để ngồi dậy.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "dumbbell-bench-press",
+   "push-up",
+   "band-chest-press"
+  ],
+  "easier": "knee-push-up",
+  "harder": "dumbbell-bench-press",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "decline-push-up",
+  "name": "Hít đất kê chân cao",
+  "nameEn": "Feet-Elevated Push-Up",
+  "group": "chest",
+  "primary": [
+   "chest_upper"
+  ],
+  "secondary": [
+   "delt_front",
+   "triceps",
+   "abs"
+  ],
+  "equipment": [
+   "none",
+   "bench_flat"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "push",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Đặt mũi chân lên ghế, hai tay chống sàn rộng hơn vai.",
+   "Gồng bụng và mông để thân thành đường thẳng.",
+   "Hạ ngực gần chạm sàn, khuỷu chếch 45°.",
+   "Đẩy người lên đến khi tay thẳng."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy.",
+  "mistakes": [
+   {
+    "error": "Võng lưng dưới",
+    "fix": "Siết mông, giảm độ cao của chân"
+   },
+   {
+    "error": "Đầu chúi xuống trước",
+    "fix": "Giữ cổ thẳng, ngực xuống trước"
+   }
+  ],
+  "safety": "Ghế phải đặt sát tường hoặc trên sàn không trơn.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "push-up",
+   "incline-dumbbell-press",
+   "archer-push-up"
+  ],
+  "easier": "push-up",
+  "harder": "archer-push-up",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "band-chest-press",
+  "name": "Đẩy ngực với dây kháng lực",
+  "nameEn": "Band Chest Press",
+  "group": "chest",
+  "primary": [
+   "chest_mid"
+  ],
+  "secondary": [
+   "triceps",
+   "delt_front"
+  ],
+  "equipment": [
+   "band"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "push",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Vòng dây qua cột chắc chắn ngang ngực, hoặc vòng sau lưng trên.",
+   "Nắm hai đầu dây, bước lên trước cho dây căng.",
+   "Đẩy tay ra trước đến khi gần thẳng.",
+   "Giữ nửa giây rồi đưa về chậm."
+  ],
+  "breathing": "Thở ra khi đẩy, hít vào khi thu về.",
+  "mistakes": [
+   {
+    "error": "Để dây kéo tay về đột ngột",
+    "fix": "Đếm 2–3 giây khi thu tay"
+   },
+   {
+    "error": "Đứng thẳng đơ nên bị kéo ngửa",
+    "fix": "Đứng chân trước chân sau, gồng bụng"
+   }
+  ],
+  "safety": "Kiểm tra dây không có vết nứt và điểm neo thật chắc.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "push-up",
+   "dumbbell-floor-press",
+   "machine-chest-press"
+  ],
+  "easier": "incline-push-up",
+  "harder": "machine-chest-press",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "trx-chest-press",
+  "name": "Đẩy ngực với dây TRX",
+  "nameEn": "TRX Chest Press",
+  "group": "chest",
+  "primary": [
+   "chest_mid"
+  ],
+  "secondary": [
+   "triceps",
+   "delt_front",
+   "abs"
+  ],
+  "equipment": [
+   "trx"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "push",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Nắm hai tay cầm, quay lưng lại điểm neo, tay duỗi trước ngực.",
+   "Ngả người ra trước, thân thẳng từ đầu tới gót.",
+   "Gập khuỷu, hạ ngực xuống giữa hai tay cầm.",
+   "Đẩy người trở lại đến khi tay thẳng."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy.",
+  "mistakes": [
+   {
+    "error": "Dây cọ vào vai",
+    "fix": "Đưa tay cầm cao hơn và rộng hơn một chút"
+   },
+   {
+    "error": "Hông võng",
+    "fix": "Gồng bụng, đứng dựng người hơn"
+   }
+  ],
+  "safety": "Kéo thử dây bằng cả trọng lượng người trước khi vào bài.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "push-up",
+   "band-chest-press",
+   "dumbbell-floor-press"
+  ],
+  "easier": "band-chest-press",
+  "harder": "archer-push-up",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "squeeze-press",
+  "name": "Đẩy ngực ép chặt hai tạ đơn",
+  "nameEn": "Dumbbell Squeeze Press",
+  "group": "chest",
+  "primary": [
+   "chest_mid"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench_flat"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Nằm ghế phẳng, hai quả tạ áp sát nhau trên ngực, lòng bàn tay đối nhau.",
+   "Ép hai quả tạ vào nhau thật chặt.",
+   "Vừa ép vừa hạ tạ xuống chạm ngực.",
+   "Đẩy lên mà vẫn giữ lực ép."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy.",
+  "mistakes": [
+   {
+    "error": "Hai quả tạ tách nhau giữa chừng",
+    "fix": "Giảm tạ để giữ lực ép suốt hiệp"
+   },
+   {
+    "error": "Làm quá nhanh",
+    "fix": "Giữ nhịp 2 giây xuống, 2 giây lên"
+   }
+  ],
+  "safety": "Dùng tạ đầu lục giác để mặt tạ áp vào nhau không bị trượt.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "dumbbell-bench-press",
+   "plate-press-out",
+   "pec-deck-fly"
+  ],
+  "easier": "plate-press-out",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "plate-press-out",
+  "name": "Ép bánh tạ trước ngực",
+  "nameEn": "Svend Press",
+  "group": "chest",
+  "primary": [
+   "chest_mid"
+  ],
+  "secondary": [
+   "delt_front",
+   "triceps"
+  ],
+  "equipment": [
+   "plates"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng thẳng, ép một bánh tạ giữa hai lòng bàn tay trước ngực.",
+   "Siết bả vai nhẹ, gồng bụng.",
+   "Đẩy bánh tạ ra trước đến khi tay gần thẳng, vẫn ép chặt.",
+   "Kéo về sát ngực thật chậm."
+  ],
+  "breathing": "Thở ra khi đẩy, hít vào khi kéo về.",
+  "mistakes": [
+   {
+    "error": "Nhún vai",
+    "fix": "Hạ vai xuống, chọn bánh tạ nhẹ hơn"
+   },
+   {
+    "error": "Ngả người ra sau",
+    "fix": "Gồng bụng và giữ xương sườn xuống"
+   }
+  ],
+  "safety": "Dùng bánh tạ 2,5–5 kg là đủ; bánh trơn dễ rơi vào chân.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "squeeze-press",
+   "pec-deck-fly",
+   "band-chest-press"
+  ],
+  "easier": null,
+  "harder": "squeeze-press",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "single-arm-dumbbell-bench",
+  "name": "Đẩy ngực tạ đơn một tay",
+  "nameEn": "Single-Arm Dumbbell Bench Press",
+  "group": "chest",
+  "primary": [
+   "chest_mid"
+  ],
+  "secondary": [
+   "triceps",
+   "obliques",
+   "delt_front"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench_flat"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Nằm ghế phẳng, một tay cầm tạ, tay kia đặt lên bụng hoặc giữ mép ghế.",
+   "Đặt hai chân rộng để giữ thăng bằng.",
+   "Hạ tạ sang bên ngực, thân không xoay.",
+   "Đẩy tạ lên thẳng trên vai rồi lặp lại, xong thì đổi tay."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy.",
+  "mistakes": [
+   {
+    "error": "Thân xoay về phía có tạ",
+    "fix": "Gồng bụng và đạp mạnh chân đối diện"
+   },
+   {
+    "error": "Mông trượt khỏi ghế",
+    "fix": "Giảm tạ và dịch vào giữa ghế"
+   }
+  ],
+  "safety": "Chọn mức tạ nhẹ hơn bản hai tay vì phải giữ thăng bằng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "dumbbell-bench-press",
+   "machine-chest-press",
+   "dumbbell-floor-press"
+  ],
+  "easier": "dumbbell-bench-press",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "swiss-ball-dumbbell-press",
+  "name": "Đẩy ngực tạ đơn trên bóng tập",
+  "nameEn": "Swiss Ball Dumbbell Press",
+  "group": "chest",
+  "primary": [
+   "chest_mid"
+  ],
+  "secondary": [
+   "triceps",
+   "abs",
+   "glutes"
+  ],
+  "equipment": [
+   "dumbbell",
+   "swiss_ball"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "push",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Ngồi lên bóng, tạ trên đùi, rồi bước chân ra trước đến khi bóng đỡ lưng trên và đầu.",
+   "Nâng hông ngang vai, gối gập 90°.",
+   "Hạ tạ sang hai bên ngực.",
+   "Đẩy tạ lên thẳng, giữ hông không rơi."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy.",
+  "mistakes": [
+   {
+    "error": "Hông tụt xuống",
+    "fix": "Siết mông suốt hiệp"
+   },
+   {
+    "error": "Chân đặt quá hẹp nên bóng lăn",
+    "fix": "Mở chân rộng hơn vai"
+   }
+  ],
+  "safety": "Dùng bóng chống nổ, bơm đủ căng và chọn tạ nhẹ. Không tập tới ngưỡng thất bại trên bóng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "dumbbell-bench-press",
+   "dumbbell-floor-press",
+   "trx-chest-press"
+  ],
+  "easier": "dumbbell-bench-press",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ }
+]

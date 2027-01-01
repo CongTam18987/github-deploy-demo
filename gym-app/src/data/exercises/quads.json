@@ -1,0 +1,1570 @@
+[
+ {
+  "id": "back-squat",
+  "name": "Gánh tạ đòn sau (Squat)",
+  "nameEn": "Barbell Back Squat",
+  "group": "quads",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings",
+   "lower_back"
+  ],
+  "equipment": [
+   "barbell",
+   "power_rack"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đặt thanh trên rack ngang ngực, chui vào để thanh nằm trên cầu vai.",
+   "Siết bả vai, nhấc thanh, lùi hai bước, chân rộng bằng vai.",
+   "Hít sâu gồng bụng, đẩy hông ra sau và gập gối cùng lúc.",
+   "Hạ đến khi đùi ít nhất song song sàn, gối theo hướng mũi chân.",
+   "Đạp cả bàn chân đứng lên, ngực và hông lên cùng nhịp."
+  ],
+  "breathing": "Hít sâu và nín gồng bụng khi xuống, thở ra khi đã qua đoạn nặng nhất.",
+  "mistakes": [
+   {
+    "error": "Gối sụp vào trong",
+    "fix": "Đẩy gối ra theo hướng mũi chân, giảm tạ"
+   },
+   {
+    "error": "Gót nhấc khỏi sàn",
+    "fix": "Tập thêm linh hoạt cổ chân hoặc kê gót 1–2 cm"
+   },
+   {
+    "error": "Lưng tròn ở điểm thấp",
+    "fix": "Dừng ở độ sâu vẫn giữ được lưng thẳng"
+   }
+  ],
+  "safety": "Luôn tập trong rack có thanh an toàn. Dừng nếu đau nhói ở gối hoặc lưng.",
+  "bail": "Đặt thanh an toàn thấp hơn đáy squat 2–3 cm. Không đứng lên nổi: giữ lưng thẳng, ngồi xuống để thanh tựa lên thanh an toàn rồi chui ra phía trước. Không có thanh an toàn: thả thanh rơi ra sau lưng và bước nhanh về trước.",
+  "prescription": {
+   "strength": {
+    "sets": "4–5",
+    "reps": "3–6",
+    "time": "không áp dụng",
+    "rest": "3–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "smith-squat",
+   "leg-press",
+   "front-squat"
+  ],
+  "easier": "goblet-squat",
+  "harder": "front-squat",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "front-squat",
+  "name": "Gánh tạ đòn trước",
+  "nameEn": "Front Squat",
+  "group": "quads",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "abs",
+   "mid_back"
+  ],
+  "equipment": [
+   "barbell",
+   "power_rack"
+  ],
+  "difficulty": 3,
+  "type": "compound",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đưa vai trước chạm thanh trên rack, khuỷu nâng cao, thanh tựa lên vai.",
+   "Nhấc thanh, lùi hai bước, chân rộng bằng vai.",
+   "Gồng bụng, ngồi thẳng xuống giữa hai gót.",
+   "Giữ khuỷu cao và ngực ưỡn đến hết độ sâu.",
+   "Đạp đều bàn chân đứng lên."
+  ],
+  "breathing": "Hít sâu trước khi xuống, thở ra khi gần đứng thẳng.",
+  "mistakes": [
+   {
+    "error": "Khuỷu rơi làm thanh trượt",
+    "fix": "Nâng khuỷu, tập linh hoạt cổ tay hoặc dùng cách cầm bắt chéo"
+   },
+   {
+    "error": "Chúi người về trước",
+    "fix": "Giảm tạ, kê gót nhẹ"
+   }
+  ],
+  "safety": "Cần cổ tay và lưng trên linh hoạt; học với thanh không trước.",
+  "bail": "Đặt thanh an toàn dưới đáy squat. Khi kẹt, hạ khuỷu và đẩy thanh rơi ra phía trước, đồng thời nhảy lùi lại.",
+  "prescription": {
+   "strength": {
+    "sets": "4–5",
+    "reps": "3–6",
+    "time": "không áp dụng",
+    "rest": "3–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "back-squat",
+   "goblet-squat",
+   "hack-squat"
+  ],
+  "easier": "goblet-squat",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "goblet-squat",
+  "name": "Squat ôm tạ trước ngực",
+  "nameEn": "Goblet Squat",
+  "group": "quads",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "abs"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Ôm một quả tạ đơn dựng đứng sát ngực.",
+   "Đứng rộng hơn vai một chút, mũi chân hơi xoay ra.",
+   "Ngồi xuống giữa hai chân, khuỷu chạm mặt trong gối.",
+   "Giữ ngực cao rồi đạp sàn đứng lên."
+  ],
+  "breathing": "Hít vào khi xuống, thở ra khi lên.",
+  "mistakes": [
+   {
+    "error": "Tạ rời xa ngực",
+    "fix": "Ép tạ sát xương ức"
+   },
+   {
+    "error": "Gót nhấc lên",
+    "fix": "Xoay mũi chân ra thêm hoặc kê gót"
+   }
+  ],
+  "safety": "Khi mệt, đặt tạ xuống trước mặt bằng cách ngồi sâu, không cúi lưng.",
+  "bail": "Không đứng lên nổi thì hạ tạ thẳng xuống sàn giữa hai chân rồi chống tay đứng dậy.",
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "bodyweight-squat",
+   "leg-press",
+   "back-squat"
+  ],
+  "easier": "bodyweight-squat",
+  "harder": "back-squat",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "smith-squat",
+  "name": "Squat máy Smith",
+  "nameEn": "Smith Machine Squat",
+  "group": "quads",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings"
+  ],
+  "equipment": [
+   "smith"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Chỉnh thanh ngang vai, đứng dưới thanh với chân hơi ra trước.",
+   "Đặt chốt an toàn ngay dưới đáy squat.",
+   "Xoay mở khóa, gồng bụng.",
+   "Ngồi xuống đến khi đùi song song sàn.",
+   "Đạp gót đứng lên, xong thì xoay khóa thanh."
+  ],
+  "breathing": "Hít vào khi xuống, thở ra khi lên.",
+  "mistakes": [
+   {
+    "error": "Chân đặt thẳng dưới thanh làm gót nhấc",
+    "fix": "Bước chân ra trước 10–20 cm"
+   },
+   {
+    "error": "Xoay khóa khi chưa hết hiệp",
+    "fix": "Chỉ xoay khi đã đứng thẳng"
+   }
+  ],
+  "safety": "Lót đệm thanh nếu cấn cổ; thanh phải nằm trên cầu vai, không trên đốt cổ.",
+  "bail": "Xoay cổ tay để móc thanh vào khấc gần nhất; chốt an toàn phải cài sẵn dưới đáy squat.",
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "back-squat",
+   "leg-press",
+   "hack-squat"
+  ],
+  "easier": "leg-press",
+  "harder": "back-squat",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "hack-squat",
+  "name": "Hack squat trên máy",
+  "nameEn": "Hack Squat Machine",
+  "group": "quads",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes"
+  ],
+  "equipment": [
+   "hack_squat"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Tựa lưng và vai vào đệm, chân đặt giữa bàn đạp rộng bằng vai.",
+   "Duỗi chân nhấc tạ, gạt chốt an toàn ra.",
+   "Hạ người đến khi đùi song song bàn đạp hoặc sâu hơn.",
+   "Đạp cả bàn chân đẩy lên, không khóa mạnh gối."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đẩy.",
+  "mistakes": [
+   {
+    "error": "Mông nhấc khỏi đệm",
+    "fix": "Giảm độ sâu, đặt chân cao hơn"
+   },
+   {
+    "error": "Gối chụm",
+    "fix": "Đẩy gối theo hướng mũi chân"
+   }
+  ],
+  "safety": "Gạt chốt an toàn trở lại trước khi bước ra.",
+  "bail": "Khi kẹt, gạt tay chốt an toàn vào hoặc hạ máy xuống cữ chặn dưới cùng.",
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "leg-press",
+   "smith-squat",
+   "back-squat"
+  ],
+  "easier": "leg-press",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "leg-press",
+  "name": "Đạp đùi trên máy",
+  "nameEn": "Leg Press",
+  "group": "quads",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings"
+  ],
+  "equipment": [
+   "leg_press"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Chỉnh lưng ghế để hông và lưng dưới áp sát đệm.",
+   "Đặt chân giữa bàn đạp, rộng bằng vai.",
+   "Đạp nhẹ, mở chốt an toàn.",
+   "Hạ bàn đạp đến khi gối gập khoảng 90°, lưng dưới không cong.",
+   "Đạp lên đến khi gối gần thẳng."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đạp.",
+  "mistakes": [
+   {
+    "error": "Hông cuộn khỏi đệm ở điểm thấp",
+    "fix": "Giảm độ sâu hoặc chỉnh ghế xa hơn"
+   },
+   {
+    "error": "Khóa cứng gối",
+    "fix": "Dừng khi gối còn hơi chùng"
+   }
+  ],
+  "safety": "Không bao giờ bật khóa gối mạnh với tạ nặng. Không đặt tay lên gối.",
+  "bail": "Giữ tay trên cần chốt an toàn; đạp không nổi thì gạt chốt khóa lại hoặc hạ về cữ chặn.",
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "hack-squat",
+   "smith-squat",
+   "goblet-squat"
+  ],
+  "easier": "bodyweight-squat",
+  "harder": "hack-squat",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "leg-extension",
+  "name": "Đá đùi trước trên máy",
+  "nameEn": "Leg Extension",
+  "group": "quads",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [],
+  "equipment": [
+   "leg_extension"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Chỉnh lưng ghế để khớp gối trùng trục quay của máy.",
+   "Đệm chân đặt ngay trên cổ chân.",
+   "Duỗi gối nâng chân đến gần thẳng.",
+   "Siết đùi 1 giây rồi hạ chậm 2–3 giây."
+  ],
+  "breathing": "Thở ra khi duỗi, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Nhấc mông khỏi ghế",
+    "fix": "Nắm tay vịn kéo người xuống, giảm tạ"
+   },
+   {
+    "error": "Đá mạnh lấy đà",
+    "fix": "Nâng đều, dừng rõ ở trên"
+   }
+  ],
+  "safety": "Nếu đau trước gối, giảm tạ và rút ngắn biên độ duỗi; đau kéo dài thì đi khám.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "single-leg-extension",
+   "sissy-squat",
+   "wall-sit"
+  ],
+  "easier": null,
+  "harder": "single-leg-extension",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "single-leg-extension",
+  "name": "Đá đùi trước một chân",
+  "nameEn": "Single-Leg Extension",
+  "group": "quads",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [],
+  "equipment": [
+   "leg_extension"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Chỉnh máy như bản hai chân, chọn khoảng nửa mức tạ.",
+   "Duỗi một chân đến gần thẳng, chân kia thả lỏng.",
+   "Giữ 1 giây rồi hạ chậm.",
+   "Đủ số lần thì đổi chân."
+  ],
+  "breathing": "Thở ra khi duỗi, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Xoay hông theo chân tập",
+    "fix": "Giữ hai hông ép xuống ghế"
+   },
+   {
+    "error": "Chênh lệch số lần hai bên",
+    "fix": "Bắt đầu bằng chân yếu và lấy đó làm chuẩn"
+   }
+  ],
+  "safety": "Hạ tạ hết trước khi đổi chân.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "leg-extension",
+   "step-up",
+   "single-leg-press"
+  ],
+  "easier": "leg-extension",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "bulgarian-split-squat",
+  "name": "Squat một chân gác ghế",
+  "nameEn": "Bulgarian Split Squat",
+  "group": "quads",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench_flat"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Đứng trước ghế một bước dài, gác mu bàn chân sau lên ghế.",
+   "Mỗi tay một quả tạ, thân hơi nghiêng trước.",
+   "Hạ thẳng người đến khi đùi trước song song sàn.",
+   "Đạp gót chân trước đứng lên, xong thì đổi chân."
+  ],
+  "breathing": "Hít vào khi xuống, thở ra khi lên.",
+  "mistakes": [
+   {
+    "error": "Đứng quá gần ghế",
+    "fix": "Bước chân trước xa hơn"
+   },
+   {
+    "error": "Dồn lực vào chân sau",
+    "fix": "Coi chân sau chỉ để giữ thăng bằng"
+   }
+  ],
+  "safety": "Tập không tạ cho quen thăng bằng; đặt ghế sát tường.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "reverse-lunge",
+   "step-up",
+   "barbell-split-squat"
+  ],
+  "easier": "reverse-lunge",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 4,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "walking-lunge",
+  "name": "Bước chùng chân di chuyển",
+  "nameEn": "Walking Lunge",
+  "group": "quads",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings",
+   "adductors"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Đứng thẳng, hai tay cầm tạ bên hông.",
+   "Bước một bước dài về trước, hạ gối sau gần chạm sàn.",
+   "Đạp gót chân trước, đưa chân sau bước tiếp lên.",
+   "Luân phiên hai chân đến đủ số lần."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đứng lên.",
+  "mistakes": [
+   {
+    "error": "Bước quá ngắn làm gối dồn ép",
+    "fix": "Bước dài hơn để cẳng chân trước gần thẳng đứng"
+   },
+   {
+    "error": "Thân nghiêng ngả",
+    "fix": "Bước hai chân trên hai đường ray, không thẳng hàng"
+   }
+  ],
+  "safety": "Chọn lối đi trống, không trơn.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "reverse-lunge",
+   "bulgarian-split-squat",
+   "step-up"
+  ],
+  "easier": "reverse-lunge",
+  "harder": "bulgarian-split-squat",
+  "illustration": "pose",
+  "volumeFactor": 4,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "reverse-lunge",
+  "name": "Bước chùng chân ra sau",
+  "nameEn": "Reverse Lunge",
+  "group": "quads",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "squat",
+  "log": "reps",
+  "unilateral": true,
+  "steps": [
+   "Đứng thẳng, tay chống hông hoặc đưa trước ngực.",
+   "Bước một chân ra sau, hạ gối sau gần chạm sàn.",
+   "Giữ gối trước thẳng trên bàn chân.",
+   "Đạp gót chân trước trở về đứng, đổi chân."
+  ],
+  "breathing": "Hít vào khi bước lùi, thở ra khi đứng lên.",
+  "mistakes": [
+   {
+    "error": "Gối trước đổ vào trong",
+    "fix": "Đẩy gối theo hướng ngón chân áp út"
+   },
+   {
+    "error": "Đập gối xuống sàn",
+    "fix": "Hạ chậm, dừng cách sàn 2–3 cm"
+   }
+  ],
+  "safety": "Vịn tường nếu chưa giữ được thăng bằng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "bodyweight-squat",
+   "step-up",
+   "walking-lunge"
+  ],
+  "easier": "bodyweight-squat",
+  "harder": "walking-lunge",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "barbell-split-squat",
+  "name": "Squat tách chân tạ đòn",
+  "nameEn": "Barbell Split Squat",
+  "group": "quads",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors"
+  ],
+  "equipment": [
+   "barbell",
+   "power_rack"
+  ],
+  "difficulty": 3,
+  "type": "compound",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Lấy thanh từ rack lên cầu vai như squat.",
+   "Bước một chân ra trước, một chân ra sau, đứng chắc.",
+   "Hạ thẳng người đến khi gối sau gần chạm sàn.",
+   "Đạp chân trước đứng lên, xong hiệp thì đổi chân."
+  ],
+  "breathing": "Hít vào gồng bụng khi xuống, thở ra khi lên.",
+  "mistakes": [
+   {
+    "error": "Hai chân thẳng hàng nên chao đảo",
+    "fix": "Đặt hai chân rộng bằng hông"
+   },
+   {
+    "error": "Chúi người",
+    "fix": "Giảm tạ, giữ ngực cao"
+   }
+  ],
+  "safety": "Tập thuần thục với tạ đơn trước khi dùng thanh.",
+  "bail": "Tập trong rack, thanh an toàn đặt thấp hơn vai ở điểm thấp nhất; không đứng lên được thì hạ thanh tựa vào đó.",
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "bulgarian-split-squat",
+   "walking-lunge",
+   "back-squat"
+  ],
+  "easier": "bulgarian-split-squat",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "step-up",
+  "name": "Bước lên bục",
+  "nameEn": "Dumbbell Step-Up",
+  "group": "quads",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings"
+  ],
+  "equipment": [
+   "dumbbell",
+   "plyo_box"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Đứng trước bục cao ngang dưới gối, mỗi tay một quả tạ.",
+   "Đặt cả bàn chân lên bục.",
+   "Đạp gót đứng thẳng lên bục.",
+   "Hạ chậm bằng chính chân đó, xong thì đổi chân."
+  ],
+  "breathing": "Thở ra khi bước lên, hít vào khi xuống.",
+  "mistakes": [
+   {
+    "error": "Bật bằng chân dưới",
+    "fix": "Nhấc mũi chân dưới trước khi đạp"
+   },
+   {
+    "error": "Bục quá cao làm hông lệch",
+    "fix": "Hạ bục đến khi đùi song song sàn"
+   }
+  ],
+  "safety": "Bục phải chắc, mặt không trơn.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "reverse-lunge",
+   "bulgarian-split-squat",
+   "goblet-squat"
+  ],
+  "easier": "bodyweight-squat",
+  "harder": "bulgarian-split-squat",
+  "illustration": "pose",
+  "volumeFactor": 4,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "bodyweight-squat",
+  "name": "Squat không tạ",
+  "nameEn": "Bodyweight Squat",
+  "group": "quads",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "squat",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng rộng bằng vai, mũi chân hơi xoay ra.",
+   "Đưa tay ra trước giữ thăng bằng.",
+   "Đẩy hông ra sau, ngồi xuống như ngồi ghế.",
+   "Dừng khi đùi song song sàn rồi đứng lên."
+  ],
+  "breathing": "Hít vào khi xuống, thở ra khi lên.",
+  "mistakes": [
+   {
+    "error": "Gối chụm",
+    "fix": "Chủ động đẩy gối ra ngoài"
+   },
+   {
+    "error": "Đổ người về trước",
+    "fix": "Ngực cao, trọng lượng đều bàn chân"
+   }
+  ],
+  "safety": "Người đau gối có thể ngồi xuống ghế rồi đứng lên để giới hạn độ sâu.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "goblet-squat",
+   "wall-sit",
+   "reverse-lunge"
+  ],
+  "easier": "wall-sit",
+  "harder": "goblet-squat",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "wall-sit",
+  "name": "Ngồi tựa tường",
+  "nameEn": "Wall Sit",
+  "group": "quads",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "squat",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Tựa lưng vào tường, bước chân ra trước.",
+   "Trượt xuống đến khi gối gập 90°.",
+   "Ép lưng vào tường, trọng lượng dồn đều bàn chân.",
+   "Giữ hết thời gian rồi trượt lên."
+  ],
+  "breathing": "Thở đều, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Chống tay lên đùi",
+    "fix": "Khoanh tay trước ngực"
+   },
+   {
+    "error": "Gối vượt xa mũi chân",
+    "fix": "Bước chân ra xa tường hơn"
+   }
+  ],
+  "safety": "Ngồi cao hơn nếu thấy đau gối. Người cao huyết áp giữ ngắn và thở đều.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "không áp dụng",
+    "time": "20–40 giây, biến thể khó",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "30–60 giây",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "không áp dụng",
+    "time": "15–30 giây",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "bodyweight-squat",
+   "leg-extension",
+   "trx-squat"
+  ],
+  "easier": null,
+  "harder": "bodyweight-squat",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "sissy-squat",
+  "name": "Sissy squat",
+  "nameEn": "Sissy Squat",
+  "group": "quads",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 3,
+  "type": "isolation",
+  "pattern": "squat",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng rộng bằng hông, một tay vịn cột chắc chắn.",
+   "Nhón gót, siết mông để hông và thân thẳng hàng.",
+   "Đẩy gối ra trước, ngả thân ra sau và hạ xuống.",
+   "Dùng đùi trước kéo người trở lại."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi lên.",
+  "mistakes": [
+   {
+    "error": "Gập hông khi xuống",
+    "fix": "Siết mông giữ thân thẳng từ gối đến vai"
+   },
+   {
+    "error": "Xuống quá sâu ngay từ đầu",
+    "fix": "Tăng biên độ từng chút qua nhiều tuần"
+   }
+  ],
+  "safety": "Áp lực lên gối rất lớn. Không tập khi đang đau gối hoặc từng chấn thương gối.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "leg-extension",
+   "wall-sit",
+   "heel-elevated-squat"
+  ],
+  "easier": "leg-extension",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "box-squat",
+  "name": "Squat ngồi hộp",
+  "nameEn": "Barbell Box Squat",
+  "group": "quads",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings",
+   "lower_back"
+  ],
+  "equipment": [
+   "barbell",
+   "power_rack",
+   "plyo_box"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đặt hộp sau lưng, cao ngang gối hoặc thấp hơn chút.",
+   "Lấy thanh lên cầu vai, lùi lại sát hộp.",
+   "Đẩy hông ra sau, ngồi nhẹ xuống hộp, vẫn gồng người.",
+   "Dừng nửa giây rồi đạp sàn đứng lên."
+  ],
+  "breathing": "Hít sâu khi xuống, thở ra khi đứng.",
+  "mistakes": [
+   {
+    "error": "Thả rơi xuống hộp",
+    "fix": "Hạ chậm, chạm hộp thật nhẹ"
+   },
+   {
+    "error": "Thả lỏng lưng khi ngồi",
+    "fix": "Giữ bụng gồng suốt thời gian dừng"
+   }
+  ],
+  "safety": "Cột sống bị nén mạnh nếu ngồi phịch; giảm tạ khi chưa kiểm soát được.",
+  "bail": "Thanh an toàn đặt thấp hơn vai khi đã ngồi trên hộp. Không đứng lên được thì nghiêng nhẹ ra trước cho thanh tựa lên thanh an toàn.",
+  "prescription": {
+   "strength": {
+    "sets": "4–5",
+    "reps": "3–6",
+    "time": "không áp dụng",
+    "rest": "3–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "back-squat",
+   "smith-squat",
+   "goblet-squat"
+  ],
+  "easier": "goblet-squat",
+  "harder": "back-squat",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "heel-elevated-squat",
+  "name": "Squat kê gót với tạ đơn",
+  "nameEn": "Heel-Elevated Dumbbell Squat",
+  "group": "quads",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes"
+  ],
+  "equipment": [
+   "dumbbell",
+   "plates"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Kê hai gót lên hai bánh tạ nhỏ, chân rộng bằng hông.",
+   "Cầm tạ bên hông, thân thẳng.",
+   "Ngồi thẳng xuống sâu, gối tiến qua mũi chân.",
+   "Đạp đều bàn chân đứng lên."
+  ],
+  "breathing": "Hít vào khi xuống, thở ra khi lên.",
+  "mistakes": [
+   {
+    "error": "Bánh tạ trượt",
+    "fix": "Đặt trên sàn cao su, dùng bánh mỏng"
+   },
+   {
+    "error": "Đổ người về trước",
+    "fix": "Giữ thân thẳng, hạ chậm"
+   }
+  ],
+  "safety": "Đau gối thì giảm độ kê và độ sâu.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "goblet-squat",
+   "hack-squat",
+   "leg-press"
+  ],
+  "easier": "goblet-squat",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "single-leg-press",
+  "name": "Đạp đùi một chân",
+  "nameEn": "Single-Leg Press",
+  "group": "quads",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors"
+  ],
+  "equipment": [
+   "leg_press"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Ngồi vào máy, đặt một chân giữa bàn đạp, chân kia để dưới sàn.",
+   "Mở chốt, giữ hông ép sát đệm.",
+   "Hạ bàn đạp đến khi gối gập khoảng 90°.",
+   "Đạp lên gần thẳng gối, xong thì đổi chân."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi đạp.",
+  "mistakes": [
+   {
+    "error": "Hông xoay lệch",
+    "fix": "Giảm tạ, giữ hai hông cân"
+   },
+   {
+    "error": "Gối đổ vào trong",
+    "fix": "Đẩy gối thẳng hàng ngón chân thứ hai"
+   }
+  ],
+  "safety": "Bắt đầu khoảng 40% mức tạ hai chân.",
+  "bail": "Giữ tay trên cần khóa, gạt chốt an toàn khi mỏi; có thể dùng chân còn lại đạp giúp.",
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "leg-press",
+   "bulgarian-split-squat",
+   "step-up"
+  ],
+  "easier": "leg-press",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "trx-squat",
+  "name": "Squat với dây TRX",
+  "nameEn": "TRX Squat",
+  "group": "quads",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes"
+  ],
+  "equipment": [
+   "trx"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "squat",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Nắm tay cầm ngang ngực, đứng đối diện điểm neo, dây căng nhẹ.",
+   "Ngồi ra sau và xuống sâu, tay duỗi dần.",
+   "Dừng ở đáy, ngực ưỡn.",
+   "Đạp chân đứng lên, dùng tay kéo ít nhất có thể."
+  ],
+  "breathing": "Hít vào khi xuống, thở ra khi lên.",
+  "mistakes": [
+   {
+    "error": "Kéo người lên bằng tay",
+    "fix": "Chỉ dùng dây để giữ thăng bằng"
+   },
+   {
+    "error": "Gót nhấc",
+    "fix": "Lùi xa điểm neo hơn"
+   }
+  ],
+  "safety": "Lựa chọn tốt cho người mới hoặc đang tập lại độ sâu.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "bodyweight-squat",
+   "goblet-squat",
+   "wall-sit"
+  ],
+  "easier": "wall-sit",
+  "harder": "goblet-squat",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ }
+]

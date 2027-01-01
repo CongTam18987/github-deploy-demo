@@ -1,0 +1,639 @@
+[
+ {
+  "id": "farmers-walk",
+  "name": "Đi bộ xách tạ nặng",
+  "nameEn": "Farmer's Walk",
+  "group": "carry",
+  "primary": [
+   "forearms"
+  ],
+  "secondary": [
+   "traps",
+   "abs",
+   "glutes"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "carry",
+  "log": "distance",
+  "unilateral": false,
+  "steps": [
+   "Đứng giữa hai quả tạ, gập hông và gối để nắm.",
+   "Nhấc lên với lưng thẳng, vai hạ.",
+   "Đi bước ngắn, đều, ngực cao.",
+   "Đặt tạ xuống bằng cách gập hông và gối."
+  ],
+  "breathing": "Thở ngắn, đều trong khi bụng vẫn gồng.",
+  "mistakes": [
+   {
+    "error": "Nghiêng hoặc lắc người",
+    "fix": "Giảm tạ, bước ngắn lại"
+   },
+   {
+    "error": "Vai cuộn trước",
+    "fix": "Kéo bả vai xuống và ra sau"
+   }
+  ],
+  "safety": "Dọn lối đi trống; buông tạ an toàn trước khi tay tuột.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "không áp dụng",
+    "time": "15–20 m, tạ nặng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "20–30 m",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "20–40 m",
+    "rest": "60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "không áp dụng",
+    "time": "15–20 m",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "suitcase-carry",
+   "dead-hang",
+   "trap-bar-shrug"
+  ],
+  "easier": null,
+  "harder": "suitcase-carry",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": true
+ },
+ {
+  "id": "suitcase-carry",
+  "name": "Xách tạ một bên",
+  "nameEn": "Suitcase Carry",
+  "group": "carry",
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "forearms",
+   "abs",
+   "glutes"
+  ],
+  "equipment": [
+   "kettlebell"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "carry",
+  "log": "distance",
+  "unilateral": true,
+  "steps": [
+   "Nhấc một quả tạ ấm bên hông với lưng thẳng.",
+   "Siết bụng, hai vai ngang nhau.",
+   "Đi chậm, không nghiêng về phía tạ.",
+   "Hết quãng đường thì đổi tay."
+  ],
+  "breathing": "Thở đều, giữ bụng gồng.",
+  "mistakes": [
+   {
+    "error": "Nghiêng sang bên đối diện",
+    "fix": "Giữ vai song song sàn"
+   },
+   {
+    "error": "Tạ va vào đùi",
+    "fix": "Hơi dang tay ra ngoài"
+   }
+  ],
+  "safety": "Bắt đầu với mức tạ bằng nửa farmer's walk.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "không áp dụng",
+    "time": "15–20 m, tạ nặng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "20–30 m",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "20–40 m",
+    "rest": "60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "không áp dụng",
+    "time": "15–20 m",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "farmers-walk",
+   "side-plank",
+   "pallof-press"
+  ],
+  "easier": "farmers-walk",
+  "harder": "overhead-carry",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": true
+ },
+ {
+  "id": "overhead-carry",
+  "name": "Đi bộ giữ tạ trên đầu",
+  "nameEn": "Overhead Carry",
+  "group": "carry",
+  "primary": [
+   "delt_side"
+  ],
+  "secondary": [
+   "abs",
+   "traps",
+   "triceps"
+  ],
+  "equipment": [
+   "kettlebell"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "carry",
+  "log": "distance",
+  "unilateral": true,
+  "steps": [
+   "Đẩy một quả tạ ấm lên đầu, tay khóa cạnh tai.",
+   "Siết bụng, xương sườn hạ.",
+   "Đi chậm, tạ luôn thẳng trên vai.",
+   "Hạ tạ về vai rồi đổi tay."
+  ],
+  "breathing": "Thở ngắn, đều.",
+  "mistakes": [
+   {
+    "error": "Ưỡn lưng",
+    "fix": "Giảm tạ, siết mông"
+   },
+   {
+    "error": "Khuỷu chùng",
+    "fix": "Khóa khuỷu, đẩy tạ lên cao"
+   }
+  ],
+  "safety": "Đi nơi trống trải; mất kiểm soát thì hạ tạ ra trước và bước tránh.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "không áp dụng",
+    "time": "15–20 m, tạ nặng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "20–30 m",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "20–40 m",
+    "rest": "60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "không áp dụng",
+    "time": "15–20 m",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "kettlebell-press",
+   "suitcase-carry",
+   "farmers-walk"
+  ],
+  "easier": "suitcase-carry",
+  "harder": "turkish-get-up",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": true
+ },
+ {
+  "id": "sled-push",
+  "name": "Đẩy xe tạ",
+  "nameEn": "Sled Push",
+  "group": "carry",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "quads",
+   "glutes",
+   "calves"
+  ],
+  "equipment": [
+   "sled"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "carry",
+  "log": "distance",
+  "unilateral": false,
+  "steps": [
+   "Đặt tay lên cột xe, tay thẳng hoặc gập.",
+   "Nghiêng người ra trước, lưng phẳng.",
+   "Đẩy bằng bước ngắn, mạnh, gối nâng cao.",
+   "Giữ hông thấp đến hết quãng đường."
+  ],
+  "breathing": "Thở ngắn theo nhịp bước.",
+  "mistakes": [
+   {
+    "error": "Lưng tròn",
+    "fix": "Gồng bụng, hạ hông"
+   },
+   {
+    "error": "Bước quá dài",
+    "fix": "Bước ngắn và nhanh hơn"
+   }
+  ],
+  "safety": "Kiểm tra mặt sàn và đường đẩy không có người.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "không áp dụng",
+    "time": "15–20 m, tạ nặng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "20–30 m",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "20–40 m",
+    "rest": "60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "không áp dụng",
+    "time": "15–20 m",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "sled-pull",
+   "walking-lunge",
+   "treadmill-incline-walk"
+  ],
+  "easier": "sled-pull",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": true
+ },
+ {
+  "id": "sled-pull",
+  "name": "Kéo xe tạ đi lùi",
+  "nameEn": "Backward Sled Pull",
+  "group": "carry",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "calves",
+   "glutes"
+  ],
+  "equipment": [
+   "sled"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "carry",
+  "log": "distance",
+  "unilateral": false,
+  "steps": [
+   "Cầm dây hoặc quai nối xe, tay thẳng.",
+   "Hạ nhẹ hông, thân hơi ngả sau.",
+   "Đi lùi bước ngắn, đạp từ mũi chân tới gót.",
+   "Giữ dây luôn căng đến hết quãng."
+  ],
+  "breathing": "Thở đều theo nhịp bước.",
+  "mistakes": [
+   {
+    "error": "Giật dây bằng tay",
+    "fix": "Giữ tay thẳng, chân làm việc"
+   },
+   {
+    "error": "Đứng thẳng quá",
+    "fix": "Hạ hông để đùi trước tham gia"
+   }
+  ],
+  "safety": "Nhìn đường phía sau, nhờ người canh nếu đông.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "không áp dụng",
+    "time": "15–20 m, tạ nặng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "20–30 m",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "20–40 m",
+    "rest": "60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "không áp dụng",
+    "time": "15–20 m",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "sled-push",
+   "wall-sit",
+   "leg-extension"
+  ],
+  "easier": null,
+  "harder": "sled-push",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": true
+ },
+ {
+  "id": "kettlebell-swing",
+  "name": "Vung tạ ấm",
+  "nameEn": "Kettlebell Swing",
+  "group": "carry",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "lower_back",
+   "abs"
+  ],
+  "equipment": [
+   "kettlebell"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đặt tạ cách chân khoảng 30 cm, đứng rộng bằng vai.",
+   "Gập hông nắm quai, kéo tạ ra sau giữa hai đùi.",
+   "Bật mạnh hông ra trước, để tạ bay lên ngang ngực.",
+   "Để tạ rơi về, gập hông đón khi tay chạm đùi."
+  ],
+  "breathing": "Hít vào khi tạ xuống, thở ra dứt khoát khi bật hông.",
+  "mistakes": [
+   {
+    "error": "Nâng tạ bằng vai",
+    "fix": "Tay chỉ giữ, hông tạo lực"
+   },
+   {
+    "error": "Squat thay vì gập hông",
+    "fix": "Cẳng chân gần thẳng đứng"
+   },
+   {
+    "error": "Ngả sau ở trên",
+    "fix": "Dừng ở tư thế đứng thẳng, siết mông"
+   }
+  ],
+  "safety": "Dọn khoảng trống trước mặt; tay ra mồ hôi thì lau khô.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "cable-pull-through",
+   "kettlebell-deadlift",
+   "hip-thrust"
+  ],
+  "easier": "kettlebell-deadlift",
+  "harder": "power-clean",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "turkish-get-up",
+  "name": "Đứng dậy kiểu Thổ Nhĩ Kỳ",
+  "nameEn": "Turkish Get-Up",
+  "group": "carry",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "delt_side",
+   "abs",
+   "obliques",
+   "glutes"
+  ],
+  "equipment": [
+   "kettlebell"
+  ],
+  "difficulty": 3,
+  "type": "compound",
+  "pattern": "carry",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Nằm ngửa, một tay giữ tạ thẳng lên trần, gối cùng bên gập.",
+   "Lăn lên khuỷu rồi bàn tay đối diện.",
+   "Nâng hông, luồn chân ra sau thành quỳ một gối.",
+   "Đứng lên, mắt nhìn tạ.",
+   "Làm ngược lại từng bước để nằm xuống, rồi đổi bên."
+  ],
+  "breathing": "Thở ra ở mỗi bước khó, hít vào khi dừng giữa các bước.",
+  "mistakes": [
+   {
+    "error": "Bỏ qua các bước trung gian",
+    "fix": "Dừng 1 giây ở mỗi tư thế"
+   },
+   {
+    "error": "Khuỷu chùng",
+    "fix": "Khóa khuỷu, cổ tay thẳng"
+   }
+  ],
+  "safety": "Học không tạ hoặc đặt một chiếc giày trên nắm tay trước.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4–6",
+    "reps": "1–3",
+    "time": "không áp dụng",
+    "rest": "2–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "3–5",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "3–5, không tập tới mệt lả",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "3–5, tạ nhẹ để học kỹ thuật",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "overhead-carry",
+   "kettlebell-press",
+   "bear-crawl"
+  ],
+  "easier": "overhead-carry",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "bear-crawl",
+  "name": "Bò gấu",
+  "nameEn": "Bear Crawl",
+  "group": "carry",
+  "primary": [
+   "full_body"
+  ],
+  "secondary": [
+   "abs",
+   "delt_front",
+   "quads"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "carry",
+  "log": "distance",
+  "unilateral": false,
+  "steps": [
+   "Quỳ bốn điểm, nhấc gối khỏi sàn 3–5 cm.",
+   "Di chuyển tay và chân đối diện cùng lúc.",
+   "Giữ lưng phẳng, hông thấp.",
+   "Bò hết quãng đường rồi đổi hướng."
+  ],
+  "breathing": "Thở đều, không nín.",
+  "mistakes": [
+   {
+    "error": "Mông chổng cao",
+    "fix": "Hạ gối gần sàn"
+   },
+   {
+    "error": "Bước quá dài",
+    "fix": "Bước ngắn 15–20 cm"
+   }
+  ],
+  "safety": "Đau cổ tay thì nắm bàn tay hoặc rút ngắn quãng đường.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "không áp dụng",
+    "time": "15–20 m, tạ nặng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "20–30 m",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "20–40 m",
+    "rest": "60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "không áp dụng",
+    "time": "15–20 m",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "mountain-climber",
+   "plank",
+   "inchworm"
+  ],
+  "easier": "bird-dog",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ }
+]

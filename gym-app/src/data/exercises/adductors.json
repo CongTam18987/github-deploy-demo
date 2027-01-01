@@ -1,0 +1,465 @@
+[
+ {
+  "id": "machine-hip-adduction",
+  "name": "Ép đùi trong trên máy",
+  "nameEn": "Machine Hip Adduction",
+  "group": "adductors",
+  "primary": [
+   "adductors"
+  ],
+  "secondary": [
+   "glutes"
+  ],
+  "equipment": [
+   "hip_adab"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Ngồi sát lưng ghế, đặt mặt trong đùi vào hai đệm.",
+   "Chỉnh độ mở vừa đủ căng, không đau.",
+   "Ép hai đùi lại với nhau.",
+   "Giữ 1 giây rồi mở chậm."
+  ],
+  "breathing": "Thở ra khi ép, hít vào khi mở.",
+  "mistakes": [
+   {
+    "error": "Mở quá rộng ngay hiệp đầu",
+    "fix": "Tăng độ mở từng nấc sau khi ấm người"
+   },
+   {
+    "error": "Thả tạ nhanh",
+    "fix": "Đếm 3 giây khi mở"
+   }
+  ],
+  "safety": "Đau háng thì dừng và giảm độ mở.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "cable-hip-adduction",
+   "copenhagen-plank",
+   "sumo-squat"
+  ],
+  "easier": null,
+  "harder": "copenhagen-plank",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "machine-hip-abduction",
+  "name": "Mở đùi ngoài trên máy",
+  "nameEn": "Machine Hip Abduction",
+  "group": "adductors",
+  "primary": [
+   "abductors"
+  ],
+  "secondary": [
+   "glutes"
+  ],
+  "equipment": [
+   "hip_adab"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Ngồi sát ghế, mặt ngoài đùi tựa vào đệm.",
+   "Nắm tay vịn, gồng bụng.",
+   "Đẩy hai đùi ra ngoài.",
+   "Giữ 1 giây rồi khép chậm."
+  ],
+  "breathing": "Thở ra khi mở, hít vào khi khép.",
+  "mistakes": [
+   {
+    "error": "Lắc người lấy đà",
+    "fix": "Tựa lưng chắc và giảm tạ"
+   },
+   {
+    "error": "Để tạ chạm nhau mỗi lần",
+    "fix": "Dừng ngay trước khi tạ chạm"
+   }
+  ],
+  "safety": "Hơi nghiêng thân ra trước nếu muốn mông tham gia nhiều hơn.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "cable-hip-abduction",
+   "band-lateral-walk",
+   "curtsy-lunge"
+  ],
+  "easier": "band-lateral-walk",
+  "harder": "cable-hip-abduction",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "cable-hip-adduction",
+  "name": "Khép đùi với cáp",
+  "nameEn": "Cable Hip Adduction",
+  "group": "adductors",
+  "primary": [
+   "adductors"
+  ],
+  "secondary": [
+   "abs"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Gắn đai cổ chân vào ròng rọc thấp, đứng nghiêng, chân gần máy đeo đai.",
+   "Vịn cột, đứng vững trên chân xa máy.",
+   "Kéo chân gần khép vào trước chân trụ.",
+   "Mở ra chậm rồi đổi bên."
+  ],
+  "breathing": "Thở ra khi khép, hít vào khi mở.",
+  "mistakes": [
+   {
+    "error": "Nghiêng hông theo cáp",
+    "fix": "Đứng thẳng, gồng bụng"
+   },
+   {
+    "error": "Vung chân",
+    "fix": "Giảm tạ"
+   }
+  ],
+  "safety": "Chân trụ hơi chùng gối để giữ thăng bằng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "machine-hip-adduction",
+   "copenhagen-plank",
+   "sumo-squat"
+  ],
+  "easier": "machine-hip-adduction",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "cable-hip-abduction",
+  "name": "Dạng chân với cáp",
+  "nameEn": "Cable Hip Abduction",
+  "group": "adductors",
+  "primary": [
+   "abductors"
+  ],
+  "secondary": [
+   "glutes"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 2,
+  "type": "isolation",
+  "pattern": "squat",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Gắn đai vào cổ chân phía xa máy, ròng rọc thấp.",
+   "Đứng thẳng, vịn nhẹ cột.",
+   "Đưa chân sang ngang khoảng 30–40°.",
+   "Hạ về chậm, xong thì đổi bên."
+  ],
+  "breathing": "Thở ra khi đưa chân ra, hít vào khi về.",
+  "mistakes": [
+   {
+    "error": "Nghiêng thân để nâng cao hơn",
+    "fix": "Giữ thân thẳng, nâng thấp lại"
+   },
+   {
+    "error": "Xoay mũi chân lên",
+    "fix": "Giữ mũi chân hướng ra trước"
+   }
+  ],
+  "safety": "Đứng trên bục thấp nếu chân chạm sàn.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "machine-hip-abduction",
+   "band-lateral-walk",
+   "curtsy-lunge"
+  ],
+  "easier": "machine-hip-abduction",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "band-lateral-walk",
+  "name": "Đi ngang với dây vòng",
+  "nameEn": "Banded Lateral Walk",
+  "group": "adductors",
+  "primary": [
+   "abductors"
+  ],
+  "secondary": [
+   "glutes"
+  ],
+  "equipment": [
+   "band"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "squat",
+  "log": "reps",
+  "unilateral": true,
+  "steps": [
+   "Đeo dây vòng trên gối hoặc quanh cổ chân.",
+   "Hạ nhẹ hông, chân rộng bằng hông.",
+   "Bước ngang từng bước, giữ dây luôn căng.",
+   "Đủ số bước thì đi ngược lại."
+  ],
+  "breathing": "Thở đều theo nhịp bước.",
+  "mistakes": [
+   {
+    "error": "Kéo lê chân sau",
+    "fix": "Nhấc và đặt chân có kiểm soát"
+   },
+   {
+    "error": "Người nhấp nhô",
+    "fix": "Giữ hông ở cùng độ cao"
+   }
+  ],
+  "safety": "Đặt dây trên gối nếu thấy căng gối.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "machine-hip-abduction",
+   "cable-hip-abduction",
+   "donkey-kick"
+  ],
+  "easier": null,
+  "harder": "machine-hip-abduction",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "copenhagen-plank",
+  "name": "Plank Copenhagen",
+  "nameEn": "Copenhagen Plank",
+  "group": "adductors",
+  "primary": [
+   "adductors"
+  ],
+  "secondary": [
+   "obliques",
+   "abs"
+  ],
+  "equipment": [
+   "bench_flat"
+  ],
+  "difficulty": 3,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "time",
+  "unilateral": true,
+  "steps": [
+   "Nằm nghiêng, chống khuỷu dưới vai.",
+   "Đặt mặt trong gối hoặc cổ chân trên lên ghế.",
+   "Nâng hông thẳng hàng, chân dưới nhấc khỏi sàn.",
+   "Giữ hết thời gian rồi đổi bên."
+  ],
+  "breathing": "Thở đều, không nín.",
+  "mistakes": [
+   {
+    "error": "Hông võng xuống",
+    "fix": "Đặt gối lên ghế thay vì cổ chân"
+   },
+   {
+    "error": "Vai nhô lên tai",
+    "fix": "Đẩy khuỷu xuống sàn"
+   }
+  ],
+  "safety": "Đùi trong dễ căng cơ; bắt đầu 10–15 giây.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "không áp dụng",
+    "time": "20–40 giây, biến thể khó",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "30–60 giây",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "30–45 giây",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "không áp dụng",
+    "time": "15–30 giây",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "side-plank",
+   "machine-hip-adduction",
+   "cable-hip-adduction"
+  ],
+  "easier": "side-plank",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ }
+]

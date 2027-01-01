@@ -1,0 +1,740 @@
+[
+ {
+  "id": "barbell",
+  "name": "Tạ đòn",
+  "nameEn": "Barbell",
+  "category": "free",
+  "purpose": "Thanh dài dùng cho các bài nặng hai tay như squat, đẩy ngực, deadlift. Thanh Olympic tiêu chuẩn nặng 20 kg, thanh nhỏ thường 15 kg hoặc 10 kg.",
+  "setup": [
+   "Kiểm tra cân nặng thanh trước khi cộng tạ",
+   " nếu không có nhãn hãy hỏi nhân viên.",
+   "Lắp bánh tạ hai bên bằng nhau, bánh lớn vào trước.",
+   "Khóa vòng chặn hai đầu, trừ khi đẩy ngực một mình không có thanh an toàn.",
+   "Tháo tạ luân phiên từng bên để thanh không lật."
+  ],
+  "mistakes": [
+   "Quên cộng trọng lượng thanh khi ghi tạ.",
+   "Tháo hết một bên trước khiến thanh bật lên.",
+   "Nắm lệch tâm, nên nhìn vạch nhám để canh hai tay."
+  ]
+ },
+ {
+  "id": "dumbbell",
+  "name": "Tạ đơn",
+  "nameEn": "Dumbbell",
+  "category": "free",
+  "purpose": "Tạ cầm một tay, cho phép hai bên làm việc độc lập và biên độ rộng hơn tạ đòn.",
+  "setup": [
+   "Chọn cặp cùng số cân, đọc số khắc ở đầu tạ.",
+   "Tạ vặn ốc: siết chặt khóa hai đầu trước mỗi hiệp.",
+   "Nhấc từ giá bằng lực chân, lưng thẳng."
+  ],
+  "mistakes": [
+   "Thả rơi tạ xuống sàn từ trên cao.",
+   "Dùng đà thân người khi tạ quá nặng.",
+   "Cầm lệch về một đầu làm cổ tay nghiêng."
+  ]
+ },
+ {
+  "id": "kettlebell",
+  "name": "Tạ ấm",
+  "nameEn": "Kettlebell",
+  "category": "free",
+  "purpose": "Tạ có quai, trọng tâm nằm dưới tay cầm. Hợp với bài vung, xách, đẩy một tay và bài toàn thân.",
+  "setup": [
+   "Chọn loại có đáy phẳng, quai không sắc cạnh.",
+   "Lau khô tay và quai trước khi vung.",
+   "Khi đẩy lên vai, đặt quai chéo lòng bàn tay, cổ tay thẳng."
+  ],
+  "mistakes": [
+   "Nắm quai quá chặt khi vung gây phồng rộp tay.",
+   "Để tạ đập vào cẳng tay khi đưa lên vai.",
+   "Đứng gần người khác khi vung."
+  ]
+ },
+ {
+  "id": "ez_bar",
+  "name": "Thanh EZ",
+  "nameEn": "EZ Curl Bar",
+  "category": "free",
+  "purpose": "Thanh ngắn uốn hình chữ W giúp cổ tay và khuỷu ở góc dễ chịu hơn khi cuốn tay và duỗi tay sau.",
+  "setup": [
+   "Thanh thường nặng 7–10 kg, kiểm tra trước khi ghi.",
+   "Nắm đối xứng ở hai đoạn nghiêng giống nhau.",
+   "Khóa chặn hai đầu vì thanh dễ nghiêng."
+  ],
+  "mistakes": [
+   "Quên khóa chặn khiến bánh tạ trượt.",
+   "Nắm lệch hai bên.",
+   "Lấy mức tạ của thanh thẳng áp dụng y nguyên."
+  ]
+ },
+ {
+  "id": "trap_bar",
+  "name": "Trap bar",
+  "nameEn": "Trap Bar / Hex Bar",
+  "category": "free",
+  "purpose": "Khung lục giác để đứng vào giữa. Tải nằm sát trọng tâm cơ thể nên dễ học deadlift và nhún vai.",
+  "setup": [
+   "Kiểm tra cân nặng khung, thường 20–30 kg.",
+   "Đứng chính giữa, nắm đúng giữa tay cầm.",
+   "Chọn tay cầm cao nếu hông hoặc lưng chưa đủ linh hoạt."
+  ],
+  "mistakes": [
+   "Nắm lệch trước sau làm khung chúi.",
+   "Bước ra khỏi khung khi chưa đặt tạ xuống."
+  ]
+ },
+ {
+  "id": "plates",
+  "name": "Bánh tạ",
+  "nameEn": "Weight Plates",
+  "category": "free",
+  "purpose": "Lắp vào thanh để tăng tải, hoặc dùng trực tiếp cho bài nâng trước, kẹp tay và xoay thân.",
+  "setup": [
+   "Xem đơn vị trên bánh: kg hay lb.",
+   "Cất bánh lên giá theo thứ tự nặng ở dưới.",
+   "Dùng bánh cao su (bumper) cho cử tạ và deadlift."
+  ],
+  "mistakes": [
+   "Lẫn bánh lb với bánh kg.",
+   "Để bánh tạ dưới lối đi.",
+   "Lắp bánh nhỏ trong, bánh lớn ngoài."
+  ]
+ },
+ {
+  "id": "smith",
+  "name": "Máy Smith",
+  "nameEn": "Smith Machine",
+  "category": "machine",
+  "purpose": "Thanh tạ chạy trên ray cố định, có nhiều khấc móc. Giúp tập gần ngưỡng khi không có người đỡ.",
+  "setup": [
+   "Kiểm tra trọng lượng khởi điểm của thanh vì mỗi máy khác nhau.",
+   "Cài hai chốt an toàn ngay dưới điểm thấp nhất của bài.",
+   "Canh ghế hoặc vị trí chân với thanh không tạ.",
+   "Xoay cổ tay để mở, xoay ngược để móc vào khấc."
+  ],
+  "mistakes": [
+   "Không cài chốt an toàn.",
+   "Đứng thẳng dưới thanh như squat tự do làm gót nhấc.",
+   "Chỉ móc được một bên rồi buông tay."
+  ]
+ },
+ {
+  "id": "cable",
+  "name": "Máy cáp đôi",
+  "nameEn": "Cable Machine",
+  "category": "machine",
+  "purpose": "Hai cột ròng rọc chỉnh được độ cao, tạo lực căng đều suốt biên độ. Dùng cho hầu hết nhóm cơ.",
+  "setup": [
+   "Rút chốt, trượt ròng rọc tới độ cao cần, thả chốt và lắc thử.",
+   "Gắn tay cầm phù hợp, kiểm tra móc đã khóa.",
+   "Cắm chốt chọn tạ vào hết lỗ.",
+   "Bước ra đủ xa để cáp căng ngay từ đầu."
+  ],
+  "mistakes": [
+   "Chốt ròng rọc chưa vào khấc.",
+   "Thả rơi chồng tạ.",
+   "Đứng quá gần khiến cáp chùng ở cuối nhịp."
+  ]
+ },
+ {
+  "id": "lat_pulldown",
+  "name": "Máy kéo xô",
+  "nameEn": "Lat Pulldown Machine",
+  "category": "machine",
+  "purpose": "Kéo thanh từ trên xuống để tập xô và lưng, phù hợp khi chưa hít xà được.",
+  "setup": [
+   "Chỉnh đệm đùi chạm sát đùi khi bàn chân đặt phẳng.",
+   "Chọn thanh hoặc tay cầm, kiểm tra móc.",
+   "Đứng lên nắm thanh rồi ngồi xuống cùng thanh."
+  ],
+  "mistakes": [
+   "Đệm đùi lỏng làm người bị nhấc lên.",
+   "Kéo thanh ra sau gáy.",
+   "Buông thanh khi chồng tạ chưa hạ."
+  ]
+ },
+ {
+  "id": "seated_row",
+  "name": "Máy chèo cáp ngồi",
+  "nameEn": "Seated Cable Row",
+  "category": "machine",
+  "purpose": "Kéo ngang để tập lưng giữa, xô và cải thiện tư thế vai.",
+  "setup": [
+   "Đặt cả bàn chân lên bàn đỡ, gối hơi chùng.",
+   "Chọn tay cầm hẹp hoặc thanh rộng.",
+   "Gập gối tiến lên lấy tay cầm rồi mới duỗi chân lùi ra."
+  ],
+  "mistakes": [
+   "Gù lưng để với tay cầm.",
+   "Ngả người ra sau quá nhiều.",
+   "Khóa cứng gối."
+  ]
+ },
+ {
+  "id": "chest_press",
+  "name": "Máy đẩy ngực",
+  "nameEn": "Chest Press Machine",
+  "category": "machine",
+  "purpose": "Đẩy ngang với quỹ đạo cố định, an toàn khi tập một mình.",
+  "setup": [
+   "Chỉnh ghế để tay cầm ngang giữa ngực.",
+   "Chỉnh điểm bắt đầu sao cho vai không bị kéo ra sau.",
+   "Dùng bàn đạp hỗ trợ ở nhịp đầu nếu có."
+  ],
+  "mistakes": [
+   "Ghế quá thấp làm vai nhô.",
+   "Lưng rời đệm khi đẩy.",
+   "Để tạ va nhau mỗi lần."
+  ]
+ },
+ {
+  "id": "pec_deck",
+  "name": "Máy pec deck",
+  "nameEn": "Pec Deck",
+  "category": "machine",
+  "purpose": "Ép ngực theo vòng cung; quay mặt vào đệm thì tập vai sau.",
+  "setup": [
+   "Chỉnh ghế để khuỷu hoặc tay cầm ngang vai.",
+   "Chọn khấc giới hạn biên độ của tay máy.",
+   "Đổi khấc ra sau khi tập vai sau."
+  ],
+  "mistakes": [
+   "Mở quá sâu gây căng trước vai.",
+   "Dùng đà thân người.",
+   "Quên đổi khấc khi chuyển bài."
+  ]
+ },
+ {
+  "id": "shoulder_press",
+  "name": "Máy đẩy vai",
+  "nameEn": "Shoulder Press Machine",
+  "category": "machine",
+  "purpose": "Đẩy thẳng lên với lưng được đỡ, dễ kiểm soát hơn tạ tự do.",
+  "setup": [
+   "Chỉnh ghế để tay cầm ngang vai hoặc cằm.",
+   "Tựa sát lưng và đặt chân phẳng.",
+   "Ưu tiên tay cầm song song nếu vai khó chịu."
+  ],
+  "mistakes": [
+   "Ngồi quá cao nên biên độ quá ngắn.",
+   "Ưỡn lưng rời đệm.",
+   "Nhún vai khi đẩy."
+  ]
+ },
+ {
+  "id": "leg_press",
+  "name": "Máy đạp đùi",
+  "nameEn": "Leg Press",
+  "category": "machine",
+  "purpose": "Đạp bàn tải bằng hai chân với lưng được đỡ. Hợp để tăng khối lượng tập chân mà ít đòi hỏi thăng bằng.",
+  "setup": [
+   "Chỉnh lưng ghế để hông không cuộn lên ở điểm thấp.",
+   "Đặt chân giữa bàn đạp, rộng bằng vai.",
+   "Cài cữ chặn dưới rồi mới mở chốt an toàn.",
+   "Đóng chốt trước khi rời máy."
+  ],
+  "mistakes": [
+   "Hạ quá sâu làm lưng dưới cong.",
+   "Khóa bật gối với tạ nặng.",
+   "Chất tạ nặng nhưng chỉ đạp vài cm."
+  ]
+ },
+ {
+  "id": "hack_squat",
+  "name": "Máy hack squat",
+  "nameEn": "Hack Squat Machine",
+  "category": "machine",
+  "purpose": "Squat trên ray nghiêng với lưng tựa đệm, dồn tải vào đùi trước.",
+  "setup": [
+   "Vai sát đệm vai, lưng và hông áp đệm.",
+   "Đặt chân giữa bàn, chỉnh cao thấp theo cảm giác gối.",
+   "Duỗi chân rồi gạt chốt an toàn."
+  ],
+  "mistakes": [
+   "Mông rời đệm ở đáy.",
+   "Quên gạt chốt trước khi bước ra.",
+   "Gối chụm vào trong."
+  ]
+ },
+ {
+  "id": "leg_extension",
+  "name": "Máy đá đùi trước",
+  "nameEn": "Leg Extension",
+  "category": "machine",
+  "purpose": "Duỗi gối ở tư thế ngồi để tập riêng đùi trước.",
+  "setup": [
+   "Chỉnh lưng ghế cho gối trùng trục quay.",
+   "Đệm chân nằm ngay trên cổ chân.",
+   "Chọn góc bắt đầu không gây đau gối."
+  ],
+  "mistakes": [
+   "Trục gối lệch với trục máy.",
+   "Đá mạnh lấy đà.",
+   "Nhấc mông khỏi ghế."
+  ]
+ },
+ {
+  "id": "lying_leg_curl",
+  "name": "Máy cuốn đùi sau nằm",
+  "nameEn": "Lying Leg Curl",
+  "category": "machine",
+  "purpose": "Gập gối ở tư thế nằm sấp để tập đùi sau.",
+  "setup": [
+   "Gối nằm ngay ngoài mép đệm, trùng trục quay.",
+   "Đệm chân đặt trên gân gót.",
+   "Nắm tay vịn và ép hông xuống."
+  ],
+  "mistakes": [
+   "Hông nhấc khỏi đệm.",
+   "Đệm đè lên bắp chân quá cao.",
+   "Thả rơi tạ."
+  ]
+ },
+ {
+  "id": "seated_leg_curl",
+  "name": "Máy cuốn đùi sau ngồi",
+  "nameEn": "Seated Leg Curl",
+  "category": "machine",
+  "purpose": "Gập gối khi ngồi; đùi sau làm việc ở độ dài lớn hơn so với bản nằm.",
+  "setup": [
+   "Chỉnh lưng ghế cho gối trùng trục quay.",
+   "Kẹp đệm đùi vừa khít.",
+   "Chỉnh đệm chân ngay trên gót."
+  ],
+  "mistakes": [
+   "Đệm đùi lỏng.",
+   "Ngồi trượt về trước.",
+   "Duỗi chân bật nhanh."
+  ]
+ },
+ {
+  "id": "hip_adab",
+  "name": "Máy ép/mở đùi",
+  "nameEn": "Hip Adduction/Abduction",
+  "category": "machine",
+  "purpose": "Tập đùi trong khi khép và phần ngoài hông khi mở. Nhiều phòng tập có hai máy riêng.",
+  "setup": [
+   "Xoay đệm vào trong để tập mở đùi, ra ngoài để tập ép đùi.",
+   "Chỉnh độ mở bằng cần gạt bên ghế.",
+   "Ngồi sát lưng, tay nắm vịn."
+  ],
+  "mistakes": [
+   "Mở rộng quá mức khi chưa ấm người.",
+   "Dùng đà thân.",
+   "Để tạ va nhau liên tục."
+  ]
+ },
+ {
+  "id": "hip_thrust",
+  "name": "Máy hip thrust",
+  "nameEn": "Hip Thrust Machine",
+  "category": "machine",
+  "purpose": "Đẩy hông có đai hoặc đệm cố định, tập mông mà không phải kê thanh tạ.",
+  "setup": [
+   "Lưng trên tựa giữa đệm.",
+   "Đặt chân để gối gập 90° ở điểm cao.",
+   "Cài đai sát nếp hông rồi mở chốt."
+  ],
+  "mistakes": [
+   "Chân đặt quá xa.",
+   "Ưỡn lưng dưới ở điểm cao.",
+   "Ra khỏi máy khi chưa đóng chốt."
+  ]
+ },
+ {
+  "id": "calf_machine",
+  "name": "Máy bắp chân",
+  "nameEn": "Calf Raise Machine",
+  "category": "machine",
+  "purpose": "Nhón gót có tải, dạng đứng hoặc ngồi.",
+  "setup": [
+   "Chỉnh đệm vai hoặc đệm đùi để gót hạ được hết.",
+   "Đặt nửa trước bàn chân lên bậc.",
+   "Mở chốt an toàn sau khi đã vào vị trí."
+  ],
+  "mistakes": [
+   "Nhún nhanh, biên độ ngắn.",
+   "Gập gối lấy đà.",
+   "Quên cài chốt khi ra."
+  ]
+ },
+ {
+  "id": "assisted_machine",
+  "name": "Máy hỗ trợ hít xà/dips",
+  "nameEn": "Assisted Pull-Up/Dip Machine",
+  "category": "machine",
+  "purpose": "Đệm gối đẩy bạn lên để giảm trọng lượng phải nâng. Tạ càng lớn thì bài càng nhẹ.",
+  "setup": [
+   "Chọn mức hỗ trợ trước khi bước lên.",
+   "Nắm tay cầm rồi mới đặt từng gối lên đệm.",
+   "Khi xong, bước về bậc từng chân."
+  ],
+  "mistakes": [
+   "Nhảy khỏi đệm làm đệm bật mạnh.",
+   "Hiểu nhầm tạ nặng là bài khó hơn.",
+   "Giữ nguyên mức hỗ trợ quá lâu."
+  ]
+ },
+ {
+  "id": "ab_crunch",
+  "name": "Máy gập bụng",
+  "nameEn": "Ab Crunch Machine",
+  "category": "machine",
+  "purpose": "Gập thân có tải để tập bụng, dễ tăng mức tạ từng chút.",
+  "setup": [
+   "Chỉnh ghế để trục máy ngang bụng.",
+   "Đệm tựa vào ngực hoặc khuỷu.",
+   "Chân cố định sau đệm chân."
+  ],
+  "mistakes": [
+   "Kéo bằng tay và cổ.",
+   "Chọn tạ quá nặng nên gập bằng hông.",
+   "Thả tạ nhanh."
+  ]
+ },
+ {
+  "id": "power_rack",
+  "name": "Power rack",
+  "nameEn": "Power Rack",
+  "category": "rack",
+  "purpose": "Khung có móc đỡ và thanh an toàn, nơi tập squat và đẩy nặng khi không có người đỡ.",
+  "setup": [
+   "Đặt móc đỡ thấp hơn vị trí thanh khoảng 5 cm để nhấc ra dễ dàng.",
+   "Đặt hai thanh an toàn cùng mức, ngay dưới điểm thấp nhất của bài.",
+   "Lắc thử móc và thanh an toàn.",
+   "Tập thử một lần với thanh không."
+  ],
+  "mistakes": [
+   "Không dùng thanh an toàn.",
+   "Móc đặt quá cao phải nhón gót lấy thanh.",
+   "Hai bên lệch nấc."
+  ]
+ },
+ {
+  "id": "bench_flat",
+  "name": "Ghế phẳng",
+  "nameEn": "Flat Bench",
+  "category": "rack",
+  "purpose": "Ghế nằm ngang cho bài đẩy, chèo tựa và dips ghế.",
+  "setup": [
+   "Đặt trên sàn bằng, không trơn.",
+   "Kê sát tường khi dùng làm điểm tựa lưng hoặc gác chân.",
+   "Lau khô mồ hôi trước khi tập."
+  ],
+  "mistakes": [
+   "Đặt ghế lệch tâm với thanh.",
+   "Dùng ghế lung lay."
+  ]
+ },
+ {
+  "id": "bench_incline",
+  "name": "Ghế dốc lên",
+  "nameEn": "Incline Bench",
+  "category": "rack",
+  "purpose": "Ghế chỉnh được góc lưng. Góc 30° cho ngực trên, 75–85° cho đẩy vai. Đa số ghế này cũng hạ được về phẳng.",
+  "setup": [
+   "Kéo chốt, nâng lưng ghế tới nấc cần, thả chốt và ấn thử.",
+   "Nâng nhẹ phần đệm ngồi để không bị trượt.",
+   "Chọn 30° cho ngực trên."
+  ],
+  "mistakes": [
+   "Dựng quá 45° khi tập ngực trên.",
+   "Chốt chưa vào khấc."
+  ]
+ },
+ {
+  "id": "bench_decline",
+  "name": "Ghế dốc xuống",
+  "nameEn": "Decline Bench",
+  "category": "rack",
+  "purpose": "Ghế có đệm khóa chân, đầu thấp hơn hông. Dùng cho ngực dưới và gập bụng.",
+  "setup": [
+   "Chỉnh đệm khóa chân sát cổ chân.",
+   "Chọn độ dốc nhẹ 15–20° khi mới tập.",
+   "Nhờ người đưa tạ nếu tập nặng."
+  ],
+  "mistakes": [
+   "Ngồi dậy quá nhanh gây choáng.",
+   "Để chân lỏng trong đệm."
+  ]
+ },
+ {
+  "id": "preacher_bench",
+  "name": "Ghế preacher",
+  "nameEn": "Preacher Bench",
+  "category": "rack",
+  "purpose": "Đệm nghiêng đỡ cánh tay, hạn chế dùng đà khi cuốn tay trước.",
+  "setup": [
+   "Chỉnh ghế để nách sát mép trên đệm.",
+   "Cả cánh tay áp vào đệm.",
+   "Đặt thanh trên giá trước khi ngồi."
+  ],
+  "mistakes": [
+   "Ngồi quá thấp làm vai nhún.",
+   "Bật thẳng khuỷu ở điểm dưới."
+  ]
+ },
+ {
+  "id": "back_extension_bench",
+  "name": "Ghế lưng dưới",
+  "nameEn": "Back Extension Bench",
+  "category": "rack",
+  "purpose": "Ghế 45° khóa chân để tập lưng dưới, mông và đùi sau.",
+  "setup": [
+   "Chỉnh mép đệm ngay dưới nếp hông để gập được tự do.",
+   "Khóa gót chắc vào đệm.",
+   "Thử vài lần không tạ."
+  ],
+  "mistakes": [
+   "Đệm quá cao chặn hông.",
+   "Ưỡn lưng quá mức ở điểm cao."
+  ]
+ },
+ {
+  "id": "pullup_bar",
+  "name": "Xà đơn",
+  "nameEn": "Pull-Up Bar",
+  "category": "rack",
+  "purpose": "Treo người để hít xà, tập bụng và lực nắm.",
+  "setup": [
+   "Kiểm tra xà gắn chắc và chịu được trọng lượng của bạn.",
+   "Kê bục để lên xuống.",
+   "Lau khô tay hoặc dùng phấn."
+  ],
+  "mistakes": [
+   "Nhảy thả người từ trên cao.",
+   "Dùng xà gắn cửa chưa siết chặt."
+  ]
+ },
+ {
+  "id": "dip_bars",
+  "name": "Xà kép",
+  "nameEn": "Dip Bars",
+  "category": "rack",
+  "purpose": "Hai thanh song song cho dips, L-sit và nâng gối.",
+  "setup": [
+   "Chọn khoảng cách hơi rộng hơn vai.",
+   "Bước từ bậc lên, khóa khuỷu trước khi nhấc chân.",
+   "Kiểm tra khung không lắc."
+  ],
+  "mistakes": [
+   "Hạ quá sâu làm căng trước vai.",
+   "Lấy khung nhẹ dễ lật."
+  ]
+ },
+ {
+  "id": "treadmill",
+  "name": "Máy chạy bộ",
+  "nameEn": "Treadmill",
+  "category": "cardio",
+  "purpose": "Đi bộ hoặc chạy với tốc độ và độ dốc chỉnh được.",
+  "setup": [
+   "Kẹp dây an toàn vào áo.",
+   "Đứng hai bên băng khi khởi động máy.",
+   "Tăng tốc từng nấc nhỏ.",
+   "Giảm tốc dần trước khi dừng."
+  ],
+  "mistakes": [
+   "Vịn tay suốt buổi.",
+   "Nhảy khỏi băng đang chạy.",
+   "Chạy sát mép trước."
+  ]
+ },
+ {
+  "id": "bike",
+  "name": "Xe đạp tập",
+  "nameEn": "Stationary Bike",
+  "category": "cardio",
+  "purpose": "Cardio ít va đập lên gối và cổ chân.",
+  "setup": [
+   "Yên cao ngang hông khi đứng cạnh.",
+   "Gối gập khoảng 25–30° ở điểm thấp nhất.",
+   "Tay cầm ngang hoặc cao hơn yên nếu lưng khó chịu."
+  ],
+  "mistakes": [
+   "Yên quá thấp.",
+   "Lực cản quá nhẹ nên người xóc."
+  ]
+ },
+ {
+  "id": "elliptical",
+  "name": "Máy elliptical",
+  "nameEn": "Elliptical",
+  "category": "cardio",
+  "purpose": "Chuyển động tròn, phối hợp tay chân, ít va đập.",
+  "setup": [
+   "Bước lên từng chân, nắm tay vịn cố định trước.",
+   "Chọn lực cản nhẹ rồi tăng dần.",
+   "Chờ bàn đạp dừng mới xuống."
+  ],
+  "mistakes": [
+   "Dồn người lên tay cầm.",
+   "Nhón mũi chân suốt buổi."
+  ]
+ },
+ {
+  "id": "rower",
+  "name": "Máy chèo",
+  "nameEn": "Rowing Machine",
+  "category": "cardio",
+  "purpose": "Cardio toàn thân, chủ yếu từ lực chân.",
+  "setup": [
+   "Cài quai ngang khớp ngón chân.",
+   "Đặt cần gió mức 3–5 khi mới tập.",
+   "Theo thứ tự chân, thân, tay."
+  ],
+  "mistakes": [
+   "Kéo tay trước khi đạp chân.",
+   "Gù lưng.",
+   "Chỉnh cần gió tối đa ngay từ đầu."
+  ]
+ },
+ {
+  "id": "stair_climber",
+  "name": "Máy leo cầu thang",
+  "nameEn": "Stair Climber",
+  "category": "cardio",
+  "purpose": "Bậc thang chạy liên tục, tập mông, đùi và tim phổi.",
+  "setup": [
+   "Bắt đầu tốc độ thấp, tay chạm nhẹ tay vịn.",
+   "Đặt gần hết bàn chân lên bậc.",
+   "Nhấn dừng và đợi bậc đứng yên."
+  ],
+  "mistakes": [
+   "Chống cả người lên tay vịn.",
+   "Bước bằng mũi chân."
+  ]
+ },
+ {
+  "id": "band",
+  "name": "Dây kháng lực",
+  "nameEn": "Resistance Band",
+  "category": "accessory",
+  "purpose": "Dây cao su tạo lực cản tăng dần khi kéo dài; nhẹ, dễ mang theo.",
+  "setup": [
+   "Kiểm tra vết nứt trước mỗi buổi.",
+   "Neo vào điểm cố định, tránh cạnh sắc.",
+   "Chọn độ dày theo số lần có thể kiểm soát."
+  ],
+  "mistakes": [
+   "Để dây bật về.",
+   "Kéo dây hướng thẳng vào mặt.",
+   "Dùng dây quá nặng làm cụt biên độ."
+  ]
+ },
+ {
+  "id": "trx",
+  "name": "Dây TRX",
+  "nameEn": "Suspension Trainer",
+  "category": "accessory",
+  "purpose": "Hai dây treo dùng trọng lượng cơ thể; đổi độ khó bằng góc nghiêng.",
+  "setup": [
+   "Neo cao khoảng 2,1–2,7 m và kéo thử bằng cả trọng lượng.",
+   "Chỉnh hai dây dài bằng nhau.",
+   "Bước chân để đổi độ khó."
+  ],
+  "mistakes": [
+   "Để dây chùng giữa hiệp.",
+   "Dây cọ vào tay khi đẩy.",
+   "Võng hông."
+  ]
+ },
+ {
+  "id": "swiss_ball",
+  "name": "Bóng tập",
+  "nameEn": "Swiss Ball",
+  "category": "accessory",
+  "purpose": "Bề mặt không ổn định cho bài bụng, đùi sau và đẩy nhẹ.",
+  "setup": [
+   "Chọn cỡ sao cho ngồi lên gối gập 90°.",
+   "Bơm căng, dùng loại chống nổ.",
+   "Tập trên thảm, tránh vật sắc."
+  ],
+  "mistakes": [
+   "Dùng tạ nặng trên bóng.",
+   "Bóng non hơi."
+  ]
+ },
+ {
+  "id": "ab_wheel",
+  "name": "Con lăn bụng",
+  "nameEn": "Ab Wheel",
+  "category": "accessory",
+  "purpose": "Bài chống ưỡn lưng rất khó cho cơ bụng.",
+  "setup": [
+   "Quỳ trên đệm dày.",
+   "Bắt đầu bằng quãng lăn ngắn.",
+   "Tập trước tường để chặn biên độ."
+  ],
+  "mistakes": [
+   "Võng lưng khi lăn xa.",
+   "Tập khi chưa giữ được plank 45 giây."
+  ]
+ },
+ {
+  "id": "plyo_box",
+  "name": "Hộp nhảy",
+  "nameEn": "Plyo Box",
+  "category": "accessory",
+  "purpose": "Hộp chắc để bật nhảy, bước lên và squat ngồi hộp.",
+  "setup": [
+   "Chọn mặt chiều cao phù hợp, ưu tiên hộp xốp cho bật nhảy.",
+   "Đặt trên sàn không trơn.",
+   "Kiểm tra hộp không lắc."
+  ],
+  "mistakes": [
+   "Chọn hộp quá cao.",
+   "Nhảy lùi xuống sàn."
+  ]
+ },
+ {
+  "id": "jump_rope",
+  "name": "Dây nhảy",
+  "nameEn": "Jump Rope",
+  "category": "accessory",
+  "purpose": "Cardio gọn nhẹ, luyện nhịp chân và bắp chân.",
+  "setup": [
+   "Giẫm giữa dây, hai đầu dây chạm ngang nách.",
+   "Nhảy trên sàn gỗ hoặc thảm cao su.",
+   "Mang giày có đệm."
+  ],
+  "mistakes": [
+   "Nhảy quá cao.",
+   "Xoay dây bằng cả cánh tay."
+  ]
+ },
+ {
+  "id": "sled",
+  "name": "Xe đẩy tạ (sled)",
+  "nameEn": "Sled",
+  "category": "accessory",
+  "purpose": "Đẩy hoặc kéo tải trên sàn; tập chân và tim phổi, ít gây đau mỏi.",
+  "setup": [
+   "Lắp bánh tạ vào trục và kiểm tra dây nối.",
+   "Chọn đường thẳng, trống tối thiểu 15 m.",
+   "Bắt đầu với xe không để thử độ ma sát."
+  ],
+  "mistakes": [
+   "Gù lưng khi đẩy.",
+   "Chất tạ quá nặng nên phải dừng giữa chừng."
+  ]
+ },
+ {
+  "id": "none",
+  "name": "Không dụng cụ",
+  "nameEn": "Bodyweight",
+  "category": "none",
+  "purpose": "Các bài dùng trọng lượng cơ thể, tập được ở nhà. Một vài bài cần tường, bậc thang hoặc thảm.",
+  "setup": [
+   "Chọn khoảng sàn trống khoảng 2 × 2 m.",
+   "Trải thảm khi nằm hoặc quỳ.",
+   "Mang giày hoặc đi chân trần trên sàn không trơn."
+  ],
+  "mistakes": [
+   "Tập nhanh mà bỏ biên độ.",
+   "Không tăng độ khó khi đã quen."
+  ]
+ }
+]

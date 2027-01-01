@@ -1,0 +1,2378 @@
+[
+ {
+  "id": "lat-pulldown",
+  "name": "Kéo xô tay rộng",
+  "nameEn": "Wide-Grip Lat Pulldown",
+  "group": "back",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "mid_back"
+  ],
+  "equipment": [
+   "lat_pulldown"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Chỉnh đệm đùi ép sát để người không bị nhấc lên.",
+   "Nắm thanh rộng hơn vai, lòng bàn tay hướng ra trước.",
+   "Ưỡn ngực, hạ bả vai xuống trước khi kéo.",
+   "Kéo thanh xuống ngực trên, khuỷu hướng xuống sàn.",
+   "Thả lên chậm đến khi tay duỗi hết."
+  ],
+  "breathing": "Thở ra khi kéo xuống, hít vào khi thả lên.",
+  "mistakes": [
+   {
+    "error": "Ngả người ra sau lấy đà",
+    "fix": "Giữ thân chỉ ngả 10–15° và giảm tạ"
+   },
+   {
+    "error": "Kéo thanh ra sau gáy",
+    "fix": "Luôn kéo xuống trước ngực để vai an toàn"
+   },
+   {
+    "error": "Chỉ dùng tay trước để kéo",
+    "fix": "Nghĩ tới việc đưa khuỷu vào túi quần sau"
+   }
+  ],
+  "safety": "Giữ chặt thanh cho tới khi chồng tạ hạ hẳn, không buông giữa chừng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "pull-up",
+   "close-grip-pulldown",
+   "assisted-pull-up"
+  ],
+  "easier": "band-pulldown",
+  "harder": "pull-up",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "close-grip-pulldown",
+  "name": "Kéo xô tay hẹp",
+  "nameEn": "Close-Grip Lat Pulldown",
+  "group": "back",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "mid_back"
+  ],
+  "equipment": [
+   "lat_pulldown"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Gắn tay cầm chữ V, chỉnh đệm đùi sát.",
+   "Ngồi thẳng, ngực ưỡn, hai tay duỗi lên.",
+   "Kéo tay cầm xuống ngực trên, khuỷu đi sát thân.",
+   "Siết xô 1 giây rồi thả lên chậm."
+  ],
+  "breathing": "Thở ra khi kéo, hít vào khi thả.",
+  "mistakes": [
+   {
+    "error": "Gù lưng ở điểm thấp",
+    "fix": "Ưỡn ngực đón tay cầm"
+   },
+   {
+    "error": "Thả tạ quá nhanh",
+    "fix": "Đếm 2–3 giây khi tay đi lên"
+   }
+  ],
+  "safety": "Ngồi xuống cùng tay cầm, không với nhảy lên lấy.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "lat-pulldown",
+   "reverse-grip-pulldown",
+   "chin-up"
+  ],
+  "easier": "band-pulldown",
+  "harder": "chin-up",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "reverse-grip-pulldown",
+  "name": "Kéo xô tay ngửa",
+  "nameEn": "Reverse-Grip Lat Pulldown",
+  "group": "back",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps"
+  ],
+  "equipment": [
+   "lat_pulldown"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Nắm thanh ngửa tay, rộng bằng vai.",
+   "Ngồi khóa đùi, ngực ưỡn, vai hạ.",
+   "Kéo thanh xuống ngực trên, khuỷu sát thân.",
+   "Dừng ngắn rồi duỗi tay lên từ từ."
+  ],
+  "breathing": "Thở ra khi kéo, hít vào khi thả.",
+  "mistakes": [
+   {
+    "error": "Cổ tay bẻ gập",
+    "fix": "Giữ cổ tay thẳng, đổi thanh tay cầm thoải mái hơn"
+   },
+   {
+    "error": "Kéo bằng bắp tay là chính",
+    "fix": "Bắt đầu nhịp bằng động tác hạ bả vai"
+   }
+  ],
+  "safety": "Người đau mặt trong khuỷu nên dùng tay cầm song song.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "close-grip-pulldown",
+   "chin-up",
+   "lat-pulldown"
+  ],
+  "easier": "band-pulldown",
+  "harder": "chin-up",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "single-arm-pulldown",
+  "name": "Kéo cáp xô một tay",
+  "nameEn": "Single-Arm Cable Pulldown",
+  "group": "back",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "obliques"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Đặt ròng rọc cao, gắn tay cầm đơn, quỳ một gối đối diện máy.",
+   "Duỗi tay lên, cảm nhận xô căng.",
+   "Kéo khuỷu xuống sát hông, xoay lòng bàn tay vào trong.",
+   "Siết 1 giây rồi thả lên chậm.",
+   "Làm đủ số lần thì đổi tay."
+  ],
+  "breathing": "Thở ra khi kéo, hít vào khi thả.",
+  "mistakes": [
+   {
+    "error": "Nghiêng người sang bên kéo",
+    "fix": "Giữ thân thẳng, tay còn lại chống hông"
+   },
+   {
+    "error": "Nhún vai",
+    "fix": "Hạ bả vai trước rồi mới gập khuỷu"
+   }
+  ],
+  "safety": "Lót đệm dưới gối quỳ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "lat-pulldown",
+   "close-grip-pulldown",
+   "band-pulldown"
+  ],
+  "easier": "close-grip-pulldown",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "straight-arm-pulldown",
+  "name": "Kéo cáp thẳng tay",
+  "nameEn": "Straight-Arm Cable Pulldown",
+  "group": "back",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "triceps",
+   "abs"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Gắn thanh thẳng vào ròng rọc cao, đứng lùi một bước.",
+   "Hơi gập hông, khuỷu gần thẳng, tay ngang mặt.",
+   "Ép thanh xuống đùi theo vòng cung bằng lực xô.",
+   "Siết 1 giây rồi để tay lên chậm."
+  ],
+  "breathing": "Thở ra khi ép xuống, hít vào khi đưa lên.",
+  "mistakes": [
+   {
+    "error": "Gập khuỷu thành bài tay sau",
+    "fix": "Khóa góc khuỷu, giảm tạ"
+   },
+   {
+    "error": "Lắc thân",
+    "fix": "Gồng bụng, chỉ cánh tay chuyển động"
+   }
+  ],
+  "safety": "Nếu cấn vai khi tay lên cao thì rút ngắn biên độ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "dumbbell-pullover",
+   "lat-pulldown",
+   "band-pulldown"
+  ],
+  "easier": "band-pulldown",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "assisted-pull-up",
+  "name": "Hít xà có máy hỗ trợ",
+  "nameEn": "Assisted Pull-Up",
+  "group": "back",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "mid_back"
+  ],
+  "equipment": [
+   "assisted_machine"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Chọn mức tạ hỗ trợ (tạ càng lớn càng nhẹ), leo lên bậc.",
+   "Nắm tay cầm rộng hơn vai, đặt gối lên đệm.",
+   "Hạ bả vai, kéo người lên đến khi cằm ngang tay cầm.",
+   "Hạ người chậm đến khi tay thẳng."
+  ],
+  "breathing": "Thở ra khi kéo lên, hít vào khi hạ xuống.",
+  "mistakes": [
+   {
+    "error": "Chọn mức hỗ trợ quá lớn nên người bị đẩy lên",
+    "fix": "Giảm dần mức hỗ trợ 2,5–5 kg"
+   },
+   {
+    "error": "Chỉ kéo nửa biên độ",
+    "fix": "Duỗi hết tay ở điểm dưới"
+   }
+  ],
+  "safety": "Bước xuống bậc từng chân một, không nhảy khỏi đệm vì đệm sẽ bật lên.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "lat-pulldown",
+   "negative-pull-up",
+   "band-pulldown"
+  ],
+  "easier": "lat-pulldown",
+  "harder": "pull-up",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": true,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "band-pulldown",
+  "name": "Kéo xô với dây kháng lực",
+  "nameEn": "Band Lat Pulldown",
+  "group": "back",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "mid_back"
+  ],
+  "equipment": [
+   "band"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Mắc dây lên điểm neo cao, chắc chắn.",
+   "Quỳ hoặc ngồi, nắm hai bên dây, tay duỗi lên.",
+   "Hạ bả vai rồi kéo khuỷu xuống sát sườn.",
+   "Giữ 1 giây, thả lên chậm."
+  ],
+  "breathing": "Thở ra khi kéo, hít vào khi thả.",
+  "mistakes": [
+   {
+    "error": "Dây chùng ở điểm trên",
+    "fix": "Ngồi xa điểm neo hơn hoặc dùng dây dày hơn"
+   },
+   {
+    "error": "Kéo bằng cổ tay",
+    "fix": "Giữ cổ tay thẳng, dẫn bằng khuỷu"
+   }
+  ],
+  "safety": "Kiểm tra cửa hoặc điểm neo không thể bật mở về phía bạn.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "lat-pulldown",
+   "straight-arm-pulldown",
+   "single-arm-pulldown"
+  ],
+  "easier": null,
+  "harder": "lat-pulldown",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "dumbbell-row",
+  "name": "Chèo tạ đơn một tay",
+  "nameEn": "One-Arm Dumbbell Row",
+  "group": "back",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "mid_back",
+   "biceps",
+   "delt_rear"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench_flat"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Một gối và một tay chống lên ghế phẳng, chân kia đứng trên sàn.",
+   "Lưng thẳng song song sàn, tay cầm tạ duỗi xuống.",
+   "Kéo tạ về phía hông, khuỷu đi sát thân.",
+   "Siết lưng 1 giây rồi hạ chậm.",
+   "Đủ số lần thì đổi bên."
+  ],
+  "breathing": "Thở ra khi kéo, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Xoay thân để nhấc tạ",
+    "fix": "Giữ hai vai song song sàn, giảm tạ"
+   },
+   {
+    "error": "Kéo tạ lên nách",
+    "fix": "Kéo tạ về phía túi quần"
+   }
+  ],
+  "safety": "Giữ cổ thẳng hàng với lưng, không ngửa nhìn gương.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "dumbbell-bent-over-row",
+   "single-arm-cable-row",
+   "seated-cable-row"
+  ],
+  "easier": "seated-cable-row",
+  "harder": "barbell-row",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "barbell-row",
+  "name": "Chèo tạ đòn gập người",
+  "nameEn": "Barbell Bent-Over Row",
+  "group": "back",
+  "primary": [
+   "mid_back"
+  ],
+  "secondary": [
+   "lats",
+   "biceps",
+   "lower_back"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng rộng bằng hông, nắm thanh rộng hơn vai một chút.",
+   "Gập hông đưa thân nghiêng khoảng 45°, lưng thẳng, gối hơi chùng.",
+   "Gồng bụng, để thanh treo dưới vai.",
+   "Kéo thanh về phía bụng, khuỷu đưa ra sau.",
+   "Hạ thanh chậm đến khi tay thẳng."
+  ],
+  "breathing": "Hít vào và gồng bụng trước khi kéo, thở ra khi thanh chạm bụng.",
+  "mistakes": [
+   {
+    "error": "Lưng tròn",
+    "fix": "Giảm tạ, ưỡn nhẹ ngực và đẩy hông ra sau"
+   },
+   {
+    "error": "Dựng người dần theo từng lần kéo",
+    "fix": "Giữ góc thân cố định, dừng hiệp khi không giữ được"
+   }
+  ],
+  "safety": "Không phù hợp khi đang đau lưng dưới; chọn bài chèo có tựa ngực thay thế.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4–5",
+    "reps": "3–6",
+    "time": "không áp dụng",
+    "rest": "3–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "dumbbell-bent-over-row",
+   "t-bar-row",
+   "seated-cable-row"
+  ],
+  "easier": "chest-supported-dumbbell-row",
+  "harder": "pendlay-row",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "pendlay-row",
+  "name": "Chèo tạ đòn từ sàn",
+  "nameEn": "Pendlay Row",
+  "group": "back",
+  "primary": [
+   "mid_back"
+  ],
+  "secondary": [
+   "lats",
+   "biceps",
+   "lower_back"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 3,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đặt thanh trên sàn, đứng rộng bằng hông, thân song song sàn.",
+   "Nắm thanh rộng hơn vai, lưng phẳng.",
+   "Kéo mạnh thanh từ sàn lên chạm bụng trên.",
+   "Trả thanh về sàn, lấy lại tư thế rồi làm lần tiếp theo."
+  ],
+  "breathing": "Hít sâu khi thanh nằm sàn, thở ra khi kéo.",
+  "mistakes": [
+   {
+    "error": "Nhấc ngực lên để lấy đà",
+    "fix": "Giữ thân song song sàn, giảm tạ"
+   },
+   {
+    "error": "Lưng tròn khi với thanh",
+    "fix": "Kê bánh tạ cao thêm vài cm"
+   }
+  ],
+  "safety": "Cần kiểm soát lưng dưới tốt; tập chèo tạ đòn cơ bản thuần thục trước.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4–5",
+    "reps": "3–6",
+    "time": "không áp dụng",
+    "rest": "3–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "barbell-row",
+   "t-bar-row",
+   "smith-row"
+  ],
+  "easier": "barbell-row",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "seated-cable-row",
+  "name": "Chèo cáp ngồi tay hẹp",
+  "nameEn": "Seated Cable Row",
+  "group": "back",
+  "primary": [
+   "mid_back"
+  ],
+  "secondary": [
+   "lats",
+   "biceps"
+  ],
+  "equipment": [
+   "seated_row"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Ngồi trên đệm, hai chân đạp bàn đỡ, gối hơi chùng.",
+   "Nắm tay cầm chữ V, ngồi thẳng lưng.",
+   "Kéo tay cầm về bụng, hai bả vai ép vào nhau.",
+   "Giữ 1 giây, duỗi tay ra chậm mà không gù lưng."
+  ],
+  "breathing": "Thở ra khi kéo, hít vào khi duỗi.",
+  "mistakes": [
+   {
+    "error": "Ngả tới ngả lui theo tạ",
+    "fix": "Giữ thân gần như đứng yên"
+   },
+   {
+    "error": "Nhún vai",
+    "fix": "Hạ vai xuống, kéo khuỷu ra sau"
+   }
+  ],
+  "safety": "Lấy tay cầm bằng cách gập gối tiến người lên, không cúi gù lưng để với.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "dumbbell-row",
+   "wide-grip-seated-row",
+   "band-row"
+  ],
+  "easier": "band-row",
+  "harder": "barbell-row",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "wide-grip-seated-row",
+  "name": "Chèo cáp ngồi tay rộng",
+  "nameEn": "Wide-Grip Seated Cable Row",
+  "group": "back",
+  "primary": [
+   "mid_back"
+  ],
+  "secondary": [
+   "delt_rear",
+   "lats",
+   "biceps"
+  ],
+  "equipment": [
+   "seated_row"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Gắn thanh dài, nắm rộng hơn vai, lòng bàn tay úp.",
+   "Ngồi thẳng, gối hơi chùng, ngực ưỡn.",
+   "Kéo thanh về bụng trên, khuỷu mở sang hai bên.",
+   "Ép bả vai 1 giây rồi duỗi tay chậm."
+  ],
+  "breathing": "Thở ra khi kéo, hít vào khi duỗi.",
+  "mistakes": [
+   {
+    "error": "Kéo thanh lên cổ",
+    "fix": "Nhắm phần bụng trên, ngay dưới ngực"
+   },
+   {
+    "error": "Vai cuộn ra trước ở cuối nhịp",
+    "fix": "Ưỡn ngực đến hết biên độ"
+   }
+  ],
+  "safety": "Giữ cổ trung lập, không chúi đầu.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "seated-cable-row",
+   "chest-supported-dumbbell-row",
+   "rear-delt-row"
+  ],
+  "easier": "band-row",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "t-bar-row",
+  "name": "Chèo T-bar",
+  "nameEn": "T-Bar Row",
+  "group": "back",
+  "primary": [
+   "mid_back"
+  ],
+  "secondary": [
+   "lats",
+   "biceps",
+   "lower_back"
+  ],
+  "equipment": [
+   "barbell",
+   "plates"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Chèn một đầu thanh đòn vào góc tường hoặc đế landmine, lắp bánh tạ đầu kia.",
+   "Đứng dạng chân qua thanh, luồn tay cầm chữ V dưới thanh.",
+   "Gập hông khoảng 45°, lưng thẳng.",
+   "Kéo thanh về ngực dưới, siết bả vai.",
+   "Hạ chậm đến khi tay thẳng, bánh tạ không chạm sàn."
+  ],
+  "breathing": "Hít vào trước khi kéo, thở ra ở cuối nhịp kéo.",
+  "mistakes": [
+   {
+    "error": "Dựng người dậy khi mệt",
+    "fix": "Dừng hiệp hoặc giảm tạ"
+   },
+   {
+    "error": "Dùng bánh tạ lớn làm cụt biên độ",
+    "fix": "Lắp nhiều bánh nhỏ thay cho bánh 20 kg"
+   }
+  ],
+  "safety": "Chặn chắc đầu thanh cố định để thanh không trượt.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4–5",
+    "reps": "3–6",
+    "time": "không áp dụng",
+    "rest": "3–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "barbell-row",
+   "chest-supported-dumbbell-row",
+   "seated-cable-row"
+  ],
+  "easier": "chest-supported-dumbbell-row",
+  "harder": "pendlay-row",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "chest-supported-dumbbell-row",
+  "name": "Chèo tạ đơn tựa ngực",
+  "nameEn": "Chest-Supported Dumbbell Row",
+  "group": "back",
+  "primary": [
+   "mid_back"
+  ],
+  "secondary": [
+   "lats",
+   "biceps",
+   "delt_rear"
+  ],
+  "equipment": [
+   "dumbbell",
+   "bench_incline"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Chỉnh ghế dốc 30–45°, nằm sấp tựa ngực lên ghế.",
+   "Mũi chân chống sàn, hai tay cầm tạ thả xuống.",
+   "Kéo tạ về phía hông, ép hai bả vai lại.",
+   "Giữ 1 giây rồi hạ chậm."
+  ],
+  "breathing": "Thở ra khi kéo, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Nhấc ngực khỏi ghế",
+    "fix": "Giảm tạ, giữ ngực chạm đệm suốt hiệp"
+   },
+   {
+    "error": "Ngửa cổ",
+    "fix": "Nhìn xuống sàn phía trước ghế"
+   }
+  ],
+  "safety": "Lựa chọn tốt khi muốn giảm tải cho lưng dưới.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "dumbbell-row",
+   "seated-cable-row",
+   "t-bar-row"
+  ],
+  "easier": "seated-cable-row",
+  "harder": "barbell-row",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "dumbbell-bent-over-row",
+  "name": "Chèo tạ đơn hai tay gập người",
+  "nameEn": "Two-Arm Dumbbell Row",
+  "group": "back",
+  "primary": [
+   "mid_back"
+  ],
+  "secondary": [
+   "lats",
+   "biceps",
+   "lower_back"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng rộng bằng hông, mỗi tay một quả tạ.",
+   "Đẩy hông ra sau, thân nghiêng khoảng 45°, lưng thẳng.",
+   "Kéo hai quả tạ về hai bên hông.",
+   "Ép bả vai rồi hạ chậm."
+  ],
+  "breathing": "Thở ra khi kéo, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Lưng tròn khi mệt",
+    "fix": "Chia nhỏ hiệp, siết bụng trước mỗi lần kéo"
+   },
+   {
+    "error": "Gối khóa thẳng",
+    "fix": "Chùng gối nhẹ để đỡ lưng"
+   }
+  ],
+  "safety": "Dừng nếu thấy đau nhói ở lưng dưới.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "barbell-row",
+   "chest-supported-dumbbell-row",
+   "dumbbell-row"
+  ],
+  "easier": "dumbbell-row",
+  "harder": "barbell-row",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "trx-row",
+  "name": "Chèo người với dây TRX",
+  "nameEn": "TRX Row",
+  "group": "back",
+  "primary": [
+   "mid_back"
+  ],
+  "secondary": [
+   "lats",
+   "biceps",
+   "abs"
+  ],
+  "equipment": [
+   "trx"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Nắm tay cầm, quay mặt về điểm neo, ngả người ra sau.",
+   "Thân thẳng từ đầu đến gót, tay duỗi.",
+   "Kéo ngực về phía tay cầm, khuỷu sát thân.",
+   "Hạ người chậm đến khi tay thẳng."
+  ],
+  "breathing": "Thở ra khi kéo, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Hông gập hoặc võng",
+    "fix": "Siết mông và bụng như tư thế plank"
+   },
+   {
+    "error": "Chùng dây giữa hiệp",
+    "fix": "Giữ dây luôn căng kể cả ở điểm trên"
+   }
+  ],
+  "safety": "Bước chân lên trước để khó hơn, lùi lại để dễ hơn; đế giày phải bám sàn.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "inverted-row",
+   "band-row",
+   "seated-cable-row"
+  ],
+  "easier": "band-row",
+  "harder": "inverted-row",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "gorilla-row",
+  "name": "Chèo tạ ấm luân phiên",
+  "nameEn": "Kettlebell Gorilla Row",
+  "group": "back",
+  "primary": [
+   "mid_back"
+  ],
+  "secondary": [
+   "lats",
+   "biceps",
+   "abs"
+  ],
+  "equipment": [
+   "kettlebell"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Đặt hai quả tạ ấm giữa hai bàn chân, đứng rộng hơn vai.",
+   "Gập hông, lưng phẳng, hai tay nắm hai quai tạ.",
+   "Ấn một quả xuống sàn, kéo quả kia về hông.",
+   "Hạ xuống sàn rồi đổi tay."
+  ],
+  "breathing": "Thở ra mỗi lần kéo, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Xoay hông theo tạ",
+    "fix": "Ấn mạnh tay đối diện xuống sàn"
+   },
+   {
+    "error": "Gù lưng vì tạ thấp",
+    "fix": "Kê hai quả tạ lên bánh tạ"
+   }
+  ],
+  "safety": "Chọn tạ đáy phẳng để không bị lăn.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "dumbbell-row",
+   "dumbbell-bent-over-row",
+   "seated-cable-row"
+  ],
+  "easier": "dumbbell-row",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "smith-row",
+  "name": "Chèo trên máy Smith",
+  "nameEn": "Smith Machine Row",
+  "group": "back",
+  "primary": [
+   "mid_back"
+  ],
+  "secondary": [
+   "lats",
+   "biceps"
+  ],
+  "equipment": [
+   "smith"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đặt thanh Smith ngang đầu gối, đứng sát thanh.",
+   "Gập hông, lưng thẳng, nắm thanh rộng hơn vai.",
+   "Mở khóa, kéo thanh về bụng.",
+   "Siết bả vai rồi hạ chậm đến khi tay thẳng."
+  ],
+  "breathing": "Thở ra khi kéo, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Đứng quá xa thanh",
+    "fix": "Đứng sao cho thanh đi sát trước đùi"
+   },
+   {
+    "error": "Giật tạ bằng hông",
+    "fix": "Giữ thân cố định, giảm tạ"
+   }
+  ],
+  "safety": "Cài chốt an toàn dưới điểm thấp nhất của biên độ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "barbell-row",
+   "seated-cable-row",
+   "chest-supported-dumbbell-row"
+  ],
+  "easier": "seated-cable-row",
+  "harder": "barbell-row",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "band-row",
+  "name": "Chèo ngồi với dây kháng lực",
+  "nameEn": "Seated Band Row",
+  "group": "back",
+  "primary": [
+   "mid_back"
+  ],
+  "secondary": [
+   "lats",
+   "biceps"
+  ],
+  "equipment": [
+   "band"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Ngồi duỗi chân, vòng dây qua hai lòng bàn chân.",
+   "Nắm hai đầu dây, ngồi thẳng lưng.",
+   "Kéo khuỷu ra sau sát sườn, ép bả vai.",
+   "Duỗi tay ra chậm."
+  ],
+  "breathing": "Thở ra khi kéo, hít vào khi duỗi.",
+  "mistakes": [
+   {
+    "error": "Ngả lưng ra sau",
+    "fix": "Giữ thân vuông góc sàn"
+   },
+   {
+    "error": "Dây trượt khỏi chân",
+    "fix": "Mang giày và quấn dây một vòng quanh bàn chân"
+   }
+  ],
+  "safety": "Luôn hướng mặt tránh xa đường bật của dây phòng khi dây đứt.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "trx-row",
+   "seated-cable-row",
+   "dumbbell-row"
+  ],
+  "easier": null,
+  "harder": "seated-cable-row",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "single-arm-cable-row",
+  "name": "Chèo cáp một tay",
+  "nameEn": "Single-Arm Cable Row",
+  "group": "back",
+  "primary": [
+   "mid_back"
+  ],
+  "secondary": [
+   "lats",
+   "biceps",
+   "obliques"
+  ],
+  "equipment": [
+   "cable"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Đặt ròng rọc ngang bụng, gắn tay cầm đơn.",
+   "Đứng chân trước chân sau, tay duỗi, gồng bụng.",
+   "Kéo tay cầm về hông, bả vai ép về giữa lưng.",
+   "Giữ 1 giây rồi duỗi tay ra chậm, xong thì đổi bên."
+  ],
+  "breathing": "Thở ra khi kéo, hít vào khi duỗi.",
+  "mistakes": [
+   {
+    "error": "Xoay cả thân để kéo",
+    "fix": "Giữ hông và vai hướng thẳng về máy"
+   },
+   {
+    "error": "Khuỷu bè ngang",
+    "fix": "Cho khuỷu đi sát sườn"
+   }
+  ],
+  "safety": "Bắt đầu với bên yếu hơn để cân bằng hai bên.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "dumbbell-row",
+   "seated-cable-row",
+   "band-row"
+  ],
+  "easier": "seated-cable-row",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "meadows-row",
+  "name": "Chèo một tay với đầu thanh đòn",
+  "nameEn": "Meadows Row",
+  "group": "back",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "mid_back",
+   "delt_rear",
+   "biceps"
+  ],
+  "equipment": [
+   "barbell",
+   "plates"
+  ],
+  "difficulty": 3,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": true,
+  "steps": [
+   "Chèn một đầu thanh vào góc hoặc đế landmine, lắp tạ đầu kia.",
+   "Đứng vuông góc với thanh, chân trước chân sau, tựa tay lên đùi trước.",
+   "Nắm úp vào đầu thanh, lưng phẳng.",
+   "Kéo khuỷu lên cao ra sau, hạ chậm để xô căng.",
+   "Đủ số lần thì đổi bên."
+  ],
+  "breathing": "Thở ra khi kéo, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Hông xoay mở theo thanh",
+    "fix": "Giữ hông thấp và vuông"
+   },
+   {
+    "error": "Cầm đầu thanh trơn tuột",
+    "fix": "Dùng dây trợ lực hoặc phấn"
+   }
+  ],
+  "safety": "Cần kiểm soát lưng tốt; tập chèo tạ đơn thuần thục trước.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3–4",
+    "reps": "6–8",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90–120 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "10–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   }
+  },
+  "alternatives": [
+   "dumbbell-row",
+   "t-bar-row",
+   "single-arm-cable-row"
+  ],
+  "easier": "dumbbell-row",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "yates-row",
+  "name": "Chèo tạ đòn tay ngửa",
+  "nameEn": "Reverse-Grip Barbell Row",
+  "group": "back",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "mid_back",
+   "biceps",
+   "lower_back"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Nắm thanh ngửa tay, rộng bằng vai, đứng thẳng.",
+   "Hơi gập hông để thân nghiêng khoảng 30°, gối chùng.",
+   "Kéo thanh về bụng dưới, khuỷu sát thân.",
+   "Siết xô 1 giây rồi hạ chậm."
+  ],
+  "breathing": "Hít vào trước khi kéo, thở ra khi siết.",
+  "mistakes": [
+   {
+    "error": "Dùng gối và hông để nhún",
+    "fix": "Giảm tạ, giữ thân bất động"
+   },
+   {
+    "error": "Cuộn cổ tay",
+    "fix": "Giữ cổ tay thẳng, kéo bằng khuỷu"
+   }
+  ],
+  "safety": "Tay ngửa tăng tải lên gân bắp tay; không giật tạ từ điểm thấp.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4–5",
+    "reps": "3–6",
+    "time": "không áp dụng",
+    "rest": "3–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "barbell-row",
+   "dumbbell-row",
+   "reverse-grip-pulldown"
+  ],
+  "easier": "dumbbell-bent-over-row",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "barbell-shrug",
+  "name": "Nhún vai tạ đòn",
+  "nameEn": "Barbell Shrug",
+  "group": "back",
+  "primary": [
+   "traps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng thẳng, nắm thanh rộng bằng vai trước đùi.",
+   "Gồng bụng, tay thả thẳng.",
+   "Nhún hai vai thẳng lên về phía tai.",
+   "Giữ 1 giây ở điểm cao rồi hạ chậm."
+  ],
+  "breathing": "Thở ra khi nhún lên, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Xoay tròn vai",
+    "fix": "Chỉ nhún thẳng lên và hạ thẳng xuống"
+   },
+   {
+    "error": "Gập khuỷu để kéo",
+    "fix": "Coi cánh tay như sợi dây treo tạ"
+   }
+  ],
+  "safety": "Lấy thanh từ móc rack hoặc dùng kỹ thuật deadlift để nhấc thanh.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "dumbbell-shrug",
+   "trap-bar-shrug",
+   "rack-pull"
+  ],
+  "easier": "dumbbell-shrug",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "dumbbell-shrug",
+  "name": "Nhún vai tạ đơn",
+  "nameEn": "Dumbbell Shrug",
+  "group": "back",
+  "primary": [
+   "traps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "dumbbell"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng thẳng, mỗi tay một quả tạ cạnh đùi.",
+   "Ngực mở, cổ dài, tay thả lỏng.",
+   "Nhún hai vai lên sát tai.",
+   "Giữ 1–2 giây rồi hạ chậm hết biên độ."
+  ],
+  "breathing": "Thở ra khi nhún, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Đưa đầu ra trước",
+    "fix": "Giữ cằm hơi thu, mắt nhìn thẳng"
+   },
+   {
+    "error": "Nhún quá nhanh",
+    "fix": "Dừng rõ ở điểm cao nhất"
+   }
+  ],
+  "safety": "Dừng nếu thấy tê lan xuống tay.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "barbell-shrug",
+   "trap-bar-shrug",
+   "farmers-walk"
+  ],
+  "easier": null,
+  "harder": "barbell-shrug",
+  "illustration": "pose",
+  "volumeFactor": 2,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "trap-bar-shrug",
+  "name": "Nhún vai trap bar",
+  "nameEn": "Trap Bar Shrug",
+  "group": "back",
+  "primary": [
+   "traps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "equipment": [
+   "trap_bar"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "pull",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng giữa trap bar, nhấc thanh lên bằng lực chân.",
+   "Đứng thẳng, hai tay thả dọc thân.",
+   "Nhún vai thẳng lên, giữ 1 giây.",
+   "Hạ chậm đến khi cầu vai căng."
+  ],
+  "breathing": "Thở ra khi nhún, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Nghiêng người ra sau",
+    "fix": "Siết bụng, đứng thẳng"
+   },
+   {
+    "error": "Biên độ quá ngắn vì tạ nặng",
+    "fix": "Giảm tạ để vai lên gần tai"
+   }
+  ],
+  "safety": "Hạ thanh về sàn bằng cách gập gối và hông, lưng thẳng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "fatloss": {
+    "sets": "2–3",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "12–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "dumbbell-shrug",
+   "barbell-shrug",
+   "farmers-walk"
+  ],
+  "easier": "dumbbell-shrug",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "rack-pull",
+  "name": "Kéo tạ từ giá",
+  "nameEn": "Rack Pull",
+  "group": "back",
+  "primary": [
+   "traps"
+  ],
+  "secondary": [
+   "lower_back",
+   "glutes",
+   "hamstrings",
+   "forearms"
+  ],
+  "equipment": [
+   "barbell",
+   "power_rack"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đặt thanh trên thanh an toàn ngay dưới hoặc ngang đầu gối.",
+   "Đứng sát thanh, chân rộng bằng hông, nắm ngoài gối.",
+   "Ưỡn ngực, gồng bụng, kéo căng thanh.",
+   "Đẩy hông ra trước để đứng thẳng, thanh trượt sát đùi.",
+   "Đẩy hông ra sau, đặt thanh nhẹ nhàng về giá."
+  ],
+  "breathing": "Hít sâu và gồng bụng trước khi kéo, thở ra khi đã đứng thẳng.",
+  "mistakes": [
+   {
+    "error": "Ngả lưng ra sau ở điểm cao",
+    "fix": "Dừng ở tư thế đứng thẳng, siết mông"
+   },
+   {
+    "error": "Nện thanh xuống giá",
+    "fix": "Hạ chậm để bảo vệ thanh và lưng"
+   }
+  ],
+  "safety": "Biên độ ngắn nên nâng được nặng hơn deadlift; tăng tạ từ từ để lưng kịp thích nghi.",
+  "bail": "Kéo không nổi thì để thanh trở lại giá ngay, không cố vặn người. Không đứng chồng mũi chân dưới thanh an toàn.",
+  "prescription": {
+   "strength": {
+    "sets": "4–5",
+    "reps": "3–6",
+    "time": "không áp dụng",
+    "rest": "3–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "deadlift",
+   "barbell-shrug",
+   "trap-bar-deadlift"
+  ],
+  "easier": "trap-bar-deadlift",
+  "harder": "deadlift",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "deadlift",
+  "name": "Kéo tạ đòn từ sàn (Deadlift)",
+  "nameEn": "Conventional Deadlift",
+  "group": "back",
+  "primary": [
+   "lower_back"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings",
+   "traps",
+   "forearms"
+  ],
+  "equipment": [
+   "barbell"
+  ],
+  "difficulty": 2,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng rộng bằng hông, thanh nằm trên giữa bàn chân.",
+   "Gập hông và gối, nắm thanh ngay ngoài cẳng chân.",
+   "Ưỡn ngực, kéo vai xuống, gồng bụng cho lưng phẳng.",
+   "Đạp sàn để nhấc thanh, thanh luôn trượt sát chân.",
+   "Đứng thẳng, siết mông rồi đẩy hông ra sau để hạ thanh."
+  ],
+  "breathing": "Hít sâu, nín và gồng bụng khi kéo; thở ra khi đứng thẳng, hít lại trước lần sau.",
+  "mistakes": [
+   {
+    "error": "Lưng tròn khi nhấc thanh",
+    "fix": "Giảm tạ, kéo căng thanh trước khi đạp sàn"
+   },
+   {
+    "error": "Thanh xa ống chân",
+    "fix": "Đặt thanh trên giữa bàn chân và siết xô"
+   },
+   {
+    "error": "Hông bật lên trước",
+    "fix": "Giữ góc lưng, nghĩ tới việc đẩy sàn ra xa"
+   }
+  ],
+  "safety": "Đang đau lưng hoặc từng thoát vị đĩa đệm thì hỏi bác sĩ trước. Dừng ngay nếu đau nhói lan xuống chân.",
+  "bail": "Khi kéo không nổi, thả lỏng có kiểm soát để thanh về sàn, lưng vẫn thẳng. Nếu mất lưng giữa chừng, buông thanh và bước lùi lại; không cố giật tiếp.",
+  "prescription": {
+   "strength": {
+    "sets": "4–5",
+    "reps": "3–6",
+    "time": "không áp dụng",
+    "rest": "3–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "trap-bar-deadlift",
+   "romanian-deadlift",
+   "rack-pull"
+  ],
+  "easier": "trap-bar-deadlift",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "trap-bar-deadlift",
+  "name": "Deadlift với trap bar",
+  "nameEn": "Trap Bar Deadlift",
+  "group": "back",
+  "primary": [
+   "lower_back"
+  ],
+  "secondary": [
+   "glutes",
+   "quads",
+   "hamstrings",
+   "traps"
+  ],
+  "equipment": [
+   "trap_bar"
+  ],
+  "difficulty": 1,
+  "type": "compound",
+  "pattern": "hinge",
+  "log": "weight_reps",
+  "unilateral": false,
+  "steps": [
+   "Đứng giữa khung, hai chân rộng bằng hông.",
+   "Hạ hông, nắm giữa hai tay cầm, ngực ưỡn.",
+   "Gồng bụng, kéo căng khung trước khi nhấc.",
+   "Đạp sàn đứng thẳng dậy, vai và hông lên cùng lúc.",
+   "Hạ khung về sàn với lưng phẳng."
+  ],
+  "breathing": "Hít sâu trước khi kéo, thở ra khi đứng thẳng.",
+  "mistakes": [
+   {
+    "error": "Nắm lệch tay cầm làm khung chúi",
+    "fix": "Nắm đúng giữa tay cầm"
+   },
+   {
+    "error": "Hông bật lên trước ngực",
+    "fix": "Giữ ngực cao, đạp đều cả bàn chân"
+   }
+  ],
+  "safety": "Dễ học hơn deadlift thường, nhưng vẫn cần giữ lưng thẳng ở mọi lần.",
+  "bail": "Kéo không nổi thì hạ khung về sàn. Không bước ra khỏi khung khi tay còn giữ tạ.",
+  "prescription": {
+   "strength": {
+    "sets": "4–5",
+    "reps": "3–6",
+    "time": "không áp dụng",
+    "rest": "3–4 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "6–10",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "2 phút"
+   }
+  },
+  "alternatives": [
+   "deadlift",
+   "romanian-deadlift",
+   "leg-press"
+  ],
+  "easier": "kettlebell-deadlift",
+  "harder": "deadlift",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "back-extension",
+  "name": "Duỗi lưng trên ghế 45°",
+  "nameEn": "45-Degree Back Extension",
+  "group": "back",
+  "primary": [
+   "lower_back"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings"
+  ],
+  "equipment": [
+   "back_extension_bench"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "hinge",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Chỉnh đệm để mép trên nằm ngay dưới nếp gấp hông.",
+   "Khóa gót chân, tay khoanh trước ngực.",
+   "Gập hông hạ thân xuống, lưng giữ thẳng.",
+   "Nâng thân lên đến khi thẳng hàng với chân, siết mông."
+  ],
+  "breathing": "Hít vào khi hạ, thở ra khi nâng.",
+  "mistakes": [
+   {
+    "error": "Ưỡn quá mức ở điểm cao",
+    "fix": "Dừng khi thân thẳng hàng với chân"
+   },
+   {
+    "error": "Đệm đặt quá cao chặn hông",
+    "fix": "Hạ đệm để hông gập tự do"
+   }
+  ],
+  "safety": "Người đang đau lưng cấp không nên tập; bắt đầu không cầm tạ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "5–8, chọn biến thể khó hơn",
+    "time": "không áp dụng",
+    "rest": "2–3 phút"
+   },
+   "muscle": {
+    "sets": "3–4",
+    "reps": "8–20, dừng khi còn 1–2 lần dư sức",
+    "time": "không áp dụng",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "10–20",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   },
+   "health": {
+    "sets": "2–3",
+    "reps": "8–15",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   }
+  },
+  "alternatives": [
+   "superman",
+   "good-morning",
+   "glute-back-extension"
+  ],
+  "easier": "superman",
+  "harder": "good-morning",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "superman",
+  "name": "Nâng tay chân nằm sấp (Superman)",
+  "nameEn": "Superman",
+  "group": "back",
+  "primary": [
+   "lower_back"
+  ],
+  "secondary": [
+   "glutes",
+   "delt_rear"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "isolation",
+  "pattern": "core",
+  "log": "reps",
+  "unilateral": false,
+  "steps": [
+   "Nằm sấp, tay duỗi qua đầu, trán hướng xuống sàn.",
+   "Siết mông, nhấc tay, ngực và chân khỏi sàn vài cm.",
+   "Giữ 2 giây, cổ thẳng hàng lưng.",
+   "Hạ xuống chậm."
+  ],
+  "breathing": "Thở ra khi nâng, hít vào khi hạ.",
+  "mistakes": [
+   {
+    "error": "Ngửa cổ",
+    "fix": "Nhìn xuống sàn"
+   },
+   {
+    "error": "Giật người lên",
+    "fix": "Nâng chậm, thấp hơn nhưng giữ lâu hơn"
+   }
+  ],
+  "safety": "Chỉ nâng tới mức lưng dưới thấy thoải mái.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "8–12",
+    "time": "không áp dụng",
+    "rest": "60–90 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "3",
+    "reps": "12–20",
+    "time": "không áp dụng",
+    "rest": "30–45 giây"
+   },
+   "health": {
+    "sets": "2",
+    "reps": "10–15",
+    "time": "không áp dụng",
+    "rest": "45–60 giây"
+   }
+  },
+  "alternatives": [
+   "bird-dog",
+   "back-extension",
+   "glute-bridge"
+  ],
+  "easier": "bird-dog",
+  "harder": "back-extension",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ }
+]
