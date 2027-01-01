@@ -5,11 +5,11 @@
 ## Quyết định đã tự chọn
 
 - **Một buổi tập mở tại một thời điểm.** Mỗi thay đổi ghi ngay vào IndexedDB.
-- **Cân nặng lưu bằng kg**, chỉ đổi khi hiển thị. Ở lb, mức tăng là 5 lb thân trên và 10 lb thân dưới.
+- **Cân nặng lưu bằng kg**, chỉ đổi khi hiển thị. Ở lb, tạ đòn tăng 5 lb, tạ đơn 2 lb nếu phòng có mức đó.
 - **Hình minh họa:** yêu cầu ban đầu là 50 bài có hình 2 tư thế, sau đổi thành mọi bài có chuyển động. Cả 298 bài có 2–4 tư thế nối mượt. Máy bật "giảm chuyển động" thì hình đứng yên, có nút chạy. Bài tự tạo dùng bản đồ cơ.
 - **Khối lượng:** hai quả tạ hoặc tập từng bên được nhân đôi. Khởi động không tính vào khối lượng, kỷ lục, số hiệp tuần.
 - **1RM (Epley)** chỉ tính từ hiệp 1–12 lần.
-- **Số hiệp nhóm cơ:** cơ chính 1, cơ phụ 0,5. Mức vừa là 10–20 hiệp/tuần với nhóm lớn, 6–14 với nhóm nhỏ.
+- **Số hiệp nhóm cơ:** cơ chính 1, cơ phụ 0,5. Khoảng nên tập thay theo mục tiêu, xem `WEEKLY` trong `src/lib/logic.ts`.
 - **Hồi phục:** 24–96 giờ tùy số hiệp và RPE, chỉ là ước tính và sửa tay được.
 - **Giảm tải:** gợi ý sau 4–6 tuần tùy trình độ hoặc 2 buổi giảm liên tiếp ở một bài; bớt khoảng 40% số hiệp và 10% tạ.
 - **Mức tạ lần đầu** là điểm khởi đầu thấp, app ghi rõ cần tự chỉnh.
@@ -23,6 +23,18 @@
 - Số lần và giờ nghỉ của giáo án có sẵn đi theo mục tiêu. Ngoại lệ: "Người mới 8 tuần" giữ số riêng, người mới chọn mục tiêu sức mạnh vẫn dùng mức tăng cơ. Bài người dùng đã tự sửa thì giữ nguyên.
 - Bài đơn khớp không hiện nhãn kiểu chuyển động, vì "Đẩy" hay "Kéo" dễ gây hiểu sai.
 - Danh sách và Bản đồ cơ dùng chung bộ lọc trong URL (`cochinh`).
+
+## Nâng cấp theo cẩm nang và UAT lần hai, 01/01/2027
+`e2e/nang-cap.mjs` kiểm từng mục. Dữ liệu cũ và tệp JSON cũ dùng tiếp được: chỉ thêm trường cài đặt có giá trị mặc định, không đổi cấu trúc bảng nên không cần tăng số phiên bản.
+- **Chọn bài theo phòng:** giáo án, bài thay thế và bài dễ hơn dùng chung hàm `substitutes`; chấm theo cơ chính, kiểu chuyển động, độ khó, trình độ.
+- **Gợi ý mức tạ (`suggestNext`):** hai buổi liền đạt số lần cao nhất ở mọi hiệp mới tăng, tạ đòn 2,5 kg, tạ đơn 1 kg, máy một nấc. Hai buổi liền dưới mức thấp thì giảm 5–10% hoặc giữ. Chỉ tăng tới mức tạ phòng gym có.
+- **Đổi phòng ở Hôm nay:** thêm được nơi tập mới ngay tại đó. Buổi đang tập dở giữ nguyên bài.
+- **Chia sẻ:** ảnh 1080 × 1350 vẽ trên máy, không có tên, cân nặng, số đo. Link giáo án nén trong phần sau dấu #, không gửi lên máy chủ; nội dung link được kiểm từng trường trước khi nhập.
+- **Góc nhìn thứ hai** cho 34 bài, khai báo trong `scripts/poses.mjs` với hậu tố `~2`.
+- **Nhắc sao lưu:** từ 5 buổi mới và quá 14 ngày chưa xuất; để sau 7 ngày hoặc tắt hẳn.
+- **Thông báo hết giờ nghỉ** mặc định tắt, chỉ hiện khi app ở nền.
+- **Ảnh:** đã xóa logo thương hiệu trên bánh tạ, giày, quần, bình nước trong ba ảnh; giữ dấu Meta AI.
+- **Chưa làm:** đồng bộ đám mây (cần tài khoản và khóa OAuth của chủ app), đồng hồ và Apple Health/Health Connect (cần app gốc), cờ `goiPro` (yêu cầu ban đầu là không thu phí lịch sử và xuất dữ liệu, cần chủ app quyết định).
 
 ## Giới hạn
 

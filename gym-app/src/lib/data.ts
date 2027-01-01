@@ -44,7 +44,7 @@ export function search(list: Exercise[], q: string) {
 }
 
 /** Bài gốc của từng kiểu động tác: gõ "squat" thì gánh tạ đòn sau phải đứng đầu, không phải một biến thể. */
-const MAIN = ['back-squat', 'deadlift', 'bench-press', 'overhead-press', 'pull-up', 'lat-pulldown', 'barbell-row', 'push-up', 'hip-thrust', 'leg-press', 'walking-lunge', 'barbell-curl', 'lateral-raise', 'parallel-bar-dip', 'plank']
+const MAIN = ['back-squat', 'deadlift', 'bench-press', 'overhead-press', 'pull-up', 'lat-pulldown', 'barbell-row', 'push-up', 'hip-thrust', 'leg-press', 'walking-lunge', 'barbell-curl', 'lateral-raise', 'parallel-bar-dip', 'plank', 'front-squat', 'romanian-deadlift', 'incline-bench-press', 'goblet-squat', 'bulgarian-split-squat', 'sumo-deadlift', 'dumbbell-bench-press']
 /** Bài phổ biến, được ưu tiên khi tạo buổi tập nhanh */
 export const COMMON = new Set('bench-press dumbbell-bench-press incline-bench-press incline-dumbbell-press machine-chest-press cable-crossover push-up knee-push-up incline-push-up parallel-bar-dip bench-dip lat-pulldown pull-up barbell-row seated-cable-row dumbbell-row dumbbell-bent-over-row deadlift romanian-deadlift back-extension overhead-press dumbbell-shoulder-press lateral-raise front-raise face-pull barbell-curl dumbbell-curl hammer-curl triceps-pushdown overhead-dumbbell-extension skull-crusher back-squat front-squat goblet-squat bodyweight-squat leg-press leg-extension lying-leg-curl bulgarian-split-squat reverse-lunge walking-lunge step-up hip-thrust glute-bridge standing-calf-raise plank crunch hanging-knee-raise lying-leg-raise mountain-climber kettlebell-swing farmers-walk jumping-jack bird-dog dead-bug'.split(' '))
 /** Số loại dụng cụ thật, không tính mục "Không dụng cụ" */

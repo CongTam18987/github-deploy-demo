@@ -18,7 +18,9 @@
   --color-good: var(--good); --color-goodbg: var(--goodbg); --color-bad: var(--bad); --color-badbg: var(--badbg); --color-nav: var(--nav); --color-s1: var(--s1); --color-s2: var(--s2);
   --font-sans: 'Be Vietnam Pro', system-ui, sans-serif; --font-num: 'Barlow Condensed', 'Be Vietnam Pro', sans-serif;
 }
-html { scrollbar-gutter: stable; -webkit-text-size-adjust: 100%; scroll-padding-bottom: 7rem; }
+/* Bù đúng bề rộng thanh cuộn ở bên trái: nội dung giữa trang không xô khi thanh cuộn hiện hay ẩn, không để lại dải trống */
+body, .pad-bar { padding-left: calc(100vw - 100%); }
+html { background: var(--bg); -webkit-text-size-adjust: 100%; scroll-padding-bottom: 7rem; }
 body { background: var(--bg); color: var(--ink); font-family: var(--font-sans); font-size: 16px; line-height: 1.5; -webkit-tap-highlight-color: transparent; overflow-wrap: anywhere; }
 button, [role='button'] { cursor: pointer; touch-action: manipulation; }
 :focus-visible { outline: 3px solid var(--s1); outline-offset: 2px; }

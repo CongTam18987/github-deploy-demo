@@ -26,17 +26,20 @@ const jobs = {
     await p.b('Tập buổi này').tap(); await p.b(/Xong hiệp/).waitFor(); let w = await p.active(); const [A, B] = w.entries.map(e => e.exerciseId); ok(w.entries.length === 2 && w.entries[0].supersetId === w.entries[1].supersetId, 'buổi có superset')
     await p.getByRole('textbox', { name: 'Tạ' }).fill('102,5'); await p.getByRole('textbox', { name: 'Số lần' }).fill(String(w.entries[0].repMax)); await p.w()
     ok(await p.getByRole('textbox', { name: 'Tạ' }).evaluate(e => e.scrollWidth <= e.clientWidth), 'ô tạ hiện đủ "102,5"')
-    w = await p.active(); ok(w.entries[0].sets.every(s => s.kg === 102.5 && s.reps === w.entries[0].repMax), 'sửa hiệp 1 thì các hiệp sau đổi theo')
+    w = await p.active(); ok(w.entries[0].sets.every(s => s.kg === 102.5 && s.reps === w.entries[0].repMax), 'sửa hiệp 1 thì các hiệp sau đổi theo', JSON.stringify([w.entries[0].repMax, w.entries[0].sets.map(s => [s.type, s.kg, s.reps]), (await p.idb('settings'))[0].autoWarmup]))
     await p.b(/Xong hiệp/).tap(); await p.w(); w = await p.active(); ok(await p.getByText('bài 2/2').count() === 1 && !w.restEndsAt, 'superset: sang bài B, chưa nghỉ')
     await p.b(/Xong hiệp/).tap(); await p.w(); w = await p.active(); ok(await p.getByText('bài 1/2').count() === 1 && w.restEndsAt > 0, 'superset: xong vòng thì nghỉ')
     const [o0, v0] = await p.evaluate(() => [window.__osc, window.__vib]); ok(o0 >= 3, 'đã hẹn âm báo'); await p.clock.fastForward(w.restTotal + 500); await p.w(); ok(await p.getByText('Hết giờ nghỉ, tập tiếp').count() === 1, 'báo hết giờ nghỉ'); ok(await p.evaluate(() => window.__vib) > v0, 'rung khi hết giờ')
     for (let i = 0; i < 12 && !(await p.b('Hoàn thành buổi tập').count()); i++) { await p.b(/Xong hiệp/).tap(); await p.w() }
-    await p.b('Hoàn thành buổi tập').tap(); await p.b('Lưu buổi tập').tap(); await p.getByText('Đã lưu buổi tập').waitFor(); ok(await p.getByText(/105 kg/).count() > 0, 'tổng kết gợi ý lần sau 105 kg')
+    await p.b('Hoàn thành buổi tập').tap(); await p.b('Lưu buổi tập').tap(); await p.getByText('Đã lưu buổi tập').waitFor(); ok(await p.getByText(/105 kg/).count() === 0, 'mới một buổi đạt thì chưa giục tăng')
     await p.clock.fastForward(2 * 864e5); await p.go('/'); await p.b('Bắt đầu buổi tập').tap(); await p.b(/Xong hiệp/).waitFor(); w = await p.active()
-    ok(w.entries[0].exerciseId === A && w.entries[0].sets[0].kg === 102.5 && w.entries[1].exerciseId === B, 'buổi sau điền sẵn mức cũ'); ok(await p.getByText(/^Lần trước: 102,5 kg/).count() === 1, 'hiện mức lần trước')
+    ok(w.entries[0].exerciseId === A && w.entries[0].sets[0].kg === 102.5 && w.entries[1].exerciseId === B, 'buổi sau điền sẵn mức cũ'); ok(await p.getByText(/^Lần trước 102,5 kg/).count() === 1, 'hiện mức lần trước')
+    for (let i = 0; i < 14 && !(await p.b('Hoàn thành buổi tập').count()); i++) { await p.b(/Xong hiệp/).tap(); await p.w() }
+    await p.b('Hoàn thành buổi tập').tap(); await p.b('Lưu buổi tập').tap(); await p.getByText('Đã lưu buổi tập').waitFor(); ok(await p.getByText(/105 kg/).count() > 0, 'hai buổi liền đạt thì gợi ý 105 kg')
+    await p.clock.fastForward(2 * 864e5); await p.go('/'); await p.b('Bắt đầu buổi tập').tap(); await p.b(/Xong hiệp/).waitFor()
     await p.b('Áp dụng').tap(); await p.w(); w = await p.active(); ok(w.entries[0].sets.every(s => s.kg === 105) && w.entries[0].sets[0].reps === w.entries[0].repMin, 'áp dụng +2,5 kg thân trên, về số lần thấp')
     await p.b(/Xong hiệp/).tap(); await p.w(); ok(await p.getByText(/^Kỷ lục mới/).count() === 1, 'báo kỷ lục mới'); await p.b('Bài trước').tap().catch(() => {}); await p.b(/Thêm \d hiệp khởi động/).count()
-    await p.b('Kết thúc').tap(); await p.b('Hủy buổi tập').tap(); await p.w(); await p.b('Hủy buổi', { exact: true }).tap(); await p.w(); ok(!(await p.active()) && (await p.idb('workouts')).length === 1, 'hủy buổi không đụng lịch sử'); ok(!p.errs.length, 'không lỗi console', p.errs.join())
+    await p.b('Kết thúc').tap(); await p.b('Hủy buổi tập').tap(); await p.w(); await p.b('Hủy buổi', { exact: true }).tap(); await p.w(); ok(!(await p.active()) && (await p.idb('workouts')).length === 2, 'hủy buổi không đụng lịch sử'); ok(!p.errs.length, 'không lỗi console', p.errs.join())
   },
   async 'Giảm tải và phòng gym không dụng cụ'() {
     const p = await fresh(), M = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], f = d => `"${d.getDate()} ${M[d.getMonth()]} ${d.getFullYear()}, 18:00"`

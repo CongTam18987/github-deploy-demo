@@ -22,7 +22,13 @@ const OPTS: Record<keyof typeof FILTERS, [string, string][]> = { nhom: Object.en
 type FK = keyof typeof FILTERS | keyof typeof QUICK
 export function Library() {
   const { gym, favs, customCount } = useStore(), [sp, setSp] = useSearchParams(), [n, setN] = useState(40), [sheet, setSheet] = useState(false), chips = useRef<HTMLDivElement>(null)
-  const g = (k: string) => sp.get(k) ?? '', set = (k: string, v: string) => { setN(40); setSp(p => { const x = new URLSearchParams(p); if (v) x.set(k, v); else x.delete(k); return x }, { replace: true }) }
+  const g = (k: string) => sp.get(k) ?? '', set = (k: string, v: string) => {
+    setN(40); const x = new URLSearchParams(sp); if (v) x.set(k, v); else x.delete(k)
+    // Nhóm bài và cơ không có bài chung (ví dụ Vai và Ngực giữa) thì bỏ cái chọn trước, tránh ra 0 bài
+    const grp = x.get('nhom'), mu = x.get('cochinh') as Muscle | null, other = k === 'nhom' ? 'cochinh' : 'nhom'
+    if (v && grp && mu && (k === 'nhom' || k === 'cochinh') && !allExercises().some(e => e.group === grp && (e.primary.includes(mu) || e.secondary.includes(mu)))) { x.delete(other); toast(`Đã bỏ lọc ${other === 'nhom' ? GROUPS[grp as keyof typeof GROUPS] : MUSCLES[mu]} vì không có bài chung.`) }
+    setSp(x, { replace: true })
+  }
   const tab = (g('tab') || 'list') as 'list' | 'body' | 'equip', m = g('cochinh') as Muscle | ''
   // Danh sách và Bản đồ cơ dùng chung một bộ lọc, chỉ khác cách chọn cơ
   const { main, aux } = useMemo(() => {
@@ -78,7 +84,7 @@ export const Guide = ({ e, noMap }: { e: Exercise; noMap?: boolean }) => <>
   {(e.safety || e.bail) && <Card><H2>An toàn</H2>{e.safety && <p>{e.safety}</p>}{e.bail && <div className="mt-3 rounded-xl border-2 border-bad p-3"><h3 className="font-semibold text-bad">Khi không đẩy hoặc kéo nổi</h3><p>{e.bail}</p></div>}<p className="mt-3 text-sm text-ink2">Dừng khi đau nhói, chóng mặt hoặc đau ngực. Có chấn thương hay bệnh nền: hỏi bác sĩ trước.</p></Card>}
 </>
 export function ExerciseDetail() {
-  const { id = '' } = useParams(), { settings: { goal, unit, activeProgramId }, history, prs, gym, programs } = useStore(), nav = useNavigate(), [del, setDel] = useState(false)
+  const { id = '' } = useParams(), { settings: { goal, unit, activeProgramId, level }, history, prs, gym, programs } = useStore(), nav = useNavigate(), [del, setDel] = useState(false)
   if (!hasEx(id)) return <Page title="Bài tập" back="/bai-tap"><Empty title="Không tìm thấy bài này">Bài có thể đã bị xóa.</Empty></Page>
   const e = getEx(id), rx = e.prescription[goal], best = prs.best.get(id), hist = history.filter(w => w.entries.some(x => x.exerciseId === id && mainSets(x).length)).sort(byTime)
   const key: BestKey = e.log === 'weight_reps' ? 'e1rm' : e.log === 'reps' ? 'reps' : e.log === 'time' ? 'sec' : 'meters'
@@ -86,8 +92,8 @@ export function ExerciseDetail() {
   const p = programs.find(x => x.id === activeProgramId), week = p ? programWeek(p, history) : 1, plan = p ? p.days.flatMap(d => d.items.filter(i => i.exerciseId === id).map(i => ({ d, i }))) : []
   // Mỗi bài liên quan chỉ hiện một lần; bài thiếu dụng cụ dồn xuống mục cuối
   const ids = [e.easier, e.harder, ...e.alternatives].filter((x): x is string => !!x && hasEx(x)), can = (x: string | null): x is string => !!x && hasEx(x) && available(getEx(x), gym)
-  const easier = can(e.easier) ? [e.easier] : [], harder = can(e.harder) ? [e.harder] : [], alt = [...new Set(e.alternatives.filter(can))].filter(x => !easier.includes(x) && !harder.includes(x))
-  if (alt.length < 3 && !e.custom) alt.push(...substitutes(e, gym, [id, ...ids], 3 - alt.length).map(x => x.id))
+  const easier = can(e.easier) ? [e.easier] : e.custom || e.difficulty === 1 ? [] : substitutes(e, gym, [id], 1, { easier: true }).map(x => x.id), harder = can(e.harder) ? [e.harder] : [], alt = [...new Set(e.alternatives.filter(can))].filter(x => !easier.includes(x) && !harder.includes(x))
+  if (alt.length < 3 && !e.custom) alt.push(...substitutes(e, gym, [id, ...ids, ...easier], 3 - alt.length, { level }).map(x => x.id))
   const other = [...new Set(ids)].filter(x => !can(x)), rel = (t: string, l: string[]) => l.length > 0 && <div><h3 className="pt-3 text-sm font-semibold text-ink2">{t}</h3><div className="divide-y divide-line">{l.map(x => <ExRow key={x} ex={getEx(x)} />)}</div></div>
   return <Page title={e.name} back home="/bai-tap" right={<FavBtn id={id} />}>
     {e.nameEn && <p className="-mt-2 text-ink2">{e.nameEn}</p>}

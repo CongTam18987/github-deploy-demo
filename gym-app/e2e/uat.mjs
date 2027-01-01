@@ -50,6 +50,12 @@ await step('9, 15. Tạo bài', async () => {
   await p.getByLabel('Số hiệp').fill('4'); await p.getByLabel('Đến').fill('12'); await btn('Tạo bài tập').tap(); await p.getByRole('heading', { name: 'Bài UAT' }).waitFor(); await wait(); const t = await body()
   ok(t.includes('Mức bạn đã đặt') && !t.includes('Gợi ý chung'), '15: số hiệp ghi là mức bạn đã đặt'); ok(await p.locator('main svg[viewBox]').evaluateAll(l => l.filter(e => e.getBoundingClientRect().height > 150).length) === 2, '15: bản đồ cơ chỉ hiện một lần'); await shot('bai-tu-tao')
 })
-await step('17. Màn hình rộng', async () => { const q = await (await b.newContext({ viewport: { width: 1440, height: 900 } })).newPage(); await q.goto(URL); ok(await q.evaluate(() => getComputedStyle(document.documentElement).scrollbarGutter === 'stable'), '17: giữ chỗ cho thanh cuộn') ; if (SHOTS) await q.screenshot({ path: `${SHOTS}/uat-1440.png` }) })
+await step('17. Màn hình rộng, thanh cuộn thật', async () => {
+  const B = await chromium.launch({ ignoreDefaultArgs: ['--hide-scrollbars'] }), q = await (await B.newContext({ viewport: { width: 1440, height: 900 } })).newPage(); await q.goto(URL); await q.getByRole('button', { name: 'Bắt đầu' }).waitFor()
+  ok(await q.evaluate(() => innerWidth === document.documentElement.clientWidth && document.elementFromPoint(innerWidth - 2, 400).closest('#root')), '17: màn chào phủ tới mép phải, không có dải xám'); if (SHOTS) await q.screenshot({ path: `${SHOTS}/uat-1440.png` })
+  const at = h => q.evaluate(async h => { location.hash = h; await new Promise(r => setTimeout(r, 700)); const m = document.querySelector('main').getBoundingClientRect(), d = document.documentElement; return { mid: Math.round((m.left + m.right) / 2), bar: innerWidth - d.clientWidth } }, h)
+  const a = await at('#/nhap-csv'), tall = await q.evaluate(async () => { document.body.style.minHeight = '3000px'; await new Promise(r => setTimeout(r, 200)); const m = document.querySelector('main').getBoundingClientRect(); return { mid: Math.round((m.left + m.right) / 2), bar: innerWidth - document.documentElement.clientWidth } })
+  ok(a.bar === 0 && tall.bar > 0 && Math.abs(a.mid - tall.mid) <= 1, '17: có hay không có thanh cuộn thì nội dung đứng yên', JSON.stringify([a, tall])); await B.close()
+})
 ok(!errors.length, 'không có lỗi trong console', errors.slice(0, 3))
 await b.close(); srv.kill(); console.log(`\n${pass} đạt, ${fails.length} lỗi`); fails.forEach(f => console.log(' -', f)); process.exit(fails.length ? 1 : 0)

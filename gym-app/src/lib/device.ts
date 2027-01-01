@@ -27,3 +27,8 @@ export function useNow(ms: number, on = true) {
   useEffect(() => { if (!on) return; set(Date.now()); const h = setInterval(() => set(Date.now()), ms); return () => clearInterval(h) }, [ms, on])
   return n
 }
+/** Chỉ báo khi app đang ở nền. Nếu máy đóng băng trang lúc khóa màn hình thì thông báo có thể đến muộn. */
+export function notifyRest() {
+  if (document.visibilityState === 'visible' || !('Notification' in window) || Notification.permission !== 'granted') return
+  void navigator.serviceWorker?.getRegistration().then(r => r?.showNotification('Hết giờ nghỉ', { body: 'Vào hiệp tiếp theo thôi.', tag: 'so-tap-nghi', icon: './icon-192.png' })).catch(() => {})
+}

@@ -1,6 +1,6 @@
-import { db, TABLES, DEFAULT_SETTINGS, seed } from './db'
+import { db, TABLES, DEFAULT_SETTINGS, patchSettings, seed } from './db'
 import { getEx, BUILTIN } from './data'
-import { uid, LB, mkSet } from './logic'
+import { dayKey, uid, LB, mkSet } from './logic'
 import { norm } from './data'
 import type { Exercise, Group, Muscle, SetType, WEntry, Workout } from '../types'
 import { SET_TYPES } from './labels'
@@ -155,7 +155,12 @@ export async function commitImport(p: ParsedImport, mapping: Record<string, stri
   })
   return { added, dup, created: created.length }
 }
-export function download(name: string, text: string, type: string) {
-  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name
-  document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 10_000)
+export function downloadBlob(name: string, b: Blob) {
+  const u = URL.createObjectURL(b), a = document.createElement('a'); a.href = u; a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(u), 10_000)
+}
+export const download = (name: string, text: string, type: string) => downloadBlob(name, new Blob([text], { type }))
+/** Tải bản sao lưu về máy và nhớ thời điểm để biết khi nào cần nhắc lại */
+export async function saveBackup() {
+  const now = Date.now(), text = JSON.stringify(await exportJSON())
+  download(`so-tap-${dayKey(now)}.json`, text, 'application/json'); await patchSettings({ lastExportAt: now, backupSnoozeUntil: null })
 }

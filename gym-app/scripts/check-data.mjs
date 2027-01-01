@@ -72,7 +72,7 @@ if (eqIds.size !== equipment.length) err('equipment', 'trùng id')
 for (const p of programs) for (const d of p.days) for (const i of d.items) if (!ids.has(i.exerciseId)) err(p.id, `giáo án dùng id lạ: ${i.exerciseId}`)
 const poseCount = all.filter(e => poses[e.id]).length
 for (const id of Object.keys(poses)) {
-  if (!ids.has(id)) err('poses', `id lạ: ${id}`)
+  if (!ids.has(id.replace(/~2$/, ''))) err('poses', `id lạ: ${id}`)
   const f = poses[id], moving = f.length >= 2 && new Set(f.map(x => JSON.stringify(x))).size >= 2
   if (!moving) err(id, 'hình phải có ít nhất 2 tư thế khác nhau')
 }

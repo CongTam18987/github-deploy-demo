@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Pause, Play } from 'lucide-react'
+import { Pause, Play, RefreshCw } from 'lucide-react'
 import poses from '../data/poses.json'
 import type { Exercise, Muscle } from '../types'
 import { BodyMap } from './BodyMap'
@@ -62,8 +62,11 @@ function Gear({ p, hand, hand2, front }: { p: Prop; hand: Pt; hand2: Pt; front?:
     case 'sled': return <g><line x1={a[0] + 2} y1={a[1] - 20} x2={a[0] + 14} y2={a[1] + 18} stroke={g} strokeWidth="7" strokeLinecap="round" />{line(70, 148, 176, 70, 3)}<Plate x={a[0] + 22} y={a[1] - 8} /></g>
     case 'topbarS': return <g>{line(x, -18, x, y, 3)}<circle cx={x} cy={y} r="4.5" fill={g} /></g>
     case 'shoulderpad': return <g><rect x={a[0] - 14} y={a[1] - 6} width="26" height="9" rx="4" fill={g} />{line(a[0] - 14, a[1], 56, a[1], 4)}{line(56, 0, 56, 148, 5)}</g>
+    case 'barB':
     case 'barF': return front ? <g>{line(100 - 62, hand[1], 162, hand[1], 3.5)}{[-1, 1].map(s => <g key={s} fill="var(--accent)" stroke="var(--fig)" strokeWidth="1.5"><rect x={100 + s * 52 - 4} y={hand[1] - 15} width="8" height="30" rx="2" /><rect x={100 + s * 60 - 2.5} y={hand[1] - 10} width="5" height="20" rx="2" /></g>)}</g> : null
     case 'dbF': return <g fill="var(--accent)" stroke="var(--fig)" strokeWidth="1.5">{[200 - hand[0], hand[0]].map(hx => <g key={hx}><rect x={hx - 12} y={hand[1] - 5.5} width="8" height="11" rx="2" /><rect x={hx + 4} y={hand[1] - 5.5} width="8" height="11" rx="2" /><rect x={hx - 4} y={hand[1] - 2} width="8" height="4" /></g>)}</g>
+    case 'dbE': return <g fill="var(--accent)" stroke="var(--fig)" strokeWidth="1.5">{[hand, hand2].map((h, i) => <circle key={i} cx={h[0]} cy={h[1]} r="7" />)}</g>
+    case 'cableF': return <g>{line(hand[0], hand[1], hand2[0], hand2[1], 4)}{line(100, hand[1], 100, -18, 1.8)}{line(84, -17, 116, -17, 5)}</g>
     case 'pulleys': return <g>{[-1, 1].map(s => <g key={s}>{line(100 + s * 88, -12, 100 + s * 88, 148, 6)}{line(100 + s * 84, a[0], 100 + s * (hand[0] - 100), hand[1], 1.8)}</g>)}</g>
     case 'pullbar': return <g>{line(100, -18, 100, hand[1], 2)}{line(100 - (a[1] ?? 48), hand[1] + 3, 100 + (a[1] ?? 48), hand[1] + 3, 4)}{line(76, 122, 124, 122, 7)}{line(100, 122, 100, 148)}</g>
     case 'topbar': return <g>{line(40, a[0], 160, a[0], 5)}{line(40, a[0], 40, -18, 4)}{line(160, a[0], 160, -18, 4)}</g>
@@ -71,7 +74,7 @@ function Gear({ p, hand, hand2, front }: { p: Prop; hand: Pt; hand2: Pt; front?:
     default: return null
   }
 }
-const BEHIND = new Set(['bench', 'incline', 'seat', 'box', 'pad', 'pulleys', 'pullbar', 'topbar', 'stool', 'rail', 'topbarS', 'shoulderpad', 'sled', 'ln', 'ball', 'leverF', 'bikeM', 'ellipM', 'bandH', 'band', 'lever', 'barb'])
+const BEHIND = new Set(['bench', 'incline', 'seat', 'box', 'pad', 'pulleys', 'pullbar', 'topbar', 'stool', 'rail', 'topbarS', 'shoulderpad', 'sled', 'ln', 'ball', 'leverF', 'bikeM', 'ellipM', 'bandH', 'band', 'lever', 'barb', 'barB'])
 
 // ---------- Từ tư thế thô sang khớp thật, rồi nội suy giữa hai tư thế ----------
 interface Limb3 { o: Pt; mid: Pt; end: Pt }
@@ -202,18 +205,20 @@ export function positionAt(ms: number, n: number, p: { move: number; rest: numbe
   return n - 1 - walk(t - p.end)
 }
 const still = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
-export function Animated({ ex, className = '' }: { ex: Exercise; className?: string }) {
-  const q = P[ex.id], [ms, set] = useState(0), circ = !!(q[0].cyc ?? q[0].hcyc)
-  useEffect(() => { let h = 0, t0 = 0, last = 0; const f = (t: number) => { t0 ||= t; if (t - last > 30) { last = t; set(t - t0) } h = requestAnimationFrame(f) }; h = requestAnimationFrame(f); return () => cancelAnimationFrame(h) }, [ex.id])
+export function Animated({ ex, pose = ex.id, className = '' }: { ex: Exercise; pose?: string; className?: string }) {
+  const q = P[pose], [ms, set] = useState(0), circ = !!(q[0].cyc ?? q[0].hcyc)
+  useEffect(() => { let h = 0, t0 = 0, last = 0; const f = (t: number) => { t0 ||= t; if (t - last > 30) { last = t; set(t - t0) } h = requestAnimationFrame(f) }; h = requestAnimationFrame(f); return () => cancelAnimationFrame(h) }, [pose])
   const body = circ ? spin(q[0], (ms / (ex.type === 'cardio' ? 1100 : 2600)) % 1) : undefined
-  return <PoseSVG id={ex.id} i={positionAt(ms, q.length, pace(ex, q.length))} body={body} ms={ex.primary} label={`Hình chuyển động: ${ex.name}`} className={className} />
+  return <PoseSVG id={pose} i={positionAt(ms, q.length, pace(ex, q.length))} body={body} ms={ex.primary} label={`Hình chuyển động: ${ex.name}`} className={className} />
 }
+const VIEW = (q: Pose[]) => (q[0].top ? 'Nhìn từ trên xuống' : q[0].v === 'f' ? 'Nhìn từ phía trước' : 'Nhìn từ bên cạnh')
 export function Illustration({ ex }: { ex: Exercise }) {
-  const [run, setRun] = useState(() => !still()), q = P[ex.id]
+  const [run, setRun] = useState(() => !still()), [alt, setAlt] = useState(false), pose = alt ? ex.id + '~2' : ex.id, q = P[pose]
   if (!q) return <div className="rounded-xl bg-surface p-3"><BodyMap primary={ex.primary} secondary={ex.secondary} className="h-60" /><p className="pt-2 text-center text-sm text-ink2">Đỏ đậm: cơ chính. Đỏ nhạt: cơ phụ.</p></div>
   return <div className="rounded-2xl bg-surface p-3">
-    {run ? <Animated ex={ex} className="mx-auto max-h-[46dvh] w-full" /> : <div className="grid grid-cols-2 gap-2">{q.map((_, i) => <figure key={i}><PoseSVG id={ex.id} i={i} ms={ex.primary} label={`${ex.name}: bước ${i + 1}`} className="w-full" /><figcaption className="text-center text-sm text-ink2">{q.length === 2 ? (i ? 'Kết thúc' : 'Bắt đầu') : `Bước ${i + 1}`}</figcaption></figure>)}</div>}
-    <div className="flex items-center justify-between gap-2"><p className="text-sm text-ink2">{q[0].top ? 'Nhìn từ trên xuống. ' : ''}Đỏ: cơ chính. Hình minh họa đơn giản, làm theo phần hướng dẫn bên dưới.</p><button type="button" className="inline-flex min-h-12 shrink-0 items-center gap-2 rounded-xl bg-surface2 px-4 font-medium" onClick={() => setRun(!run)}>{run ? <><Pause size={18} />Dừng</> : <><Play size={18} />Chạy</>}</button></div>
+    {run ? <Animated ex={ex} pose={pose} className="mx-auto max-h-[46dvh] w-full" /> : <div className="grid grid-cols-2 gap-2">{q.map((_, i) => <figure key={i}><PoseSVG id={pose} i={i} ms={ex.primary} label={`${ex.name}: bước ${i + 1}`} className="w-full" /><figcaption className="text-center text-sm text-ink2">{q.length === 2 ? (i ? 'Kết thúc' : 'Bắt đầu') : `Bước ${i + 1}`}</figcaption></figure>)}</div>}
+    <p className="mt-1 text-sm text-ink2">{VIEW(q)}. Đỏ: cơ chính. Hình minh họa đơn giản, làm theo phần hướng dẫn bên dưới.</p>
+    <div className="mt-2 flex flex-wrap gap-2">{P[ex.id + '~2'] && <button type="button" className="inline-flex min-h-12 flex-1 items-center justify-center gap-2 rounded-xl bg-surface2 px-4 font-medium" onClick={() => setAlt(!alt)}><RefreshCw size={18} />Đổi góc nhìn</button>}<button type="button" className="inline-flex min-h-12 flex-1 items-center justify-center gap-2 rounded-xl bg-surface2 px-4 font-medium" onClick={() => setRun(!run)}>{run ? <><Pause size={18} />Dừng</> : <><Play size={18} />Chạy</>}</button></div>
   </div>
 }
 /** Bài có hình chuyển động; bài tự tạo thì không */

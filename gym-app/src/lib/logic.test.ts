@@ -36,28 +36,55 @@ describe('1RM, khối lượng, kỷ lục', () => {
     expect(r.events.map(e => e.key).sort()).toEqual(['e1rm', 'kg'])
   })
 })
-describe('tăng tạ', () => {
-  const s = (id: string, sets: WSet[], g = gym(), u: 'kg' | 'lb' = 'kg', max = 12) => L.suggestNext(entry(id, sets, { repMax: max }), g, u)
-  it('thân trên +2,5, thân dưới +5', () => {
-    expect(s('bench-press', [set(60, 12), set(60, 12)])!.kg).toBeCloseTo(62.5)
-    expect(s('back-squat', [set(100, 12), set(100, 13)])!.kg).toBeCloseTo(105)
+describe('gợi ý tăng, giữ, giảm', () => {
+  const s = (id: string, sets: WSet[], g = gym(), u: 'kg' | 'lb' = 'kg', prev: WSet[] | null = sets, r = { repMin: 8, repMax: 12 }) => L.suggestNext([entry(id, sets, r), ...(prev ? [entry(id, prev, r)] : [])], g, u)
+  it('hai buổi liền đạt mức cao thì tăng mức nhỏ nhất: tạ đòn 2,5 kg, tạ đơn 1 kg', () => {
+    expect(s('bench-press', [set(60, 12), set(60, 12)])).toMatchObject({ kind: 'weight', kg: 62.5, reps: 8 })
+    expect(s('back-squat', [set(100, 12), set(100, 13)])!.kg).toBeCloseTo(102.5)
+    expect(s('dumbbell-curl', [set(8, 12)], { ...gym(), dumbbells: [7, 8, 8.5, 9, 10] })!.kg).toBeCloseTo(9)
   })
-  it('thiếu lần hoặc bỏ hiệp thì không đề xuất', () => {
-    expect(s('bench-press', [set(60, 12), set(60, 11)])).toBeNull()
-    expect(s('bench-press', [set(60, 12), set(60, 12, { done: false })])).toBeNull()
+  it('mới một buổi đạt, hoặc buổi trước tạ nhẹ hơn, thì giữ', () => {
+    expect(s('bench-press', [set(60, 12)], gym(), 'kg', null)).toMatchObject({ kind: 'hold', kg: 60 })
+    expect(s('bench-press', [set(62.5, 12)], gym(), 'kg', [set(60, 12)])).toMatchObject({ kind: 'hold', kg: 62.5 })
+    expect(s('bench-press', [set(60, 12), set(60, 11)])!.kind).toBe('hold')
   })
-  it('làm tròn theo tạ của phòng gym', () => {
+  it('hai buổi liền dưới mức thấp thì giảm 5–10%', () => {
+    const r = s('bench-press', [set(60, 6)])!; expect(r.kind).toBe('down'); expect(r.kg! / 60).toBeGreaterThanOrEqual(0.9); expect(r.kg! / 60).toBeLessThanOrEqual(0.95)
+    expect(s('bench-press', [set(60, 6)], gym(), 'kg', [set(60, 9)])!.kind).toBe('hold')
+  })
+  it('theo tạ có ở phòng gym, hết tạ thì thêm lần', () => {
     expect(s('bench-press', [set(60, 12)], { ...gym(), plates: [20, 10, 5] })!.kg).toBeCloseTo(70)
-    expect(s('dumbbell-curl', [set(8, 12)], { ...gym(), dumbbells: [4, 8, 12] })!.kg).toBeCloseTo(12)
     expect(s('dumbbell-curl', [set(12, 12)], { ...gym(), dumbbells: [4, 8, 12] })!.kind).toBe('reps')
   })
   it('đơn vị lb', () => {
     const g = { ...gym(), barKg: 45 / L.LB, plates: [45, 25, 10, 5, 2.5].map(x => x / L.LB) }
     expect(L.toUnit(s('bench-press', [set(135 / L.LB, 12)], g, 'lb')!.kg!, 'lb')).toBe(140)
   })
-  it('máy hỗ trợ thì giảm mức hỗ trợ; bài không tạ gợi ý bài khó hơn', () => {
+  it('máy hỗ trợ thì giảm hỗ trợ; bài không tạ gợi ý bài khó hơn', () => {
     expect(s('assisted-pull-up', [set(30, 12)])!.kg).toBeCloseTo(25)
     expect(s('push-up', [set(null, 15)])!.exerciseId).toBe('diamond-push-up')
+  })
+})
+describe('bài hợp phòng tập', () => {
+  it('cả 4 kiểu phòng: mọi giáo án đổi xong chỉ còn bài tập được, không trùng bài trong buổi', () => {
+    for (const x of GYM_PRESETS) { const g = { id: 'x', name: x.name, ...x.gym }; for (const p of PROGRAMS) for (const d of p.days) {
+      const ids = L.fitDay(d, g, 'muscle').flatMap(r => (r.ex ? [r.ex] : []))
+      for (const e of ids) expect(available(e, g), `${x.name} / ${p.name} / ${e.name}`).toBe(true)
+      expect(new Set(ids.map(e => e.id)).size, `${x.name} / ${p.name} / ${d.name}`).toBe(ids.length)
+    } }
+  })
+  it('bài thay cùng cơ chính và cùng kiểu chuyển động đứng trước', () => {
+    const home = { id: 'h', name: 'h', ...GYM_PRESETS.find(x => x.key.includes('home') || x.name.includes('tạ đơn'))!.gym }, ex = getEx('bench-press'), r = L.substitutes(ex, home, [])
+    expect(r.length).toBeGreaterThan(0); expect(r[0].pattern).toBe(ex.pattern); expect(r[0].primary.some(m => ex.primary.includes(m))).toBe(true)
+  })
+})
+describe('nhắc sao lưu', () => {
+  const now = Date.UTC(2026, 5, 20), ws = [1, 2, 3, 4, 5].map(d => wo(now - d * L.DAY, []))
+  it('đủ 5 buổi mới và quá 14 ngày', () => {
+    const s = { ...DEFAULT_SETTINGS }
+    expect(L.backupDue(ws, s, now)).toBe(5); expect(L.backupDue(ws.slice(1), s, now)).toBe(0)
+    expect(L.backupDue(ws, { ...s, lastExportAt: now - 13 * L.DAY }, now)).toBe(0); expect(L.backupDue(ws, { ...s, lastExportAt: now - 15 * L.DAY }, now)).toBe(5)
+    expect(L.backupDue(ws, { ...s, backupRemind: false }, now)).toBe(0); expect(L.backupDue(ws, { ...s, backupSnoozeUntil: now + 1 }, now)).toBe(0)
   })
 })
 describe('bánh tạ và khởi động', () => {

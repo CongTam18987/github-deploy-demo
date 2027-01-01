@@ -29,7 +29,7 @@ export const GYM_PRESETS: { key: string; name: string; desc: string; gym: Omit<G
   { key: 'dumbbell', name: 'Ở nhà có tạ đơn', desc: 'Tạ đơn, ghế và dây kháng lực', gym: { equipment: ['dumbbell', 'bench_flat', 'bench_incline', 'band'], barKg: 20, plates: [], dumbbells: [2, 4, 6, 8, 10, 12, 15, 20], kettlebells: [], stackStep: 5 } },
   { key: 'none', name: 'Ở nhà, không dụng cụ', desc: 'Chỉ dùng trọng lượng cơ thể', gym: { equipment: [], barKg: 20, plates: [], dumbbells: [], kettlebells: [], stackStep: 5 } },
 ]
-export const DEFAULT_SETTINGS: Settings = { id: 'app', onboarded: false, goal: 'muscle', level: 1, daysPerWeek: 3, unit: 'kg', theme: 'system', activeGymId: 'gym-default', activeProgramId: null, sound: true, vibrate: true, wakeLock: true, autoWarmup: true, deloadUntil: null, deloadSnoozeUntil: null, lastDeloadAt: null }
+export const DEFAULT_SETTINGS: Settings = { id: 'app', onboarded: false, goal: 'muscle', level: 1, daysPerWeek: 3, unit: 'kg', theme: 'system', activeGymId: 'gym-default', activeProgramId: null, sound: true, vibrate: true, wakeLock: true, autoWarmup: true, lastExportAt: null, backupRemind: true, backupSnoozeUntil: null, restNotify: false, deloadUntil: null, deloadSnoozeUntil: null, lastDeloadAt: null }
 
 /** Tạo bản ghi nền khi mở app lần đầu. Không tạo dữ liệu tập giả. */
 export async function seed() {

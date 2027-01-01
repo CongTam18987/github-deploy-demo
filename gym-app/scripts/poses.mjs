@@ -54,7 +54,7 @@ const P={
 'hip-thrust':[s({hip:[96,126],t:-54,h:[100,122],f:[134,146]},['box',24,104,38,46],['bar',100,118]),s({hip:[98,104],t:-86,h:[98,98],f:[134,146]},['box',24,104,38,46],['bar',100,96])],
 'glute-bridge':[s({hip:[96,140],t:-90,h:[92,145],el:[74,145],f:[128,146],kb:-1}),s({hip:[94,116],t:-116,h:[92,145],el:[74,145],f:[128,146],kb:-1})],
 'standing-calf-raise':[s({hip:[90,72],h:[104,32],el:[104,48],f:[90,140],heel:6},['box',92,142,24,8],['shoulderpad',90,26]),s({hip:[90,60],h:[104,20],el:[104,36],f:[90,128],heel:-14},['box',92,142,24,8],['shoulderpad',90,14])],
-'plank':[s({hip:[88,120],t:72,h:[146,146],el:[126,146],f:[32,126],kn:[60,144]}),s({hip:[86,122],t:80,h:[148,146],el:[128,146],f:[20,142]})],
+'plank':[s({hip:[89,119],t:76,h:[150,146],el:[130,146],f:[20,142]}),s({hip:[89,116.5],t:74.5,h:[150,146],el:[130,146],f:[20,142]})],
 'crunch':[s({hip:[96,140],t:-90,h:[48,132],el:[46,120],f:[128,146]}),s({hip:[96,140],t:-62,h:[52,112],el:[64,106],f:[128,146]})],
 'hanging-knee-raise':[s({hip:[92,94],h:[92,4],f:[84,147]},['topbarS',92,4]),s({hip:[94,92],t:-8,h:[92,4],f:[120,104],kn:[126,76]},['topbarS',92,4])],
 'lying-leg-raise':[s({hip:[92,140],t:-90,h:[92,145],el:[72,145],f:[160,142]}),s({hip:[92,140],t:-90,h:[92,145],el:[72,145],f:[100,73]})],
@@ -346,9 +346,45 @@ Object.assign(P,{
 'rowing-intervals':cp('rowing-steady'),
 })
 for(const id of ['cable-external-rotation','cable-internal-rotation','band-external-rotation','standing-torso-rotation','cross-body-shoulder-stretch','upper-trap-stretch','cable-woodchop','lateral-lunge-shift'])P[id].forEach(x=>{x.lin=1})
+// ---------- Góc nhìn thứ hai: thêm "~2" sau mã bài ----------
+{
+const F=(...a)=>f({lin:1,...a[0]},...a.slice(1)),hinge={hip:84,tor:16,hd:[0,12],f:[14,146],kn:[14,114]},dq={hip:112,tor:36,kn:[26,113],f:[16,146]},up={hip:78,f:[12,146]}
+const lg=(pr,box)=>[F({hip:78,h:[20,85],f:[8,146],f2:[-9,box?110:146],kn2:[-9,box?104:112]},...box??[],pr),F({hip:106,h:[20,113],f:[10,146],kn:[11,113],f2:[-10,box?112:142],kn2:[-10,139]},...box??[],pr)]
+const tp=(g,st={el:[25,46],h:[31,44]},en={el:[37,57],h:[32,56]})=>[top({lin:1,f:[20,124],kn:[17,112],...st},bedF,[g]),top({lin:1,f:[20,124],kn:[17,112],...en},bedF,[g])]
+const seatS={hip:[84,108],f:[118,146],kn:[116,112]},curl=g=>[F({...up,h:[19,85],el:[18,61]},[g]),F({...up,h:[20,42],el:[18,61]},[g])]
+const pd=w=>[F({...up,h:[w,50],el:[19,59]},['cableF']),F({...up,h:[w,84],el:[19,59]},['cableF'])],row=g=>[F({...hinge,h:[20,117]},[g]),F({...hinge,h:[24,92],el:[33,76]},[g])]
+const Q={
+'back-squat':[F({...up,h:[32,33],el:[33,57]},['barB']),F({...dq,h:[32,73],el:[33,97]},['barB'])],
+'front-squat':[F({...up,h:[14,34],el:[20,46]},['barF']),F({...dq,h:[14,76],el:[20,88]},['barF'])],
+'goblet-squat':[F({...up,h:[0,50],el:[19,58]},['dbv']),F({...dq,h:[0,92],el:[18,99]},['dbv'])],
+'bodyweight-squat':[F({...up,h:[19,85],el:[18,61]}),F({...dq,h:[13,76],el:[17,79]})],
+'deadlift':[F({hip:102,tor:28,hd:[0,6],kn:[13,113],f:[11,146],h:[20,125]},['barF']),F({...up,h:[20,85]},['barF'])],
+'romanian-deadlift':[F({...up,h:[20,85]},['barF']),F({...hinge,h:[20,117]},['barF'])],
+'dumbbell-romanian-deadlift':[F({...up,h:[20,85]},['dbF']),F({...hinge,h:[20,117]},['dbF'])],
+'barbell-row':row('barF'),'dumbbell-bent-over-row':row('dbF'),
+'barbell-curl':curl('barF'),'ez-bar-curl':curl('barF'),'dumbbell-curl':curl('dbF'),'hammer-curl':curl('dbE'),
+'triceps-pushdown':pd(13),'rope-pushdown':pd(7),
+'front-raise':[F({...up,h:[19,85],el:[18,61]},['dbF']),F({...up,h:[19,39],el:[18,38]},['dbF'])],
+'walking-lunge':lg(['dbE']),'reverse-lunge':lg(['none']),'bulgarian-split-squat':lg(['dbE'],[['box',72,112,48,36]]),
+'kettlebell-swing':[F({hip:90,tor:22,hd:[0,9],kn:[18,116],f:[14,146],h:[0,112],el:[10,92]},['kb']),F({...up,f:[14,146],h:[0,42],el:[9,40]},['kb'])],
+'farmers-walk':[F({...up,h:[20,85],f:[9,146],f2:[-9,138],kn2:[-9,106]},['dbE']),F({...up,h:[20,85],f:[9,138],kn:[9,106],f2:[-9,146],kn2:[-9,112]},['dbE'])],
+'bench-press':tp('barF'),'incline-bench-press':tp('barF',{el:[25,42],h:[31,38]},{el:[37,54],h:[32,48]}),'close-grip-bench-press':tp('barF',{el:[19,48],h:[13,46]},{el:[25,66],h:[14,60]}),
+'dumbbell-bench-press':tp('dbF',{el:[22,45],h:[18,44]},{el:[38,55],h:[37,54]}),'incline-dumbbell-press':tp('dbF',{el:[22,41],h:[18,38]},{el:[38,51],h:[37,47]}),
+'overhead-press':[s({hip:[90,85],kn:[92,116],h:[104,38],el:[104,62]},['bar']),s({hip:[90,85],kn:[92,116],h:[92,-6]},['bar'])],
+'standing-dumbbell-press':[s({h:[102,28],el:[103,53]},['db']),s({h:[91,-14]},['db'])],
+'dumbbell-shoulder-press':[s({...seatS,h:[96,58],el:[97,83]},['seat',84,114],['db']),s({...seatS,h:[85,16]},['seat',84,114],['db'])],
+'machine-shoulder-press':[s({...seatS,h:[98,58],el:[98,83]},['seat',84,114],['handle',98,58]),s({...seatS,h:[90,17]},['seat',84,114],['handle',90,17])],
+'lat-pulldown':[s({hip:[76,110],t:-4,f:[112,146],kn:[108,110],h:[92,19]},['box',60,116,32,32],['cable',112,-12]),s({hip:[76,110],t:-14,f:[112,146],kn:[108,110],h:[86,64],el:[64,90]},['box',60,116,32,32],['cable',112,-12])],
+'close-grip-pulldown':[s({hip:[76,110],f:[112,146],kn:[108,110],h:[96,22]},['box',60,116,32,32],['cable',112,-12]),s({hip:[76,110],t:-14,f:[112,146],kn:[108,110],h:[88,72],el:[67,91]},['box',60,116,32,32],['cable',112,-12])],
+'pull-up':[s({hip:[80,90],t:3,h:[94,-3],f:[62,146],kn:[78,124]},['topbarS',94,-3]),s({hip:[70,58],t:7,h:[94,-3],el:[90,32],f:[48,112],kn:[68,92]},['topbarS',94,-3])],
+'chin-up':[s({hip:[80,90],t:3,h:[94,-3],f:[62,146],kn:[78,124]},['topbarS',94,-3]),s({hip:[72,58],t:2,h:[94,-3],el:[96,24],f:[50,112],kn:[70,92]},['topbarS',94,-3])],
+}
+for(const k in Q){if(!P[k])throw new Error('góc 2 của bài lạ: '+k);Q[k].forEach(x=>{x.props=x.props.filter(q=>q[0]!=='none')});P[k+'~2']=Q[k]}
+console.log(Object.keys(Q).length+' bài có góc nhìn thứ hai')
+}
 fs.writeFileSync('src/data/poses.json',JSON.stringify(P)+'\n')
 // Đồng bộ nhãn hình minh họa trong thư viện
 let n=0;const all=new Set()
 for(const g of fs.readdirSync('src/data/exercises')){const u='src/data/exercises/'+g,raw=fs.readFileSync(u,'utf8'),a=JSON.parse(raw);for(const e of a){all.add(e.id);e.illustration=P[e.id]?'pose':'muscle';if(P[e.id])n++;else console.log('thiếu',e.id)}fs.writeFileSync(u,JSON.stringify(a,null,raw.includes('\n  ')?1:0)+'\n')}
-for(const k in P)if(!all.has(k))console.log('thừa',k)
+for(const k in P)if(!all.has(k.replace('~2','')))console.log('thừa',k)
 console.log(n+'/'+all.size+' bài có hình chuyển động')

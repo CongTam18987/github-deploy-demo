@@ -53,6 +53,8 @@ export interface Settings {
   id: 'app'; onboarded: boolean; goal: Goal; level: Difficulty; daysPerWeek: number
   unit: 'kg' | 'lb'; theme: 'system' | 'light' | 'dark'; activeGymId: string; activeProgramId: string | null
   sound: boolean; vibrate: boolean; wakeLock: boolean; autoWarmup: boolean
+  /** Lần xuất JSON gần nhất, nhắc sao lưu, thông báo hết giờ nghỉ khi app chạy nền */
+  lastExportAt: number | null; backupRemind: boolean; backupSnoozeUntil: number | null; restNotify: boolean
   deloadUntil: number | null; deloadSnoozeUntil: number | null; lastDeloadAt: number | null
 }
 export interface EquipmentInfo { id: string; name: string; nameEn: string; category: 'free' | 'machine' | 'rack' | 'cardio' | 'accessory' | 'none'; purpose: string; setup: string[]; mistakes: string[] }

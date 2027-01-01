@@ -74,8 +74,11 @@ export const Empty = ({ title, children }: { title: string; children?: ReactNode
 type T = { id: number; text: string; action?: { label: string; fn: () => void } }
 let push: (t: Omit<T, 'id'>) => void = () => {}
 export const toast = (text: string, action?: T['action']) => push({ text, action })
+/** Đổi trang thì tắt thông báo cũ; thông báo vừa bật cùng lúc chuyển trang vẫn hiện */
+export const clearToast = () => drop()
+let drop: () => void = () => {}
 export function Toaster() {
   const [t, setT] = useState<T | null>(null)
-  useEffect(() => { let h = 0; push = x => { clearTimeout(h); setT({ ...x, id: Date.now() }); h = window.setTimeout(() => setT(null), x.action ? 7000 : 3500) }; return () => clearTimeout(h) }, [])
+  useEffect(() => { let h = 0; push = x => { clearTimeout(h); setT({ ...x, id: Date.now() }); h = window.setTimeout(() => setT(null), x.action ? 7000 : 3500) }; drop = () => setT(c => (c && Date.now() - c.id > 800 ? null : c)); return () => clearTimeout(h) }, [])
   return <div aria-live="polite" style={{ bottom: `calc(${location.hash.startsWith('#/tap') ? 160 : 80}px + env(safe-area-inset-bottom))` }} className="pointer-events-none fixed inset-x-0 z-50 flex justify-center px-4">{t && <div key={t.id} className="pointer-events-auto flex max-w-xl items-center gap-2 rounded-xl bg-ink px-4 py-1 text-bg shadow-lg motion-safe:animate-[up_.18s_ease-out]"><span className="py-2 text-sm">{t.text}</span>{t.action && <button className="min-h-12 shrink-0 px-2 font-semibold underline" onClick={() => { t.action!.fn(); setT(null) }}>{t.action.label}</button>}</div>}</div>
 }
