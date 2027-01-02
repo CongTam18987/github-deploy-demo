@@ -1,0 +1,12 @@
+{
+  "home-hello":  "Chào con! Mình là Nghé. Con chạm vào thẻ có bàn tay để chơi nhé!",
+  "home-pick":   "Con chạm vào thẻ có bàn tay nhé!",
+  "home-soon":   "Trò này đang ngủ. Con chơi trò có bàn tay nhé!",
+  "trace-pick":  "Con chọn một chữ nhé!",
+  "trace-start": "Con đặt ngón tay vào chấm tròn, rồi kéo theo bàn tay nhé!",
+  "trace-hint":  "Con nhìn bàn tay, rồi làm theo nhé!",
+  "trace-again": "Giỏi quá! Mình tô thêm lần nữa nhé!",
+  "trace-last":  "Hay quá! Một lần nữa thôi!",
+  "trace-done":  "Hoan hô! Con giỏi lắm!",
+  "trace-next":  "Con chạm mũi tên để chơi tiếp nhé!"
+}

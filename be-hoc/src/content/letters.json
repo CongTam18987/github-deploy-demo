@@ -1,0 +1,5 @@
+[
+  { "id": "vi-a", "lang": "vi", "glyph": "A", "sound": "a",  "word": "áo", "picture": "ao", "color": "#FF6B4A" },
+  { "id": "vi-b", "lang": "vi", "glyph": "B", "sound": "bờ", "word": "bò", "picture": "bo", "color": "#2FA8E0" },
+  { "id": "vi-c", "lang": "vi", "glyph": "C", "sound": "cờ", "word": "cá", "picture": "ca", "color": "#3DB85A" }
+]

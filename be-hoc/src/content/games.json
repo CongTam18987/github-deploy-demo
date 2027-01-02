@@ -1,0 +1,8 @@
+[
+  { "id": "trace",  "name": "Tô chữ",    "picture": "game-trace",  "color": "#FF8A5B", "ready": true },
+  { "id": "count",  "name": "Tô số",     "picture": "game-count",  "color": "#4CC2F1", "ready": false },
+  { "id": "cards",  "name": "Thẻ từ",    "picture": "game-cards",  "color": "#FFC93C", "ready": false },
+  { "id": "shadow", "name": "Ghép bóng", "picture": "game-shadow", "color": "#9B7BEA", "ready": false },
+  { "id": "color",  "name": "Tô màu",    "picture": "game-color",  "color": "#FF7BAC", "ready": false },
+  { "id": "dots",   "name": "Nối số",    "picture": "game-dots",   "color": "#5CCB6F", "ready": false }
+]
