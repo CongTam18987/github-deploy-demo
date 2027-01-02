@@ -14,7 +14,7 @@ export default defineConfig({
       workbox: { globPatterns: ['**/*.{js,css,html,svg,png,jpg,webp,woff2}'], maximumFileSizeToCacheInBytes: 5_000_000, navigateFallback: 'index.html' },
       manifest: {
         name: 'Sổ Tập – Nhật ký tập gym', short_name: 'Sổ Tập', lang: 'vi',
-        description: 'Thư viện 298 bài tập, giáo án và nhật ký tập gym, chạy offline.',
+        description: 'Thư viện 340 bài tập gym và boxing, giáo án và nhật ký tập gym, chạy offline.',
         start_url: './', scope: './', display: 'standalone', orientation: 'portrait',
         background_color: '#101318', theme_color: '#101318',
         icons: [

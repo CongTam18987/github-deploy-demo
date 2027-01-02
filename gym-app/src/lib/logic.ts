@@ -18,13 +18,15 @@ export const isWorking = (s: WSet) => s.done && s.type !== 'warmup'
 export const mainSets = (e: WEntry) => (e.section === 'main' ? e.sets.filter(isWorking) : [])
 export const setVolume = (ex: Exercise, s: WSet) => (ex.log === 'weight_reps' && !ex.assisted ? (s.kg ?? 0) * (s.reps ?? 0) * ex.volumeFactor : 0)
 export const workoutVolume = (w: Workout) => w.entries.reduce((t, e) => { const ex = getEx(e.exerciseId); return t + mainSets(e).reduce((a, s) => a + setVolume(ex, s), 0) }, 0)
-export const workoutSets = (w: Workout) => w.entries.reduce((t, e) => t + mainSets(e).length, 0)
+/** Số hiệp tập tạ. Hiệp boxing đếm riêng bằng `boxingStats`. */
+export const isBoxing = (e: WEntry) => getEx(e.exerciseId).type === 'boxing'
+export const workoutSets = (w: Workout) => w.entries.reduce((t, e) => t + (isBoxing(e) ? 0 : mainSets(e).length), 0)
 
 export interface Best { e1rm: number; kg: number; reps: number; sec: number; meters: number }
 export type BestKey = keyof Best
 /** 1RM ước tính chỉ dùng hiệp 1–12 lần vì công thức lệch nhiều khi số lần cao. */
 export function setBest(ex: Exercise, s: WSet): Partial<Best> {
-  if (!isWorking(s)) return {}
+  if (!isWorking(s) || ex.type === 'boxing') return {}
   if (ex.log === 'weight_reps') {
     const kg = s.kg ?? 0, reps = s.reps ?? 0
     if (reps <= 0) return {}
@@ -128,7 +130,7 @@ const plain = (e: WEntry) => e.sets.filter(s => s.done && (s.type === 'normal' |
 /** Hai buổi liền đạt trần mới tăng một nấc nhỏ nhất, hai buổi liền dưới sàn thì giữ hoặc giảm 5–10%. */
 export function suggestNext(recent: WEntry[], gym: Gym, unit: Unit): Suggestion | null {
   const [last, prev] = recent; if (!last || last.section !== 'main') return null
-  const ex = getEx(last.exerciseId), sets = plain(last); if (!sets.length || ex.log === 'distance') return null
+  const ex = getEx(last.exerciseId), sets = plain(last); if (!sets.length || ex.log === 'distance' || ex.type === 'boxing') return null
   const time = ex.log === 'time', lo = last.repMin, hi = last.repMax, val = (s: WSet) => (time ? s.sec : s.reps) ?? 0, low = Math.min(...sets.map(val)), word = time ? 'giây' : 'lần'
   const load = (e: WEntry) => { const k = plain(e).map(s => s.kg ?? 0); return ex.assisted ? Math.min(...k) : Math.max(...k) }, cur = load(last), u = (kg: number) => `${toUnit(kg, unit).toLocaleString('vi-VN')} ${unit}`
   const weighted = ex.log === 'weight_reps', P = prev ? plain(prev) : []
@@ -189,7 +191,7 @@ export function substitutes(ex: Exercise, gym: Gym | undefined, exclude: string[
     return s
   }
   const V = (m: Exercise['primary'][number]) => MUSCLE_TO_V[m]
-  const fam = (t: string) => (t === 'mobility' || t === 'stretch' ? 'prep' : t === 'cardio' ? 'cardio' : 'strength')
+  const fam = (t: string) => (t === 'mobility' || t === 'stretch' ? 'prep' : t === 'cardio' || t === 'boxing' ? t : 'strength')
   // Ưu tiên cùng cơ chính; thiếu thì lấy bài có cơ đó là cơ phụ; cuối cùng là bài cùng loại.
   const tier = (c: Exercise) => (c.primary.some(m => ex.primary.includes(m) || (V(m) && ex.primary.some(p => V(p) === V(m)))) ? 0
     : ex.alternatives.includes(c.id) || c.secondary.some(m => ex.primary.includes(m) || (V(m) && ex.primary.some(p => V(p) === V(m)))) ? 1 : fam(ex.type) === 'strength' && ex.primary.some(V) ? 9 : 2)
@@ -208,10 +210,10 @@ export function weekStreak(workouts: Workout[], now = Date.now()) {
   while (weeks.has(c)) { n++; c = addWeeks(c, -1) }
   return n
 }
-/** Cơ chính tính 1 hiệp, cơ phụ tính 0,5 hiệp. */
-export function setCredit(ex: Exercise): Partial<Record<VGroup, number>> {
+/** Cơ chính tính 1 hiệp, cơ phụ tính 0,5 hiệp. Cardio và boxing không tính vào số hiệp nhóm cơ. */
+export const setCredit = (ex: Exercise): Partial<Record<VGroup, number>> => (['mobility', 'stretch', 'cardio', 'boxing'].includes(ex.type) ? {} : muscleCredit(ex))
+function muscleCredit(ex: Exercise) {
   const out: Partial<Record<VGroup, number>> = {}
-  if (ex.type === 'mobility' || ex.type === 'stretch' || ex.type === 'cardio') return out
   for (const m of ex.secondary) { const v = MUSCLE_TO_V[m]; if (v) out[v] = 0.5 }
   for (const m of ex.primary) { const v = MUSCLE_TO_V[m]; if (v) out[v] = 1 }
   return out
@@ -236,7 +238,7 @@ export function balance(workouts: Workout[], from: number) {
   const o = { push: 0, pull: 0, upper: 0, lower: 0 }
   for (const w of workouts) if (w.startedAt >= from) for (const e of w.entries) {
     const ex = getEx(e.exerciseId), n = mainSets(e).length
-    if (!n || ['mobility', 'stretch', 'cardio'].includes(ex.type)) continue
+    if (!n || ['mobility', 'stretch', 'cardio', 'boxing'].includes(ex.type)) continue
     const v = MUSCLE_TO_V[ex.primary[0]]
     if (ex.pattern === 'push') o.push += n
     if (ex.pattern === 'pull') o.pull += n
@@ -330,7 +332,7 @@ export function buildEntry(ex: Exercise, t: { sets: number; repMin: number; repM
     const needKg = ex.log === 'weight_reps' || ex.loadedCarry
     let kg = needKg ? p?.kg ?? startLoad(ex, c.gym, c.settings.unit) : null
     if (kg !== null && p && c.deload) kg = ex.assisted ? kg : roundLoad(ex, c.gym, c.settings.unit, kg * 0.9, 'down')
-    return mkSet({ kg, reps: ex.log === 'weight_reps' || ex.log === 'reps' ? p?.reps ?? t.repMin : null, sec: tu === 'giây' ? p?.sec ?? t.repMin : null, meters: ex.log === 'distance' ? p?.meters ?? (tu === 'mét' ? t.repMin : null) : null })
+    return mkSet({ kg, reps: ex.log === 'weight_reps' || ex.log === 'reps' ? p?.reps ?? t.repMin : null, sec: tu === 'giây' ? (ex.type === 'boxing' ? null : p?.sec) ?? t.repMin : null, meters: ex.log === 'distance' ? p?.meters ?? (tu === 'mét' ? t.repMin : null) : null })
   })
   return { id: uid(), exerciseId: ex.id, section, supersetId: t.supersetId ?? null, repMin: t.repMin, repMax: t.repMax, restSec: t.restSec, itemId: t.itemId, sets, note: '' }
 }
@@ -347,7 +349,7 @@ export function nextDay(p: Program, history: Workout[]): ProgramDay | null {
 export const currentPhase = (p: Program, week: number) => p.phases.find(f => week >= f.from && week <= f.to) ?? null
 export const itemSets = (p: Program, it: ProgramItem, week: number) => { const f = currentPhase(p, week); return !f || it.sets === 1 ? it.sets : Math.max(1, it.sets + f.sets - 3) }
 
-const V = (ms: Exercise[]) => { const c = new Map<VGroup, number>(); for (const e of ms) for (const [v, n] of Object.entries(setCredit(e)) as [VGroup, number][]) c.set(v, (c.get(v) ?? 0) + n); return [...c].sort((a, b) => b[1] - a[1]).map(x => x[0]) }
+const V = (ms: Exercise[]) => { const c = new Map<VGroup, number>(); for (const e of ms) for (const [v, n] of Object.entries(e.type === 'boxing' ? muscleCredit(e) : setCredit(e)) as [VGroup, number][]) c.set(v, (c.get(v) ?? 0) + n); return [...c].sort((a, b) => b[1] - a[1]).map(x => x[0]) }
 /** Chọn bài khởi động/giãn cơ phủ nhiều nhóm cơ của buổi tập nhất có thể. */
 export function pickPrep(main: Exercise[], group: 'mobility' | 'stretch', gym: Gym, n: number): Exercise[] {
   const want = new Set(V(main)), pool = allExercises().filter(e => e.group === group && !e.custom && available(e, gym)), out: Exercise[] = []
@@ -381,7 +383,8 @@ export function fitDay(day: ProgramDay, gym: Gym, goal: Goal, level?: Difficulty
 export function programFit(p: Program, gym: Gym) { const all = p.days.flatMap(d => d.items); return { ok: all.filter(i => available(getEx(i.exerciseId), gym)).length, total: all.length } }
 /** Số hiệp, số lần và giờ nghỉ của giáo án có sẵn theo mục tiêu. Tăng cơ dùng số gốc; người mới không bị chuyển sang tạ nặng ít lần. */
 function goalTarget(p: Program, it: ProgramItem, goal: Goal, level: Difficulty): ProgramItem {
-  if (goal === 'muscle' || p.id === 'beginner-8w' || (goal === 'strength' && level === 1)) return it
+  // Hiệp boxing tính theo đồng hồ, không đổi theo mục tiêu tập tạ
+  if (goal === 'muscle' || p.id === 'beginner-8w' || getEx(it.exerciseId).type === 'boxing' || (goal === 'strength' && level === 1)) return it
   return { ...it, ...defaultTarget(getEx(it.exerciseId), goal) }
 }
 /** Chỉnh giáo án có sẵn theo mục tiêu. Bài người dùng đã tự sửa thì giữ nguyên; bản cũ chưa đổi số hiệp cũng được nhận ra. */
@@ -422,7 +425,7 @@ export function quickWorkout(minutes: number, focus: Focus, c: Ctx, overrides: R
   let t = 0
   const deload = (c.settings.deloadUntil ?? 0) > Date.now()
   for (const v of slots) {
-    const pool = allExercises().filter(e => !e.custom && !used.includes(e.id) && available(e, c.gym) && e.difficulty <= c.settings.level && !e.needsCoach && !['mobility', 'stretch', 'cardio'].includes(e.type) && MUSCLE_TO_V[e.primary[0]] === v)
+    const pool = allExercises().filter(e => !e.custom && !used.includes(e.id) && available(e, c.gym) && e.difficulty <= c.settings.level && !e.needsCoach && !['mobility', 'stretch', 'cardio', 'boxing'].includes(e.type) && MUSCLE_TO_V[e.primary[0]] === v)
     const fam = (e: Exercise) => (lastEntry(c.history, e.id) ? 15 : 0)
     const best = pool.map(e => ({ e, s: (e.type === 'compound' ? 20 : 0) + (e.log === 'weight_reps' ? 12 : 0) + (COMMON.has(e.id) ? 8 : 0) + fam(e) - (e.unilateral ? 10 : 0) - (e.equipment.length - 1) * 2 })).sort((a, b) => b.s - a.s)[0]?.e
     if (!best) continue
@@ -437,6 +440,7 @@ export function quickWorkout(minutes: number, focus: Focus, c: Ctx, overrides: R
 
 export function recommendProgram(s: Pick<Settings, 'level' | 'daysPerWeek'>, gym: Gym): { id: string; reason: string } {
   const weights = ['barbell', 'dumbbell', 'smith', 'cable', 'leg_press', 'chest_press'].some(e => gym.equipment.includes(e))
+  if (!weights && gym.equipment.includes('heavy_bag')) return { id: 'boxing-beginner-8w', reason: 'Bạn có bao cát và chưa có tạ: giáo án này dạy boxing từ thế đứng đến combo.' }
   if (!weights) return { id: 'home-3', reason: 'Hồ sơ hiện tại chưa có tạ hoặc máy, nên bắt đầu với bài dùng trọng lượng cơ thể.' }
   if (!gym.equipment.some(e => ['barbell', 'smith', 'cable', 'leg_press', 'chest_press'].includes(e))) return { id: 'dumbbell-3', reason: 'Bạn có tạ đơn nhưng không có tạ đòn hay máy: giáo án này chỉ dùng tạ đơn, ghế và sàn.' }
   const machines = ['leg_press', 'chest_press', 'lat_pulldown', 'seated_row'].filter(e => gym.equipment.includes(e)).length >= 3

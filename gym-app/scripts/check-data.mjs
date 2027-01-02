@@ -3,7 +3,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 const root = path.resolve(import.meta.dirname, '..')
 const dir = path.join(root, 'src/data/exercises')
-const MIN = { chest: 25, back: 30, shoulders: 25, biceps: 15, triceps: 15, forearms: 8, quads: 20, hamstrings: 15, glutes: 15, adductors: 6, calves: 8, core: 20, cardio: 15, mobility: 20, stretch: 20, calisthenics: 15, olympic: 10, rotator_neck: 8, carry: 8 }
+const MIN = { chest: 25, back: 30, shoulders: 25, biceps: 15, triceps: 15, forearms: 8, quads: 20, hamstrings: 15, glutes: 15, adductors: 6, calves: 8, core: 20, cardio: 15, mobility: 20, stretch: 20, calisthenics: 15, olympic: 10, rotator_neck: 8, carry: 8, boxing: 40 }
 const errors = []
 const err = (id, m) => errors.push(`${id}: ${m}`)
 const all = []
@@ -23,7 +23,7 @@ const uniq = { nameEn: new Map(), name: new Map() }
 const str = v => typeof v === 'string' && v.trim().length > 0
 const MUSCLES = new Set([...fs.readFileSync(path.join(root, 'src/types.ts'), 'utf8').split('export type Group')[0].matchAll(/'(\w+)'/g)].map(m => m[1]))
 const GOALS = ['strength', 'muscle', 'fatloss', 'health']
-const ENUM = { type: ['compound', 'isolation', 'mobility', 'stretch', 'cardio'], pattern: ['push', 'pull', 'squat', 'hinge', 'core', 'carry', 'cardio', 'mobility'], log: ['weight_reps', 'reps', 'time', 'distance'], difficulty: [1, 2, 3], illustration: ['pose', 'muscle'] }
+const ENUM = { type: ['compound', 'isolation', 'mobility', 'stretch', 'cardio', 'boxing'], pattern: ['push', 'pull', 'squat', 'hinge', 'core', 'carry', 'cardio', 'mobility'], log: ['weight_reps', 'reps', 'time', 'distance'], difficulty: [1, 2, 3], illustration: ['pose', 'muscle'] }
 for (const e of all) {
   if (ids.has(e.id)) err(e.id, 'trùng id')
   ids.add(e.id)
@@ -76,6 +76,15 @@ for (const id of Object.keys(poses)) {
   const f = poses[id], moving = f.length >= 2 && new Set(f.map(x => JSON.stringify(x))).size >= 2
   if (!moving) err(id, 'hình phải có ít nhất 2 tư thế khác nhau')
 }
+const combos = JSON.parse(fs.readFileSync(path.join(root, 'src/data/combos.json'), 'utf8')), moves = JSON.parse(fs.readFileSync(path.join(root, 'src/data/box-moves.json'), 'utf8')).moves
+if (combos.length < 20) err('combos', `chỉ có ${combos.length}/20 combo`)
+if (new Set(combos.map(c => c.id)).size !== combos.length) err('combos', 'trùng id')
+for (const c of combos) { for (const k of ['id', 'name', 'why', 'tip']) if (!str(c[k])) err(c.id, `combo thiếu ${k}`); if (![1, 2, 3].includes(c.level)) err(c.id, 'combo sai mức'); for (const t of c.seq) if (!moves[t]) err(c.id, `ký hiệu không có hình: ${t}`) }
+for (const e of all) if (e.group === 'boxing') {
+  if (!['stance', 'punch', 'defense', 'counter', 'drill'].includes(e.skill)) err(e.id, 'sai nhóm kỹ thuật')
+  const f = poses[e.id]; if (f && JSON.stringify(f[0]) !== JSON.stringify(f.at(-1))) err(e.id, 'hình boxing phải kết thúc ở khung đầu')
+}
+const words = JSON.stringify([all.filter(e => e.group === 'boxing'), combos]); for (const m of words.matchAll(/\{(\w+)\}/g)) if (!['lead', 'rear'].includes(m[1])) err('boxing', `chỗ điền lạ: ${m[0]}`)
 console.table(Object.entries(counts).map(([nhom, so]) => ({ nhom, so, toiThieu: MIN[nhom] })))
 console.log(`Tổng: ${all.length} bài · ${equipment.length} dụng cụ · ${poseCount} bài có hình chuyển động`)
 if (errors.length) { console.error(`\n✗ ${errors.length} lỗi:\n` + errors.join('\n')); process.exit(1) }

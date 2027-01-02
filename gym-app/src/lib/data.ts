@@ -1,19 +1,34 @@
-import type { EquipmentInfo, Exercise, Gym, Program } from '../types'
+import type { Combo, EquipmentInfo, Exercise, Gym, Program, Stance } from '../types'
 import equipmentJson from '../data/equipment.json'
 import programsJson from '../data/programs.json'
+import combosJson from '../data/combos.json'
 
 const files = import.meta.glob<Exercise[]>('../data/exercises/*.json', { eager: true, import: 'default' })
-const ORDER = ['chest', 'back', 'shoulders', 'biceps', 'triceps', 'forearms', 'quads', 'hamstrings', 'glutes', 'adductors', 'calves', 'core', 'calisthenics', 'cardio', 'carry', 'olympic', 'rotator_neck', 'mobility', 'stretch']
-export const BUILTIN: Exercise[] = ORDER.flatMap(g => files[`../data/exercises/${g}.json`])
+const ORDER = ['chest', 'back', 'shoulders', 'biceps', 'triceps', 'forearms', 'quads', 'hamstrings', 'glutes', 'adductors', 'calves', 'core', 'calisthenics', 'boxing', 'cardio', 'carry', 'olympic', 'rotator_neck', 'mobility', 'stretch']
+/** Nội dung boxing viết theo tay trước, tay sau; `{lead}` và `{rear}` đổi thành trái hoặc phải theo thế đứng. */
+export const sideText = (s: string, st: Stance) => s.replace(/\{(lead|rear)\}/g, (_, k) => ((k === 'lead') === (st === 'orthodox') ? 'trái' : 'phải'))
+const RAW: Exercise[] = ORDER.flatMap(g => files[`../data/exercises/${g}.json`])
+const sided = <T,>(x: T, st: Stance): T => JSON.parse(sideText(JSON.stringify(x), st))
+const withStance = (st: Stance) => RAW.map(e => (e.group === 'boxing' ? sided(e, st) : e))
+export let BUILTIN: Exercise[] = withStance('orthodox')
+export let COMBOS: Combo[] = sided(combosJson as Combo[], 'orthodox')
 export const EQUIPMENT = equipmentJson as EquipmentInfo[]
 export const PROGRAMS = programsJson as Program[]
 export const EQ = new Map(EQUIPMENT.map(e => [e.id, e]))
 
-const builtinMap = new Map(BUILTIN.map(e => [e.id, e]))
+let stance: Stance = 'orthodox'
+let builtinMap = new Map(BUILTIN.map(e => [e.id, e]))
 let custom: Exercise[] = []
 let map = builtinMap
 /** Đồng bộ bài tự tạo từ IndexedDB vào bộ nhớ để tra cứu nhanh */
 export function setCustom(list: Exercise[]) { custom = list; map = new Map([...builtinMap, ...list.map(e => [e.id, e] as const)]) }
+/** Đổi chữ trái/phải và hướng hình của mọi bài boxing */
+export function setStance(st: Stance) {
+  if (st === stance) return
+  stance = st; BUILTIN = withStance(st); COMBOS = sided(combosJson as Combo[], st); builtinMap = new Map(BUILTIN.map(e => [e.id, e])); setCustom(custom)
+}
+/** Hình boxing vẽ cho người thuận phải, người thuận trái thì lật gương */
+export const isMirrored = (poseId: string) => stance === 'southpaw' && poseId.startsWith('boxing-')
 export const allExercises = () => [...custom, ...BUILTIN]
 export const isBuiltin = (id: string) => builtinMap.has(id)
 const MISSING = (id: string): Exercise => ({ ...BUILTIN[0], id, name: 'Bài đã xóa', nameEn: 'Deleted exercise', group: 'core', primary: ['full_body'], secondary: [], equipment: ['none'], alternatives: [], easier: null, harder: null, illustration: 'muscle', steps: [], mistakes: [], bail: null, safety: '', breathing: '', volumeFactor: 1, assisted: false, needsCoach: false, unilateral: false, custom: true })

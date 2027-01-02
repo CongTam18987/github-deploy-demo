@@ -20,6 +20,7 @@ import Session from './pages/Session'
 import { Progress, WorkoutDetail } from './pages/Progress'
 import { SettingsPage, GymEditor, ImportCSV, About } from './pages/Settings'
 import Tools from './pages/Tools'
+import { Boxing, ComboDetail, RoundTimer } from './pages/Boxing'
 
 const TABS = [['/', 'Hôm nay', CalendarCheck], ['/bai-tap', 'Bài tập', Dumbbell], ['/giao-an', 'Giáo án', ClipboardList], ['/tien-do', 'Tiến độ', BarChart3], ['/cai-dat', 'Cài đặt', Cog]] as const
 function Nav() {
@@ -48,9 +49,9 @@ function Shell() {
       <Route path="/" element={<Today />} /><Route path="/bai-tap" element={<Library />} /><Route path="/bai-tap/tao" element={<CustomForm />} /><Route path="/bai-tap/:id/sua" element={<CustomForm />} /><Route path="/bai-tap/:id" element={<ExerciseDetail />} />
       <Route path="/dung-cu/:id" element={<EquipmentDetail />} /><Route path="/giao-an" element={<Programs />} /><Route path="/giao-an/nhap" element={<ImportProgram />} /><Route path="/giao-an/:id" element={<ProgramDetail />} /><Route path="/giao-an/:id/sua" element={<ProgramEditor />} />
       <Route path="/tap" element={<Session />} /><Route path="/tien-do" element={<Progress />} /><Route path="/buoi/:id" element={<WorkoutDetail />} />
-      <Route path="/cai-dat" element={<SettingsPage />} /><Route path="/phong-gym/:id" element={<GymEditor />} /><Route path="/nhap-csv" element={<ImportCSV />} /><Route path="/gioi-thieu" element={<About />} /><Route path="/cong-cu" element={<Tools />} /><Route path="*" element={<Navigate to="/" replace />} />
+      <Route path="/cai-dat" element={<SettingsPage />} /><Route path="/phong-gym/:id" element={<GymEditor />} /><Route path="/nhap-csv" element={<ImportCSV />} /><Route path="/gioi-thieu" element={<About />} /><Route path="/boxing" element={<Boxing />} /><Route path="/boxing/combo/:id" element={<ComboDetail />} /><Route path="/dong-ho/:id" element={<RoundTimer />} /><Route path="/cong-cu" element={<Tools />} /><Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
-    {pathname !== '/tap' && <Nav />}
+    {pathname !== '/tap' && !pathname.startsWith('/dong-ho/') && <Nav />}
   </>
 }
 function App() {

@@ -1,6 +1,6 @@
 # Sổ Tập
 
-App tập gym tiếng Việt, chạy trên trình duyệt và cài được vào màn hình chính điện thoại (PWA). Chạy offline, không cần tài khoản, dữ liệu nằm trên máy người dùng và xuất được miễn phí.
+App tập gym và boxing tiếng Việt, chạy trên trình duyệt và cài được vào màn hình chính điện thoại (PWA). Chạy offline, không cần tài khoản, dữ liệu nằm trên máy người dùng và xuất được miễn phí.
 
 ## Chạy
 
@@ -22,7 +22,7 @@ Pages của repo này lấy thẳng từ nhánh `main`. `npm run pages` tạo b�
 ## Kiểm tra
 
 ```bash
-npm run check:data  # đủ 298 bài, không trùng, không thiếu trường, mọi id tồn tại, mọi bài có hình chuyển động
+npm run check:data  # đủ 340 bài, 20 combo boxing, không trùng, không thiếu trường, mọi id tồn tại, mọi bài có hình chuyển động
 npm test            # công thức: 1RM, khối lượng, tăng tạ, bánh tạ, nhập/xuất CSV...
 npm run e2e         # trình duyệt thật, khổ 375px; cần build trước, cần Playwright và Chromium
 ```
@@ -31,11 +31,13 @@ npm run e2e         # trình duyệt thật, khổ 375px; cần build trước, 
 
 | Đường dẫn | Nội dung |
 | --- | --- |
-| `src/data/exercises/*.json` | 298 bài tập, mỗi nhóm một tệp |
-| `src/data/equipment.json`, `programs.json` | 44 mục dụng cụ (43 loại và "Không dụng cụ"), 6 giáo án |
-| `scripts/poses.mjs` | Nguồn của hình chuyển động. Sửa ở đây rồi chạy `npm run poses` để tạo lại `poses.json` |
+| `src/data/exercises/*.json` | 340 bài tập, mỗi nhóm một tệp; `boxing.json` có 42 kỹ thuật |
+| `src/data/equipment.json`, `programs.json` | 46 mục dụng cụ (45 loại và "Không dụng cụ"), 9 giáo án |
+| `src/data/combos.json` | 20 combo boxing, ghi bằng ký hiệu đòn |
+| `scripts/poses.mjs` | Nguồn của hình chuyển động. Sửa ở đây rồi chạy `npm run poses` để tạo lại `poses.json` và `box-moves.json` |
 | `src/components/PoseFigure.tsx` | Vẽ và chuyển động hình minh họa bằng SVG |
 | `src/lib/logic.ts` | Mọi công thức, không phụ thuộc giao diện |
+| `src/lib/boxing.ts` | Đồng hồ hiệp, gọi combo, thống kê boxing |
 | `src/lib/db.ts`, `backup.ts` | IndexedDB, sao lưu, nhập và xuất |
 | `src/pages/` | Các màn hình |
 | `src/assets/visuals/` | Ảnh bìa. Thay bằng ảnh cùng tên là xong |

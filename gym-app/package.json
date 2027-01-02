@@ -12,7 +12,7 @@
     "build": "npm run check:data && tsc --noEmit && vite build",
     "pages": "npm run build -- --outDir ../so-tap --emptyOutDir",
     "preview": "vite preview --port 4173",
-    "e2e": "node e2e/run.mjs && node e2e/more.mjs && node e2e/uat.mjs && node e2e/nang-cap.mjs",
+    "e2e": "node e2e/run.mjs && node e2e/more.mjs && node e2e/uat.mjs && node e2e/nang-cap.mjs && node e2e/boxing.mjs",
     "verify": "npm run build && npm test && npm run e2e"
   },
   "dependencies": {

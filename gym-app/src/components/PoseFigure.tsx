@@ -1,7 +1,9 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { Pause, Play, RefreshCw } from 'lucide-react'
 import poses from '../data/poses.json'
 import type { Exercise, Muscle } from '../types'
+import moves from '../data/box-moves.json'
+import { isMirrored } from '../lib/data'
 import { BodyMap } from './BodyMap'
 
 // Hình động tác tự vẽ: mỗi tư thế là vị trí hông, tay, chân; khuỷu và gối được tính bằng hình học hai đoạn xương.
@@ -45,6 +47,8 @@ function Gear({ p, hand, hand2, front }: { p: Prop; hand: Pt; hand2: Pt; front?:
     case 'rope': return <path d={`M${hand[0]} ${hand[1]} C${hand[0] + 24} ${a[0]} ${hand2[0] - 24} ${a[0]} ${hand2[0]} ${hand2[1]}`} fill="none" stroke="var(--accent)" strokeWidth="3" />
     case 'bikeM': return <g>{line(62, 86, 84, 86, 7)}{line(73, 86, 92, 126, 5)}{line(92, 126, 136, 126, 5)}{line(136, 126, 128, 66, 5)}{line(120, 64, 132, 68, 5)}{line(60, 148, 160, 148, 5)}{line(92, 126, 78, 148, 5)}{line(138, 126, 146, 148, 5)}<circle cx="140" cy="126" r="15" fill="none" stroke={g} strokeWidth="4" /><circle cx="98" cy="126" r="13" fill="none" stroke={g} strokeWidth="2" /></g>
     case 'ellipM': return <g>{line(36, 149, 168, 149, 5)}{line(156, 148, 146, 20, 6)}<ellipse cx="92" cy="137" rx="30" ry="9" fill="none" stroke={g} strokeWidth="2" />{line(hand[0], hand[1], 150, 120, 4)}{line(hand2[0], hand2[1], 150, 120, 3)}</g>
+    case 'gloves': return <g fill="var(--accent)" stroke="var(--fig)" strokeWidth="1.5"><circle cx={hand2[0]} cy={hand2[1]} r="7.5" /><circle cx={hand[0]} cy={hand[1]} r="7.5" /></g>
+    case 'bag': return <g>{line(a[0], -20, a[0], 2, 2.5)}<rect x={a[0] - 14} y="2" width="28" height="102" rx="9" fill="var(--surface2)" stroke={g} strokeWidth="2.5" />{line(a[0] - 13, 18, a[0] + 13, 18, 2)}{line(a[0] - 13, 88, a[0] + 13, 88, 2)}</g>
     case 'barb':
     case 'bar': return <Plate x={x} y={y} />
     case 'db': return <g fill="var(--accent)" stroke="var(--fig)" strokeWidth="1.5"><rect x={hand[0] - 12} y={hand[1] - 5.5} width="8" height="11" rx="2" /><rect x={hand[0] + 4} y={hand[1] - 5.5} width="8" height="11" rx="2" /><rect x={hand[0] - 4} y={hand[1] - 2} width="8" height="4" /></g>
@@ -74,7 +78,7 @@ function Gear({ p, hand, hand2, front }: { p: Prop; hand: Pt; hand2: Pt; front?:
     default: return null
   }
 }
-const BEHIND = new Set(['bench', 'incline', 'seat', 'box', 'pad', 'pulleys', 'pullbar', 'topbar', 'stool', 'rail', 'topbarS', 'shoulderpad', 'sled', 'ln', 'ball', 'leverF', 'bikeM', 'ellipM', 'bandH', 'band', 'lever', 'barb', 'barB'])
+const BEHIND = new Set(['bench', 'incline', 'seat', 'box', 'pad', 'pulleys', 'pullbar', 'topbar', 'stool', 'rail', 'topbarS', 'shoulderpad', 'sled', 'ln', 'ball', 'leverF', 'bikeM', 'ellipM', 'bandH', 'band', 'lever', 'barb', 'barB', 'bag'])
 
 // ---------- Từ tư thế thô sang khớp thật, rồi nội suy giữa hai tư thế ----------
 interface Limb3 { o: Pt; mid: Pt; end: Pt }
@@ -188,7 +192,10 @@ const P = poses as unknown as Record<string, Pose[]>
 export const frames = (id: string) => P[id]?.length ?? 0
 /** at: vị trí trên chuỗi tư thế, ví dụ 0 là tư thế đầu, 0.5 là giữa tư thế đầu và tư thế hai */
 function bodyAt(id: string, at: number) { const q = P[id], i = Math.min(q.length - 2, Math.max(0, Math.floor(at))); return blend(q[i], q[i + 1], at - i) }
-export const PoseSVG = ({ id, i, ms, label, className = '', body }: { id: string; i: number; ms: Muscle[]; label: string; className?: string; body?: Body }) => <svg viewBox="0 -20 200 176" {...(label ? { role: 'img', 'aria-label': label } : { 'aria-hidden': true })} className={className}>{P[id][0].top ? <g transform="rotate(-90 100 68)"><Figure b={body ?? bodyAt(id, i)} ms={ms} /></g> : <Figure b={body ?? bodyAt(id, i)} ms={ms} />}</svg>
+export const PoseSVG = ({ id, i, ms, label, className = '', body }: { id: string; i: number; ms: Muscle[]; label: string; className?: string; body?: Body }) => {
+  const turn = P[id][0].top ? 'rotate(-90 100 68)' : isMirrored(id) ? 'translate(200 0) scale(-1 1)' : undefined
+  return <svg viewBox="0 -20 200 176" {...(label ? { role: 'img', 'aria-label': label } : { 'aria-hidden': true })} className={className}><g transform={turn}><Figure b={body ?? bodyAt(id, i)} ms={ms} /></g></svg>
+}
 
 /** Nhịp chạy theo loại bài: cardio và bài đi bộ chạy liên tục, giãn cơ giữ lâu ở cuối tầm. */
 function pace(ex: Exercise, n: number) {
@@ -204,12 +211,18 @@ export function positionAt(ms: number, n: number, p: { move: number; rest: numbe
   if (t < p.end) return n - 1
   return n - 1 - walk(t - p.end)
 }
+/** Boxing chạy một chiều: ra đòn nhanh, dừng ngắn ở mỗi khung, nghỉ ở thế thủ. Khung cuối trùng khung đầu nên lặp liền mạch. */
+const HIT = 230, HOLD = 110, GUARD = 650
+export function loopAt(ms: number, n: number, guard = GUARD) {
+  const t = ms % ((n - 1) * (HIT + HOLD) + guard) - guard; if (t < 0) return 0
+  const i = Math.floor(t / (HIT + HOLD)), k = Math.min(1, (t - i * (HIT + HOLD)) / HIT); return i + 1 - (1 - k) ** 2
+}
 const still = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
 export function Animated({ ex, pose = ex.id, className = '' }: { ex: Exercise; pose?: string; className?: string }) {
   const q = P[pose], [ms, set] = useState(0), circ = !!(q[0].cyc ?? q[0].hcyc)
   useEffect(() => { let h = 0, t0 = 0, last = 0; const f = (t: number) => { t0 ||= t; if (t - last > 30) { last = t; set(t - t0) } h = requestAnimationFrame(f) }; h = requestAnimationFrame(f); return () => cancelAnimationFrame(h) }, [pose])
   const body = circ ? spin(q[0], (ms / (ex.type === 'cardio' ? 1100 : 2600)) % 1) : undefined
-  return <PoseSVG id={pose} i={positionAt(ms, q.length, pace(ex, q.length))} body={body} ms={ex.primary} label={`Hình chuyển động: ${ex.name}`} className={className} />
+  return <PoseSVG id={pose} i={pose.startsWith('boxing-') ? loopAt(ms, q.length, ['boxing-punch-out', 'boxing-bag-burnout', 'boxing-skip'].includes(pose) ? 0 : GUARD) : positionAt(ms, q.length, pace(ex, q.length))} body={body} ms={ex.primary} label={`Hình chuyển động: ${ex.name}`} className={className} />
 }
 const VIEW = (q: Pose[]) => (q[0].top ? 'Nhìn từ trên xuống' : q[0].v === 'f' ? 'Nhìn từ phía trước' : 'Nhìn từ bên cạnh')
 export function Illustration({ ex }: { ex: Exercise }) {
@@ -220,6 +233,21 @@ export function Illustration({ ex }: { ex: Exercise }) {
     <p className="mt-1 text-sm text-ink2">{VIEW(q)}. Đỏ: cơ chính. Hình minh họa đơn giản, làm theo phần hướng dẫn bên dưới.</p>
     <div className="mt-2 flex flex-wrap gap-2">{P[ex.id + '~2'] && <button type="button" className="inline-flex min-h-12 flex-1 items-center justify-center gap-2 rounded-xl bg-surface2 px-4 font-medium" onClick={() => setAlt(!alt)}><RefreshCw size={18} />Đổi góc nhìn</button>}<button type="button" className="inline-flex min-h-12 flex-1 items-center justify-center gap-2 rounded-xl bg-surface2 px-4 font-medium" onClick={() => setRun(!run)}>{run ? <><Pause size={18} />Dừng</> : <><Play size={18} />Chạy</>}</button></div>
   </div>
+}
+const BM = moves as unknown as { guard: Pose; moves: Record<string, Pose[]> }
+/** Chuỗi khung của một combo, kèm số thứ tự đòn của từng khung (-1 là thế thủ). Né xong đấm luôn, không về thế thủ. */
+export function comboFrames(seq: string[]) {
+  const q: Pose[] = [BM.guard], at: number[] = [-1]
+  seq.forEach((t, i) => { BM.moves[t].forEach(p => { q.push(p); at.push(i) }); if (i === seq.length - 1 || !['sr', 'sl', 'ro', 'pu'].includes(t)) { q.push(BM.guard); at.push(i === seq.length - 1 ? -1 : i) } })
+  return { q, at }
+}
+/** Combo chuyển động; `onMove` báo đòn đang ra để tô sáng ký hiệu */
+export function ComboFigure({ seq, run, onMove, className = '' }: { seq: string[]; run: boolean; onMove: (i: number) => void; className?: string }) {
+  const { q, at } = useMemo(() => comboFrames(seq), [seq]), [ms, set] = useState(0)
+  useEffect(() => { if (!run) return; let h = 0, t0 = 0, last = 0; const f = (t: number) => { t0 ||= t; if (t - last > 30) { last = t; set(t - t0) } h = requestAnimationFrame(f) }; h = requestAnimationFrame(f); return () => cancelAnimationFrame(h) }, [seq, run])
+  const x = run ? loopAt(ms, q.length, 900) : 1, i = Math.min(q.length - 2, Math.floor(x)), cur = at[Math.min(at.length - 1, Math.ceil(x))]
+  useEffect(() => onMove(cur), [cur])
+  return <PoseSVG id="boxing-jab" i={0} body={blend(q[i], q[i + 1], x - i)} ms={[]} label={`Hình chuyển động: combo ${seq.length} động tác`} className={className} />
 }
 /** Bài có hình chuyển động; bài tự tạo thì không */
 export const hasPose = (id: string) => !!P[id]

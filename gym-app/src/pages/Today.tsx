@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { Calculator, Check, MapPin, Play, Plus, Timer } from 'lucide-react'
+import { Calculator, Check, MapPin, Play, Plus, Swords, Timer } from 'lucide-react'
 import { useStore } from '../lib/store'
 import { db, GYM_PRESETS, patchSettings } from '../lib/db'
 import { saveBackup } from '../lib/backup'
@@ -40,6 +40,7 @@ export default function Today() {
     {!active && <Card><H2>Tạo buổi tập nhanh</H2><div className="space-y-3"><Seg label="Thời gian" value={min} onChange={setMin} options={[['20', '20 phút'], ['30', '30 phút'], ['45', '45 phút'], ['60', '60 phút']]} /><Seg label="Vùng tập" value={focus} onChange={setFocus} options={[['auto', 'Tự chọn'], ['full', 'Toàn thân'], ['upper', 'Thân trên'], ['lower', 'Thân dưới']]} /><Btn className="w-full" onClick={() => { const w = quickWorkout(+min, focus, ctx, overrides); if (w.entries.length) void startWorkout(w, nav); else toast('Không có bài phù hợp với dụng cụ của phòng gym này.') }}>Tạo và bắt đầu</Btn><Btn v="ghost" className="w-full" onClick={() => startWorkout(newWorkout('Buổi tập tự do', [], ctx), nav)}>Buổi trống, tự thêm bài</Btn></div></Card>}
     <Sheet open={gymSheet} onClose={() => setGymSheet(false)} title="Hôm nay tập ở đâu?"><p className="text-sm text-ink2">Bài thiếu dụng cụ được đổi sang bài tương tự. App nhớ lựa chọn cho lần sau.{active && ' Buổi đang tập dở giữ nguyên bài.'}</p><div className="space-y-2">{gyms.map(g => <button key={g.id} type="button" aria-pressed={g.id === gym.id} onClick={() => useGym(g.id)} className={`flex min-h-14 w-full items-center justify-between gap-3 rounded-xl border-2 bg-surface2 px-4 text-left ${g.id === gym.id ? 'border-accent' : 'border-transparent'}`}><span><span className="block font-medium">{g.name}</span><span className="text-sm text-ink2">{g.equipment.length ? `${g.equipment.length} loại dụng cụ` : 'Không dụng cụ'}</span></span>{g.id === gym.id && <Check />}</button>)}</div>
       {GYM_PRESETS.some(x => !gyms.some(g => g.name === x.name)) && <div><h3 className="mb-2 text-sm font-semibold text-ink2">Thêm nơi tập mới</h3><div className="space-y-2">{GYM_PRESETS.filter(x => !gyms.some(g => g.name === x.name)).map(x => <Btn key={x.key} className="w-full !justify-start" onClick={() => addGym(x.key)}><Plus size={18} />{x.name}</Btn>)}</div></div>}<Link to={`/phong-gym/${gym.id}`} className="flex min-h-12 items-center justify-center font-semibold text-link">Sửa dụng cụ của {gym.name}</Link></Sheet>
+    <Link to="/boxing" className="flex min-h-16 items-center gap-3 rounded-2xl bg-surface px-4 py-2"><Swords /><span><span className="block font-medium">Boxing</span><span className="text-sm text-ink2">Kỹ thuật, combo và đồng hồ hiệp</span></span></Link>
     <Link to="/cong-cu" className="flex min-h-14 items-center gap-3 rounded-2xl bg-surface px-4 font-medium"><Calculator />Tính bánh tạ, khởi động, đổi kg/lb</Link>
   </Page>
 }

@@ -722,6 +722,38 @@
   ]
  },
  {
+  "id": "heavy_bag",
+  "name": "Bao cát",
+  "nameEn": "Heavy Bag",
+  "category": "accessory",
+  "purpose": "Tập lực, tầm đấm và sức bền. Nên đeo găng và quấn tay mỗi lần đấm.",
+  "setup": [
+   "Kiểm tra móc treo, xích và dầm trước khi đấm.",
+   "Treo bao để phần giữa bao ngang bụng, đầu trên cao hơn đầu bạn.",
+   "Chừa trống ít nhất 1 m quanh bao để di chuyển."
+  ],
+  "mistakes": [
+   "Đấm tay trần.",
+   "Đẩy bao thay vì chạm rồi thu tay."
+  ]
+ },
+ {
+  "id": "boxing_gloves",
+  "name": "Găng boxing và băng quấn tay",
+  "nameEn": "Boxing Gloves and Hand Wraps",
+  "category": "accessory",
+  "purpose": "Bảo vệ khớp ngón tay và cổ tay khi đấm bao. Găng tập bao thường nặng 10–14 oz, tùy cân nặng.",
+  "setup": [
+   "Quấn cổ tay trước, rồi đến khớp ngón tay, kết thúc ở cổ tay.",
+   "Băng vừa khít: nắm tay thấy chắc, xòe tay không tê.",
+   "Cài chặt khóa cổ tay của găng."
+  ],
+  "mistakes": [
+   "Quấn quá chặt làm tê ngón.",
+   "Để găng ẩm trong túi, dễ mốc và hỏng đệm."
+  ]
+ },
+ {
   "id": "none",
   "name": "Không dụng cụ",
   "nameEn": "Bodyweight",

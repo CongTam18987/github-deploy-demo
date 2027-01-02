@@ -6,7 +6,7 @@
 
 - **Một buổi tập mở tại một thời điểm.** Mỗi thay đổi ghi ngay vào IndexedDB.
 - **Cân nặng lưu bằng kg**, chỉ đổi khi hiển thị. Ở lb, tạ đòn tăng 5 lb, tạ đơn 2 lb nếu phòng có mức đó.
-- **Hình minh họa:** yêu cầu ban đầu là 50 bài có hình 2 tư thế, sau đổi thành mọi bài có chuyển động. Cả 298 bài có 2–4 tư thế nối mượt. Máy bật "giảm chuyển động" thì hình đứng yên, có nút chạy. Bài tự tạo dùng bản đồ cơ.
+- **Hình minh họa:** yêu cầu ban đầu là 50 bài có hình 2 tư thế, sau đổi thành mọi bài có chuyển động. Cả 298 bài gym có 2–4 tư thế nối mượt. Máy bật "giảm chuyển động" thì hình đứng yên, có nút chạy. Bài tự tạo dùng bản đồ cơ.
 - **Khối lượng:** hai quả tạ hoặc tập từng bên được nhân đôi. Khởi động không tính vào khối lượng, kỷ lục, số hiệp tuần.
 - **1RM (Epley)** chỉ tính từ hiệp 1–12 lần.
 - **Số hiệp nhóm cơ:** cơ chính 1, cơ phụ 0,5. Khoảng nên tập thay theo mục tiêu, xem `WEEKLY` trong `src/lib/logic.ts`.
@@ -35,6 +35,15 @@
 - **Thông báo hết giờ nghỉ** mặc định tắt, chỉ hiện khi app ở nền.
 - **Ảnh:** đã xóa logo thương hiệu trên bánh tạ, giày, quần, bình nước trong ba ảnh; giữ dấu Meta AI.
 - **Chưa làm:** đồng bộ đám mây (cần tài khoản và khóa OAuth của chủ app), đồng hồ và Apple Health/Health Connect (cần app gốc), cờ `goiPro` (yêu cầu ban đầu là không thu phí lịch sử và xuất dữ liệu, cần chủ app quyết định).
+
+## Boxing, 02/01/2027
+42 kỹ thuật, 20 combo, đồng hồ hiệp, 3 giáo án. `src/lib/boxing.test.ts` và `e2e/boxing.mjs` kiểm lại. Dữ liệu cũ dùng tiếp được.
+- **Loại bài riêng (`boxing`):** không tính vào khối lượng tạ, số hiệp nhóm cơ, hồi phục, kỷ lục. Hiệp và phút boxing đếm riêng ở Tiến độ.
+- **Nội dung viết theo tay trước, tay sau.** `{lead}` và `{rear}` trong dữ liệu đổi thành trái hoặc phải theo thế đứng; hình vẽ cho người thuận phải rồi lật gương.
+- **Đồng hồ** tính từ thời điểm bắt đầu nên treo máy vẫn đúng pha. Hiệp nào xong ghi ngay hiệp đó, kết thúc sớm ghi số giây thật, dưới 10 giây thì không ghi.
+- **Đọc combo** chỉ chạy khi máy có giọng tiếng Việt, không thì hiện chữ.
+- **Dụng cụ:** phòng gym có sẵn không tự có bao cát; thiếu thì thay bằng đấm gió. Có thêm mẫu "Nơi tập boxing".
+- **Chưa kiểm:** nội dung kỹ thuật chưa được huấn luyện viên duyệt; chuông và giọng đọc chưa nghe thử trên điện thoại thật.
 
 ## Giới hạn
 

@@ -1,0 +1,248 @@
+[
+ {
+  "id": "1-2",
+  "name": "Một hai cơ bản",
+  "level": 1,
+  "seq": [
+   "1",
+   "2"
+  ],
+  "why": "Combo đầu tiên nên học: jab mở đường và che tầm nhìn, cross dồn lực.",
+  "tip": "Cross bắt đầu khi jab vừa quay về."
+ },
+ {
+  "id": "1-1-2",
+  "name": "Jab đôi, cross",
+  "level": 1,
+  "seq": [
+   "1",
+   "1",
+   "2"
+  ],
+  "why": "Jab thứ hai kéo bạn vào tầm để cross tới đích.",
+  "tip": "Bước chân {lead} theo jab thứ hai."
+ },
+ {
+  "id": "1-2-1",
+  "name": "Kết bằng jab",
+  "level": 1,
+  "seq": [
+   "1",
+   "2",
+   "1"
+  ],
+  "why": "Jab cuối giữ khoảng cách để bạn lùi ra an toàn.",
+  "tip": "Jab cuối vừa đấm vừa lùi."
+ },
+ {
+  "id": "1-2-out",
+  "name": "Một hai rồi lùi",
+  "level": 1,
+  "seq": [
+   "in",
+   "1",
+   "2",
+   "out"
+  ],
+  "why": "Tập thói quen rời tầm sau khi đấm.",
+  "tip": "Lùi bằng chân, không ngả người."
+ },
+ {
+  "id": "1-2-3",
+  "name": "Một hai ba",
+  "level": 1,
+  "seq": [
+   "1",
+   "2",
+   "3"
+  ],
+  "why": "Cross xoay hông, hook dùng chính lực xoay ngược lại.",
+  "tip": "Thu hông sau cross chính là lúc hook bắt đầu."
+ },
+ {
+  "id": "1-1b-2",
+  "name": "Cao, thấp, cross",
+  "level": 2,
+  "seq": [
+   "1",
+   "1b",
+   "2"
+  ],
+  "why": "Jab thân kéo tay thủ xuống, cross đi lên trên.",
+  "tip": "Hạ và lên bằng gối."
+ },
+ {
+  "id": "1-2b",
+  "name": "Jab cao, cross thân",
+  "level": 2,
+  "seq": [
+   "1",
+   "2b"
+  ],
+  "why": "Jab nâng tay thủ lên, mở phần bụng.",
+  "tip": "Vai {rear} ngang đích khi đấm thân."
+ },
+ {
+  "id": "1-2-3-2",
+  "name": "Một hai ba hai",
+  "level": 2,
+  "seq": [
+   "1",
+   "2",
+   "3",
+   "2"
+  ],
+  "why": "Chuỗi bốn đòn để tập chuyển trọng lượng qua lại.",
+  "tip": "Giữ cùng một nhịp, đòn cuối mới dồn lực."
+ },
+ {
+  "id": "2-3-2",
+  "name": "Cross, hook, cross",
+  "level": 2,
+  "seq": [
+   "2",
+   "3",
+   "2"
+  ],
+  "why": "Mở đầu bằng tay sau khi đối thủ đã quen với jab.",
+  "tip": "Chỉ dùng khi đã vào đúng tầm."
+ },
+ {
+  "id": "1-6-3",
+  "name": "Jab, uppercut sau, hook",
+  "level": 2,
+  "seq": [
+   "1",
+   "6",
+   "3"
+  ],
+  "why": "Uppercut nâng cằm, hook đi vào bên hông tay thủ.",
+  "tip": "Bước vào sau jab vì uppercut là đòn tầm gần."
+ },
+ {
+  "id": "1-2-5-2",
+  "name": "Hai, uppercut trước, hai",
+  "level": 2,
+  "seq": [
+   "1",
+   "2",
+   "5",
+   "2"
+  ],
+  "why": "Uppercut trước lách giữa hai găng, mở đường cho cross.",
+  "tip": "Uppercut ngắn, không hạ tay xuống hông."
+ },
+ {
+  "id": "1-sr-2",
+  "name": "Jab, slip, cross",
+  "level": 2,
+  "seq": [
+   "1",
+   "sr",
+   "2"
+  ],
+  "why": "Jab mời đối thủ trả jab, bạn slip rồi cross.",
+  "tip": "Đấm từ đúng vị trí đã slip."
+ },
+ {
+  "id": "1-2-sl-3",
+  "name": "Một hai, slip, hook",
+  "level": 2,
+  "seq": [
+   "1",
+   "2",
+   "sl",
+   "3"
+  ],
+  "why": "Né đòn trả lời của đối thủ và đánh ngay bên vừa né.",
+  "tip": "Dồn trọng lượng lên chân {lead} trước hook."
+ },
+ {
+  "id": "1-2-ro-3",
+  "name": "Một hai, lặn, hook",
+  "level": 2,
+  "seq": [
+   "1",
+   "2",
+   "ro",
+   "3"
+  ],
+  "why": "Lặn qua hook trả lời rồi hook lại.",
+  "tip": "Hook đi cùng lúc với lúc đứng lên."
+ },
+ {
+  "id": "pu-2-3",
+  "name": "Ngả né, cross, hook",
+  "level": 3,
+  "seq": [
+   "pu",
+   "2",
+   "3"
+  ],
+  "why": "Khiến đối thủ đấm hụt rồi trả hai đòn.",
+  "tip": "Ngả bằng chân sau, cổ không ưỡn."
+ },
+ {
+  "id": "3b-3",
+  "name": "Hook thân, hook cao",
+  "level": 3,
+  "seq": [
+   "3b",
+   "3"
+  ],
+  "why": "Cùng một tay, đổi độ cao để tay thủ không kịp theo.",
+  "tip": "Hook thân nhẹ hơn, hook cao mới dồn lực."
+ },
+ {
+  "id": "1-2-3b-3",
+  "name": "Hai, hook thân, hook cao",
+  "level": 3,
+  "seq": [
+   "1",
+   "2",
+   "3b",
+   "3"
+  ],
+  "why": "Đòn thẳng giữ tay thủ ở trước, hook đánh vòng bên.",
+  "tip": "Chùng gối ngay sau cross."
+ },
+ {
+  "id": "2b-3-2",
+  "name": "Cross thân, hook, cross",
+  "level": 3,
+  "seq": [
+   "2b",
+   "3",
+   "2"
+  ],
+  "why": "Kéo tay thủ xuống rồi đánh hai đòn cao.",
+  "tip": "Mắt nhìn lên kể cả khi đấm thân."
+ },
+ {
+  "id": "6-3-2",
+  "name": "Uppercut, hook, cross",
+  "level": 3,
+  "seq": [
+   "6",
+   "3",
+   "2"
+  ],
+  "why": "Combo tầm gần, cross cuối tạo lại khoảng cách.",
+  "tip": "Lùi nửa bước ngay sau cross."
+ },
+ {
+  "id": "1-2-ro-2-3-2",
+  "name": "Chuỗi dài có lặn",
+  "level": 3,
+  "seq": [
+   "1",
+   "2",
+   "ro",
+   "2",
+   "3",
+   "2"
+  ],
+  "why": "Luyện sức bền và giữ kỹ thuật khi đã mỏi.",
+  "tip": "Chậm mà đủ sáu động tác, rồi mới tăng tốc."
+ }
+]

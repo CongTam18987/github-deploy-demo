@@ -96,8 +96,8 @@ await step('3. Tiến độ', async () => {
 })
 await step('4. Thư viện', async () => {
   const count = async () => +(await p.locator('[aria-live=polite]').filter({ hasText: /^\d+ bài$/ }).innerText()).split(' ')[0]
-  await go('/bai-tap'); await audit('19-thu-vien'); ok(await count() === 298, 'đủ 298 bài')
-  const q = p.getByLabel('Tìm bài tập'); for (const t of ['day nguc', 'đẩy ngực', 'bench press']) { await q.fill(t); await p.waitForTimeout(200); ok(await count() > 0 && await count() < 298, `tìm "${t}": ${await count()} bài`) }
+  await go('/bai-tap'); await audit('19-thu-vien'); ok(await count() === 340, 'đủ 340 bài')
+  const q = p.getByLabel('Tìm bài tập'); for (const t of ['day nguc', 'đẩy ngực', 'bench press']) { await q.fill(t); await p.waitForTimeout(200); ok(await count() > 0 && await count() < 340, `tìm "${t}": ${await count()} bài`) }
   await q.fill(''); await btn(/^Bộ lọc/).tap(); await p.waitForTimeout(300); await audit('19b-bo-loc'); await p.getByLabel('Nhóm bài').selectOption('chest'); await p.getByLabel('Dụng cụ').selectOption('dumbbell'); await p.getByLabel('Độ khó').selectOption('1'); await btn(/^Xem \d+ bài/).tap(); await p.waitForTimeout(300); ok(await count() > 0 && await count() < 25, `lọc kết hợp: ${await count()} bài`)
   await btn('Lưu yêu thích').first().tap(); await btn(/^Bộ lọc/).tap(); await btn('Bỏ lọc', { exact: true }).tap(); await btn(/^Xem \d+ bài/).tap(); await p.waitForTimeout(300); await btn('Yêu thích', { exact: true }).tap(); await p.waitForTimeout(200); ok(await count() === 1, 'yêu thích')
   await btn('Bỏ lọc Yêu thích').tap(); await btn('Bản đồ cơ').tap(); await p.waitForTimeout(200); await btn('Mông', { exact: true }).last().tap(); await p.waitForTimeout(200); await audit('20-ban-do-co'); ok(await p.getByRole('heading', { name: /^Mông: \d+ bài$/ }).count() === 1, 'bản đồ cơ ra danh sách')

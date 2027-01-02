@@ -24,12 +24,13 @@ export const TABLES = ['settings', 'favorites', 'customExercises', 'gyms', 'prog
 const PLATES = [25, 20, 15, 10, 5, 2.5, 1.25]
 const range = (a: number, b: number, s: number) => Array.from({ length: Math.floor((b - a) / s) + 1 }, (_, i) => a + i * s)
 export const GYM_PRESETS: { key: string; name: string; desc: string; gym: Omit<Gym, 'id' | 'name'> }[] = [
-  { key: 'full', name: 'Phòng gym đầy đủ', desc: 'Tạ tự do, máy, cáp, cardio', gym: { equipment: EQUIPMENT.map(e => e.id).filter(id => id !== 'none' && id !== 'sled'), barKg: 20, plates: PLATES, dumbbells: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, ...range(12.5, 40, 2.5)], kettlebells: [4, 8, 12, 16, 20, 24, 28, 32], stackStep: 5 } },
+  { key: 'full', name: 'Phòng gym đầy đủ', desc: 'Tạ tự do, máy, cáp, cardio', gym: { equipment: EQUIPMENT.map(e => e.id).filter(id => !['none', 'sled', 'heavy_bag', 'boxing_gloves'].includes(id)), barKg: 20, plates: PLATES, dumbbells: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, ...range(12.5, 40, 2.5)], kettlebells: [4, 8, 12, 16, 20, 24, 28, 32], stackStep: 5 } },
   { key: 'small', name: 'Phòng tập nhỏ', desc: 'Rack, tạ đòn, tạ đơn, ghế và một máy cáp', gym: { equipment: ['barbell', 'dumbbell', 'plates', 'ez_bar', 'power_rack', 'bench_flat', 'bench_incline', 'cable', 'lat_pulldown', 'pullup_bar', 'treadmill', 'bike', 'band'], barKg: 20, plates: [20, 15, 10, 5, 2.5, 1.25], dumbbells: [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24], kettlebells: [], stackStep: 5 } },
   { key: 'dumbbell', name: 'Ở nhà có tạ đơn', desc: 'Tạ đơn, ghế và dây kháng lực', gym: { equipment: ['dumbbell', 'bench_flat', 'bench_incline', 'band'], barKg: 20, plates: [], dumbbells: [2, 4, 6, 8, 10, 12, 15, 20], kettlebells: [], stackStep: 5 } },
+  { key: 'boxing', name: 'Nơi tập boxing', desc: 'Bao cát, găng và dây nhảy', gym: { equipment: ['heavy_bag', 'boxing_gloves', 'jump_rope'], barKg: 20, plates: [], dumbbells: [], kettlebells: [], stackStep: 5 } },
   { key: 'none', name: 'Ở nhà, không dụng cụ', desc: 'Chỉ dùng trọng lượng cơ thể', gym: { equipment: [], barKg: 20, plates: [], dumbbells: [], kettlebells: [], stackStep: 5 } },
 ]
-export const DEFAULT_SETTINGS: Settings = { id: 'app', onboarded: false, goal: 'muscle', level: 1, daysPerWeek: 3, unit: 'kg', theme: 'system', activeGymId: 'gym-default', activeProgramId: null, sound: true, vibrate: true, wakeLock: true, autoWarmup: true, lastExportAt: null, backupRemind: true, backupSnoozeUntil: null, restNotify: false, deloadUntil: null, deloadSnoozeUntil: null, lastDeloadAt: null }
+export const DEFAULT_SETTINGS: Settings = { id: 'app', onboarded: false, goal: 'muscle', level: 1, daysPerWeek: 3, unit: 'kg', theme: 'system', activeGymId: 'gym-default', activeProgramId: null, sound: true, vibrate: true, wakeLock: true, autoWarmup: true, lastExportAt: null, backupRemind: true, backupSnoozeUntil: null, restNotify: false, stance: 'orthodox', boxCall: 'show', boxLevel: 1, boxGap: 8, boxRound: { rounds: 3, work: 180, rest: 60, ex: 'boxing-shadow' }, deloadUntil: null, deloadSnoozeUntil: null, lastDeloadAt: null }
 
 /** Tạo bản ghi nền khi mở app lần đầu. Không tạo dữ liệu tập giả. */
 export async function seed() {

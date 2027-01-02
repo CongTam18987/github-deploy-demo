@@ -2,6 +2,7 @@ import type { Exercise, Muscle, Program, Workout } from '../types'
 import { BACK, BODY, FRONT } from '../components/BodyMap'
 import { blankExercise } from './backup'
 import { BUILTIN, EQ, getEx, hasEx, isBuiltin } from './data'
+import { boxingStats } from './boxing'
 import { clock, date, PRL, prText, vn } from './format'
 import { GROUPS, LOGS, MUSCLES, PATTERNS, TYPES } from './labels'
 import { mainSets, toUnit, uid, workoutSets, workoutVolume, type PR, type Unit } from './logic'
@@ -38,7 +39,7 @@ export async function workoutImage(w: Workout, prs: PR[], unit: Unit): Promise<B
   text('Sổ Tập', 184, 124, `700 44px ${sans}`, '#f1f3f5'); text(date(w.startedAt, { day: 'numeric', month: 'numeric', year: 'numeric' }), 1008, 124, `600 42px ${num}`, '#aab3bf', 'right')
   c.font = `700 72px ${sans}`; const title = wrap(c, w.name, 936, 2); title.forEach((l, i) => text(l, 72, 264 + i * 84, `700 72px ${sans}`, '#f1f3f5'))
   let y = 264 + title.length * 84 - 24
-  const [v, u] = volumeText(w, unit), stats: [string, string][] = [[v, `${u} đã nâng`], [String(workoutSets(w)), 'hiệp chính'], [clock((w.finishedAt ?? w.startedAt) - w.startedAt), 'thời gian']]
+  const [v, u] = volumeText(w, unit), bx = boxingStats([w]), stats: [string, string][] = [...(bx.rounds && !workoutSets(w) ? [[String(bx.rounds), 'hiệp boxing'], [vn(bx.sec / 60), 'phút boxing']] as [string, string][] : [[v, `${u} đã nâng`], [String(workoutSets(w)), 'hiệp chính']] as [string, string][]), [clock((w.finishedAt ?? w.startedAt) - w.startedAt), 'thời gian']]
   stats.forEach(([a, b], i) => { const x = 72 + i * 316; box(x, y, 304, 170, 24, '#1a1f27'); text(a, x + 28, y + 92, `600 84px ${num}`, '#ffc61a'); text(b, x + 28, y + 138, `400 28px ${sans}`, '#aab3bf') })
   y += 214
   // bản đồ cơ: mặt trước và mặt sau

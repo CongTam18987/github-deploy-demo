@@ -1380,5 +1380,637 @@
     ]
    }
   ]
+ },
+ {
+  "id": "boxing-beginner-8w",
+  "name": "Boxing người mới 8 tuần",
+  "desc": "Ba buổi mỗi tuần, từ thế đứng đến combo có phòng thủ. Có bao cát thì tốt, không có thì app đổi sang đấm gió.",
+  "level": "Chưa biết boxing",
+  "weeks": 8,
+  "phases": [
+   {
+    "from": 1,
+    "to": 2,
+    "title": "Chân và đòn thẳng",
+    "sets": 2,
+    "note": "Tập chậm trước gương. Chỉ cần đúng thế đứng, jab và cross."
+   },
+   {
+    "from": 3,
+    "to": 5,
+    "title": "Thêm hook và phòng thủ",
+    "sets": 3,
+    "note": "Ra đòn khoảng 60% lực. Kết thúc mỗi combo bằng một bước chân."
+   },
+   {
+    "from": 6,
+    "to": 7,
+    "title": "Ghép combo",
+    "sets": 4,
+    "note": "Mở Đồng hồ, bật gọi combo mức cơ bản."
+   },
+   {
+    "from": 8,
+    "to": 8,
+    "title": "Nhẹ lại",
+    "sets": 2,
+    "note": "Giảm số hiệp, quay video để so với tuần đầu."
+   }
+  ],
+  "builtin": true,
+  "cover": "beginner",
+  "createdAt": 0,
+  "days": [
+   {
+    "id": "boxing-beginner-8w-d1",
+    "name": "Chân và đòn thẳng",
+    "items": [
+     {
+      "id": "boxing-beginner-8w-d1-1",
+      "exerciseId": "boxing-stance",
+      "sets": 1,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 30,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-beginner-8w-d1-2",
+      "exerciseId": "boxing-step",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-beginner-8w-d1-3",
+      "exerciseId": "boxing-jab",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-beginner-8w-d1-4",
+      "exerciseId": "boxing-cross",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-beginner-8w-d1-5",
+      "exerciseId": "boxing-bag-straight",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-beginner-8w-d1-6",
+      "exerciseId": "plank",
+      "sets": 2,
+      "repMin": 30,
+      "repMax": 45,
+      "restSec": 45,
+      "supersetId": null
+     }
+    ]
+   },
+   {
+    "id": "boxing-beginner-8w-d2",
+    "name": "Hook và phòng thủ",
+    "items": [
+     {
+      "id": "boxing-beginner-8w-d2-1",
+      "exerciseId": "boxing-lateral",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-beginner-8w-d2-2",
+      "exerciseId": "boxing-lead-hook",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-beginner-8w-d2-3",
+      "exerciseId": "boxing-catch",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-beginner-8w-d2-4",
+      "exerciseId": "boxing-slip-rear",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-beginner-8w-d2-5",
+      "exerciseId": "boxing-shadow",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-beginner-8w-d2-6",
+      "exerciseId": "dead-bug",
+      "sets": 2,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 45,
+      "supersetId": null
+     }
+    ]
+   },
+   {
+    "id": "boxing-beginner-8w-d3",
+    "name": "Ghép lại",
+    "items": [
+     {
+      "id": "boxing-beginner-8w-d3-1",
+      "exerciseId": "boxing-skip",
+      "sets": 2,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-beginner-8w-d3-2",
+      "exerciseId": "boxing-double-jab",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-beginner-8w-d3-3",
+      "exerciseId": "boxing-slip-cross",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-beginner-8w-d3-4",
+      "exerciseId": "boxing-roll",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-beginner-8w-d3-5",
+      "exerciseId": "boxing-bag-free",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-beginner-8w-d3-6",
+      "exerciseId": "mountain-climber",
+      "sets": 2,
+      "repMin": 20,
+      "repMax": 30,
+      "restSec": 45,
+      "supersetId": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "boxing-home-3",
+  "name": "Boxing tại nhà 3 buổi",
+  "desc": "Không cần dụng cụ, chỉ cần khoảng trống 2 × 2 m. Xen kỹ thuật với bài thể lực bằng trọng lượng cơ thể.",
+  "level": "Mọi trình độ",
+  "weeks": null,
+  "phases": [],
+  "builtin": true,
+  "cover": "home",
+  "createdAt": 0,
+  "days": [
+   {
+    "id": "boxing-home-3-d1",
+    "name": "Đòn thẳng và chân",
+    "items": [
+     {
+      "id": "boxing-home-3-d1-1",
+      "exerciseId": "boxing-bounce",
+      "sets": 2,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-home-3-d1-2",
+      "exerciseId": "boxing-jab",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-home-3-d1-3",
+      "exerciseId": "boxing-cross",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-home-3-d1-4",
+      "exerciseId": "boxing-in-out",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-home-3-d1-5",
+      "exerciseId": "boxing-shadow",
+      "sets": 3,
+      "repMin": 180,
+      "repMax": 180,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-home-3-d1-6",
+      "exerciseId": "push-up",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 60,
+      "supersetId": null
+     }
+    ]
+   },
+   {
+    "id": "boxing-home-3-d2",
+    "name": "Né và phản đòn",
+    "items": [
+     {
+      "id": "boxing-home-3-d2-1",
+      "exerciseId": "boxing-slip-rear",
+      "sets": 2,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-home-3-d2-2",
+      "exerciseId": "boxing-slip-lead",
+      "sets": 2,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-home-3-d2-3",
+      "exerciseId": "boxing-roll",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-home-3-d2-4",
+      "exerciseId": "boxing-slip-cross",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-home-3-d2-5",
+      "exerciseId": "boxing-shadow-feet",
+      "sets": 3,
+      "repMin": 180,
+      "repMax": 180,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-home-3-d2-6",
+      "exerciseId": "bodyweight-squat",
+      "sets": 3,
+      "repMin": 12,
+      "repMax": 20,
+      "restSec": 60,
+      "supersetId": null
+     }
+    ]
+   },
+   {
+    "id": "boxing-home-3-d3",
+    "name": "Combo và sức bền",
+    "items": [
+     {
+      "id": "boxing-home-3-d3-1",
+      "exerciseId": "boxing-pivot",
+      "sets": 2,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-home-3-d3-2",
+      "exerciseId": "boxing-lead-hook",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-home-3-d3-3",
+      "exerciseId": "boxing-rear-uppercut",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-home-3-d3-4",
+      "exerciseId": "boxing-shadow",
+      "sets": 3,
+      "repMin": 180,
+      "repMax": 180,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-home-3-d3-5",
+      "exerciseId": "boxing-punch-out",
+      "sets": 3,
+      "repMin": 60,
+      "repMax": 60,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "boxing-home-3-d3-6",
+      "exerciseId": "plank",
+      "sets": 3,
+      "repMin": 30,
+      "repMax": 45,
+      "restSec": 45,
+      "supersetId": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gym-boxing-4",
+  "name": "Gym kết hợp boxing 4 buổi",
+  "desc": "Hai buổi tạ toàn thân và hai buổi boxing mỗi tuần. Nên để buổi tạ chân nặng cách buổi boxing ít nhất một ngày.",
+  "level": "Đã quen tập tạ",
+  "weeks": null,
+  "phases": [],
+  "builtin": true,
+  "cover": "fullbody",
+  "createdAt": 0,
+  "days": [
+   {
+    "id": "gym-boxing-4-d1",
+    "name": "Tạ: thân dưới và đẩy",
+    "items": [
+     {
+      "id": "gym-boxing-4-d1-1",
+      "exerciseId": "back-squat",
+      "sets": 3,
+      "repMin": 6,
+      "repMax": 10,
+      "restSec": 120,
+      "supersetId": null
+     },
+     {
+      "id": "gym-boxing-4-d1-2",
+      "exerciseId": "bench-press",
+      "sets": 3,
+      "repMin": 6,
+      "repMax": 10,
+      "restSec": 120,
+      "supersetId": null
+     },
+     {
+      "id": "gym-boxing-4-d1-3",
+      "exerciseId": "dumbbell-row",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "gym-boxing-4-d1-4",
+      "exerciseId": "standing-calf-raise",
+      "sets": 3,
+      "repMin": 10,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "gym-boxing-4-d1-5",
+      "exerciseId": "plank",
+      "sets": 3,
+      "repMin": 30,
+      "repMax": 45,
+      "restSec": 45,
+      "supersetId": null
+     }
+    ]
+   },
+   {
+    "id": "gym-boxing-4-d2",
+    "name": "Boxing: kỹ thuật",
+    "items": [
+     {
+      "id": "gym-boxing-4-d2-1",
+      "exerciseId": "boxing-skip",
+      "sets": 2,
+      "repMin": 180,
+      "repMax": 180,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "gym-boxing-4-d2-2",
+      "exerciseId": "boxing-jab",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "gym-boxing-4-d2-3",
+      "exerciseId": "boxing-cross",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "gym-boxing-4-d2-4",
+      "exerciseId": "boxing-slip-cross",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "gym-boxing-4-d2-5",
+      "exerciseId": "boxing-bag-straight",
+      "sets": 4,
+      "repMin": 180,
+      "repMax": 180,
+      "restSec": 60,
+      "supersetId": null
+     }
+    ]
+   },
+   {
+    "id": "gym-boxing-4-d3",
+    "name": "Tạ: kéo và vai",
+    "items": [
+     {
+      "id": "gym-boxing-4-d3-1",
+      "exerciseId": "romanian-deadlift",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 10,
+      "restSec": 120,
+      "supersetId": null
+     },
+     {
+      "id": "gym-boxing-4-d3-2",
+      "exerciseId": "lat-pulldown",
+      "sets": 3,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 90,
+      "supersetId": null
+     },
+     {
+      "id": "gym-boxing-4-d3-3",
+      "exerciseId": "overhead-press",
+      "sets": 3,
+      "repMin": 6,
+      "repMax": 10,
+      "restSec": 120,
+      "supersetId": null
+     },
+     {
+      "id": "gym-boxing-4-d3-4",
+      "exerciseId": "face-pull",
+      "sets": 3,
+      "repMin": 12,
+      "repMax": 15,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "gym-boxing-4-d3-5",
+      "exerciseId": "dead-bug",
+      "sets": 2,
+      "repMin": 8,
+      "repMax": 12,
+      "restSec": 45,
+      "supersetId": null
+     }
+    ]
+   },
+   {
+    "id": "gym-boxing-4-d4",
+    "name": "Boxing: combo và thể lực",
+    "items": [
+     {
+      "id": "gym-boxing-4-d4-1",
+      "exerciseId": "boxing-shadow",
+      "sets": 2,
+      "repMin": 180,
+      "repMax": 180,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "gym-boxing-4-d4-2",
+      "exerciseId": "boxing-lead-hook",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "gym-boxing-4-d4-3",
+      "exerciseId": "boxing-roll-hook",
+      "sets": 3,
+      "repMin": 120,
+      "repMax": 120,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "gym-boxing-4-d4-4",
+      "exerciseId": "boxing-bag-free",
+      "sets": 4,
+      "repMin": 180,
+      "repMax": 180,
+      "restSec": 60,
+      "supersetId": null
+     },
+     {
+      "id": "gym-boxing-4-d4-5",
+      "exerciseId": "boxing-punch-out",
+      "sets": 3,
+      "repMin": 60,
+      "repMax": 60,
+      "restSec": 60,
+      "supersetId": null
+     }
+    ]
+   }
+  ]
  }
 ]

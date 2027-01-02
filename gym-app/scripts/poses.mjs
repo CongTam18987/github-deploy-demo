@@ -382,6 +382,71 @@ const Q={
 for(const k in Q){if(!P[k])throw new Error('góc 2 của bài lạ: '+k);Q[k].forEach(x=>{x.props=x.props.filter(q=>q[0]!=='none')});P[k+'~2']=Q[k]}
 console.log(Object.keys(Q).length+' bài có góc nhìn thứ hai')
 }
+// ---------- Boxing ----------
+// Nhìn ngang, quay phải, thuận phải: tay/chân gần (h, f) là bên SAU, tay/chân xa (h2, f2) là bên TRƯỚC. Người thuận trái thì app lật gương cả hình.
+// Nhìn từ trước: bên phải hình là bên TRƯỚC. Khung cuối luôn trùng khung đầu để hình lặp một chiều.
+{
+const B=(o,...p)=>({v:'s',hip:[90,82],t:6,h:[108,31],h2:[121,30],f:[66,142],f2:[112,146],...o,props:[...p,['gloves']]})
+const g=B({})
+const M={ // mỗi động tác là các khung giữa hai lần về thế thủ
+'1':[B({hip:[95,82],t:9,h2:[150,35],f2:[116,146]})],
+'2':[B({hip:[97,83],t:15,h:[157,37],h2:[124,31],f:[72,140]})],
+'3':[B({hip:[92,83],t:4,h2:[112,40],el2:[118,58]}),B({hip:[96,83],t:10,h2:[140,31],el2:[124,27]})],
+'4':[B({hip:[92,83],t:6,h:[104,40],el:[92,56]}),B({hip:[98,83],t:14,h:[146,34],el:[130,26],f:[72,140]})],
+'5':[B({hip:[92,89],t:12,h2:[122,62],f:[60,142],el2:[106,70]}),B({hip:[96,80],t:4,h2:[130,24],el2:[121,46]})],
+'6':[B({hip:[90,89],t:12,h:[116,64],f:[60,142],el:[98,72]}),B({hip:[98,80],t:8,h:[136,24],el:[125,46],f:[72,140]})],
+'1b':[B({hip:[97,91],t:30,h:[130,48],h2:[166,64],f2:[120,146],f:[58,142]})],
+'2b':[B({hip:[100,91],t:33,h:[172,66],h2:[137,48],f2:[120,146],f:[62,140]})],
+'3b':[B({hip:[95,91],t:20,h:[122,44],h2:[120,62],el2:[108,71],f:[60,142]}),B({hip:[99,91],t:25,h:[129,46],h2:[150,64],el2:[130,62],f2:[118,146],f:[60,142]})],
+'sr':[B({hip:[84,88],t:14,h:[108,41],h2:[120,40],hd:[2,3]})],
+'sl':[B({hip:[98,90],t:20,h:[126,46],h2:[138,45],hd:[2,3],f:[60,142]})],
+'ro':[B({hip:[88,98],t:30,h:[124,60],h2:[136,59],f:[52,142]}),B({hip:[97,91],t:20,h:[126,47],h2:[138,46],f:[58,142]})],
+'pu':[B({hip:[80,84],t:-10,h:[88,34],h2:[101,32],f:[60,146]})],
+'in':[B({hip:[98,82],h:[116,31],h2:[129,30],f2:[126,146]}),B({hip:[104,82],h:[122,31],h2:[135,30],f:[80,142],f2:[126,146]})],
+'out':[B({hip:[82,82],h:[100,31],h2:[113,30],f:[52,142]}),B({hip:[76,82],h:[94,31],h2:[107,30],f:[52,142],f2:[98,146]})],
+}
+const seq=(...k)=>[g,...k.flatMap(x=>[...M[x],g]).slice(0,-1),g]
+const join=(...k)=>[g,...k.flatMap(x=>M[x]),g] // phản đòn: không về thế thủ giữa chừng
+const bag=(fr)=>fr.map((x,i)=>({...x,props:[['bag',i&&i<fr.length-1&&x!==g?172:168],...x.props]}))
+// nhìn từ trước, tọa độ so với hông rồi xoay theo thân
+const F=(o={})=>{const{x=0,y=80,t=0,lh=[12,-53],le=[22,-26],rh=[-9,-53],re=[-22,-26],lf=[15,146],rf=[-17,143]}=o,a=t*Math.PI/180,c=q=>[+(x+q[0]*Math.cos(a)-q[1]*Math.sin(a)).toFixed(1),+(y+q[0]*Math.sin(a)+q[1]*Math.cos(a)).toFixed(1)]
+const kn=(hx,q)=>{const dx=q[0]-hx,dy=q[1]-y,out=Math.max(3,(70-Math.hypot(dx,dy))*.55);return[+(hx+dx*.5+Math.sign(hx-x)*out).toFixed(1),+(y+dy*.5-1).toFixed(1)]}
+return{v:'f',hip:[100+x,y],t,kn:kn(x+8,lf),kn2:kn(x-8,rf),h:c(lh),el:c(le),h2:c(rh),el2:c(re),f:lf,f2:rf,props:[['gloves']]}}
+const fg=F(),round=(...a)=>[fg,...a,fg]
+const slipR=F({x:-4,y:86,t:-17}),slipL=F({x:5,y:86,t:17}),hookL=F({x:-2,y:81,t:-4,lh:[10,-50],le:[35,-42]}),hookR=F({x:2,y:81,t:4,rh:[-7,-50],re:[-35,-42]})
+const T={
+stance:round(F({y:84})),bounce:[g,B({hip:[90,78],h:[108,27],h2:[121,26],f:[66,137],f2:[112,140]}),g],
+step:[g,...M.in,M.in[1],{...M.in[0],f:[66,142]},g],
+lateral:round(F({x:8,lf:[32,146]}),F({x:14,lf:[32,146],rf:[-5,143]}),F({x:8,lf:[32,146]})),
+'in-out':[g,...M.in,B({hip:[108,82],t:9,h:[122,31],h2:[163,35],f:[80,142],f2:[130,146]}),M.in[1],g],
+pivot:[g,B({hip:[96,82],h:[113,31],h2:[126,30],f:[80,137]}),B({hip:[104,82],t:3,h:[119,30],h2:[130,31],f:[98,142]}),B({hip:[96,82],h:[113,31],h2:[126,30],f:[80,137]}),g],
+'l-step':round(F({y:74,lf:[14,138],rf:[-17,136]}),F({x:-14,y:76,lf:[14,138],rf:[-36,138]}),F({x:-20,y:76,lf:[-2,138],rf:[-36,138]})),
+jab:seq('1'),'double-jab':seq('1','1'),cross:seq('2'),'lead-hook':round(F({x:4,y:83,t:3,lh:[17,-40],le:[27,-20]}),hookL),'rear-hook':round(F({x:-4,y:83,t:-3,rh:[-15,-40],re:[-27,-20]}),hookR),
+'lead-uppercut':seq('5'),'rear-uppercut':seq('6'),
+overhand:[g,B({hip:[94,84],t:12,h:[116,8],el:[100,18]}),B({hip:[99,86],t:20,h:[155,34],el:[138,18],f:[72,140],h2:[126,36]}),g],
+'jab-body':seq('1b'),'cross-body':seq('2b'),'lead-hook-body':seq('3b'),
+block:round(F({y:83,lh:[11,-63],le:[17,-35],rh:[-11,-63],re:[-17,-35]})),
+'elbow-block':round(F({x:3,y:84,t:12,le:[19,-14]}),F({x:-3,y:84,t:-12,re:[-19,-14]})),
+catch:[g,B({hip:[89,82],t:5,h:[122,27]}),g],parry:[g,B({h:[127,32]}),B({h:[126,46]}),g],
+'slip-rear':round(slipR),'slip-lead':round(slipL),
+roll:round(F({x:-8,y:92,t:-8}),F({x:0,y:98,t:2}),F({x:9,y:92,t:10}),F({x:4,y:82,t:4})),
+pull:seq('pu'),
+'shoulder-roll':[B({h2:[112,68],el2:[100,62]}),B({hip:[84,84],t:-6,h:[97,35],h2:[104,72],el2:[92,62],hd:[-1,1]}),B({h2:[112,68],el2:[100,62]})],
+'catch-jab':[g,B({hip:[89,82],t:5,h:[122,27]}),...M['1'],g],'parry-jab':[g,B({h:[126,44]}),...M['1'],g],
+'slip-cross':join('sr','2'),'pull-cross':join('pu','2'),'roll-hook':round(F({x:-8,y:92,t:-8}),F({x:0,y:98,t:2}),F({x:9,y:90,t:9,lh:[17,-40],le:[27,-20]}),hookL),
+'block-hook':round(F({y:82,rh:[-13,-60],re:[-20,-34]}),F({x:4,y:83,t:3,lh:[17,-40],le:[27,-20]}),hookL),
+shadow:seq('1','2','sr'),'shadow-feet':[g,...M.in,B({hip:[108,82],t:9,h:[122,31],h2:[163,35],f:[80,142],f2:[130,146]}),M.in[1],g,...M.out,g],
+'line-drill':round(F({x:-9,y:92,t:-8}),F({x:0,y:99,t:2}),F({x:10,y:92,t:10}),F({x:12,y:82,t:3}),F({x:10,y:92,t:10}),F({x:0,y:99,t:-2}),F({x:-9,y:92,t:-8})).map(x=>({...x,props:[['ln',100,-18,100,44,1.5],...x.props]})),
+'punch-out':[B({hip:[95,82],t:9,h2:[150,35]}),B({hip:[96,82],t:13,h:[154,36]}),B({hip:[95,82],t:9,h2:[150,35]})],
+'bag-straight':bag(seq('1','2')),'bag-body':bag(seq('1','2b')),'bag-free':bag(seq('1','2','2b')),
+'bag-burnout':bag([B({hip:[95,82],t:9,h2:[150,35]}),B({hip:[96,82],t:13,h:[154,36]}),B({hip:[95,82],t:9,h2:[150,35]})]),
+skip:[f({hip:80,h:[36,74],el:[24,62],f:[7,146],h2:[-36,74],el2:[-24,62],f2:[-9,139]},['rope',-90]),f({hip:70,h:[36,64],el:[24,52],f:[7,137],h2:[-36,64],el2:[-24,52],f2:[-9,137]},['rope',236]),f({hip:80,h:[36,74],el:[24,62],f:[7,139],h2:[-36,74],el2:[-24,62],f2:[-9,146]},['rope',-90]),f({hip:70,h:[36,64],el:[24,52],f:[7,137],h2:[-36,64],el2:[-24,52],f2:[-9,137]},['rope',236]),f({hip:80,h:[36,74],el:[24,62],f:[7,146],h2:[-36,74],el2:[-24,62],f2:[-9,139]},['rope',-90])],
+}
+for(const k in T)P['boxing-'+k]=T[k]
+// Hook nhìn ngang khó thấy khuỷu, hook nhìn trước khó thấy tầm: cho đổi góc
+P['boxing-lead-hook~2']=seq('3');P['boxing-rear-hook~2']=seq('4');P['boxing-slip-rear~2']=seq('sr');P['boxing-slip-lead~2']=seq('sl')
+fs.writeFileSync('src/data/box-moves.json',JSON.stringify({guard:g,moves:M})+'\n')
+}
 fs.writeFileSync('src/data/poses.json',JSON.stringify(P)+'\n')
 // Đồng bộ nhãn hình minh họa trong thư viện
 let n=0;const all=new Set()

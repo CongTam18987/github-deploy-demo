@@ -5,12 +5,16 @@ export type Muscle =
   | 'abs' | 'obliques' | 'hip_flexors' | 'full_body'
 export type Group =
   | 'chest' | 'back' | 'shoulders' | 'biceps' | 'triceps' | 'forearms' | 'quads' | 'hamstrings' | 'glutes'
-  | 'adductors' | 'calves' | 'core' | 'cardio' | 'mobility' | 'stretch' | 'calisthenics' | 'olympic' | 'rotator_neck' | 'carry'
+  | 'adductors' | 'calves' | 'core' | 'cardio' | 'mobility' | 'stretch' | 'calisthenics' | 'olympic' | 'rotator_neck' | 'carry' | 'boxing'
 export type Difficulty = 1 | 2 | 3
-export type ExType = 'compound' | 'isolation' | 'mobility' | 'stretch' | 'cardio'
+export type ExType = 'compound' | 'isolation' | 'mobility' | 'stretch' | 'cardio' | 'boxing'
 export type Pattern = 'push' | 'pull' | 'squat' | 'hinge' | 'core' | 'carry' | 'cardio' | 'mobility'
 /** weight_reps: kg × lần · reps: chỉ số lần · time: giây · distance: mét (kèm giây hoặc kg nếu có) */
 export type LogType = 'weight_reps' | 'reps' | 'time' | 'distance'
+export type Skill = 'stance' | 'punch' | 'defense' | 'counter' | 'drill'
+/** orthodox: thuận phải, chân trái lên trước · southpaw: thuận trái, chân phải lên trước */
+export type Stance = 'orthodox' | 'southpaw'
+export interface Combo { id: string; name: string; level: Difficulty; seq: string[]; why: string; tip: string }
 export type Goal = 'strength' | 'muscle' | 'fatloss' | 'health'
 
 export interface Prescription { sets: string; reps: string; time: string; rest: string }
@@ -27,6 +31,8 @@ export interface Exercise {
   volumeFactor: number
   assisted: boolean; needsCoach: boolean; loadedCarry: boolean
   custom?: boolean
+  /** chỉ có ở bài boxing */
+  skill?: Skill
 }
 
 export type SetType = 'warmup' | 'normal' | 'drop' | 'failure'
@@ -55,6 +61,8 @@ export interface Settings {
   sound: boolean; vibrate: boolean; wakeLock: boolean; autoWarmup: boolean
   /** Lần xuất JSON gần nhất, nhắc sao lưu, thông báo hết giờ nghỉ khi app chạy nền */
   lastExportAt: number | null; backupRemind: boolean; backupSnoozeUntil: number | null; restNotify: boolean
+  /** Boxing: thế đứng, cách gọi combo, mức combo tối đa, số giây giữa hai lần gọi, hiệp lần trước */
+  stance: Stance; boxCall: 'off' | 'show' | 'voice'; boxLevel: Difficulty; boxGap: number; boxRound: { rounds: number; work: number; rest: number; ex: string }
   deloadUntil: number | null; deloadSnoozeUntil: number | null; lastDeloadAt: number | null
 }
 export interface EquipmentInfo { id: string; name: string; nameEn: string; category: 'free' | 'machine' | 'rack' | 'cardio' | 'accessory' | 'none'; purpose: string; setup: string[]; mistakes: string[] }

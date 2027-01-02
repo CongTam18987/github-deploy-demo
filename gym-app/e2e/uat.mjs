@@ -14,11 +14,11 @@ const shot = n => SHOTS && p.screenshot({ path: `${SHOTS}/uat-${n}.png` }), body
 const step = async (t, f) => { console.log(`\n${t}`); try { await f() } catch (e) { fails.push(t); console.log('  ✗ DỪNG', String(e.message).split('\n').slice(0, 4).join('\n')); await shot('loi-' + fails.length) } }
 
 await step('1, 2, 3, 10, 11. Chọn mục tiêu và dụng cụ', async () => {
-  await p.goto(URL); await btn('Bắt đầu').waitFor(); ok((await p.locator('body').innerText()).includes('43 loại dụng cụ'), '10: trang chào ghi 43 loại dụng cụ')
+  await p.goto(URL); await btn('Bắt đầu').waitFor(); ok((await p.locator('body').innerText()).includes('45 loại dụng cụ'), '10: trang chào ghi 45 loại dụng cụ')
   ok(await p.locator('img[src*=welcome]').first().evaluate(e => e.style.background.includes('data:image')), '11: ảnh chào có bản mờ chờ tải')
   await btn('Bắt đầu').tap(); await btn(/Giảm mỡ/).first().tap(); for (let i = 0; i < 3; i++) await btn('Tiếp tục').tap()
   await btn(/Ở nhà, không dụng cụ/).tap(); await p.getByText(/Chỉnh từng dụng cụ/).tap(); await wait(); await p.locator('details').getByRole('button', { name: 'Tạ đơn', exact: true }).tap(); await wait()
-  ok(await p.getByText('Tùy chỉnh', { exact: true }).count() === 1 && await p.locator('main button[aria-pressed=true], main [aria-checked=true]').filter({ hasText: 'không dụng cụ' }).count() === 0, '3: sửa dụng cụ thì bỏ chọn mẫu, hiện Tùy chỉnh'); ok(/đã chọn \d+\/43/.test(await p.locator('body').innerText()), '10: đếm đã chọn x/43'); await shot('tuy-chinh')
+  ok(await p.getByText('Tùy chỉnh', { exact: true }).count() === 1 && await p.locator('main button[aria-pressed=true], main [aria-checked=true]').filter({ hasText: 'không dụng cụ' }).count() === 0, '3: sửa dụng cụ thì bỏ chọn mẫu, hiện Tùy chỉnh'); ok(/đã chọn \d+\/45/.test(await p.locator('body').innerText()), '10: đếm đã chọn x/45'); await shot('tuy-chinh')
   await btn(/Ở nhà có tạ đơn/).tap(); await wait(); ok(await p.getByText('Tùy chỉnh', { exact: true }).count() === 0, '3: chọn lại mẫu thì hết Tùy chỉnh')
   await btn('Tiếp tục').tap(); await wait(); ok(/Tạ đơn 3 buổi[\s\S]{0,20}\(đề xuất\)/.test(await p.locator('body').innerText()), '1: đề xuất giáo án tạ đơn'); await shot('de-xuat')
   await btn('Dùng giáo án này').tap(); await btn('Bắt đầu buổi tập').waitFor(); const t = await body()

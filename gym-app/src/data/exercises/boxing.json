@@ -1,0 +1,3417 @@
+[
+ {
+  "id": "boxing-stance",
+  "name": "Thế đứng và thủ tay",
+  "nameEn": "Boxing Stance and Guard",
+  "group": "boxing",
+  "skill": "stance",
+  "primary": [
+   "calves",
+   "quads"
+  ],
+  "secondary": [
+   "delt_front",
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Đứng hai chân rộng bằng vai, bước chân {lead} lên trước một bước. Mũi chân trước hơi xoay vào trong.",
+   "Chân {rear} ở sau, lệch sang bên chứ không thẳng hàng với chân trước; gót sau nhấc nhẹ.",
+   "Chùng hai gối, dồn trọng lượng đều hai chân.",
+   "Tay {rear} đặt sát cằm, tay {lead} ngang gò má, cách mặt khoảng một gang.",
+   "Khép khuỷu che sườn, cúi cằm, mắt nhìn thẳng."
+  ],
+  "breathing": "Thở đều bằng mũi, vai thả lỏng.",
+  "mistakes": [
+   {
+    "error": "Hai chân đứng trên một đường thẳng",
+    "fix": "Dịch chân sau sang bên để rộng bằng vai"
+   },
+   {
+    "error": "Thẳng gối, đứng dựng",
+    "fix": "Chùng gối đến khi nhún được ngay"
+   },
+   {
+    "error": "Tay hạ dần khi mỏi",
+    "fix": "Chạm găng vào gò má sau mỗi 10 giây"
+   }
+  ],
+  "safety": "Tập trên sàn không trơn, trống khoảng 2 × 2 m.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-bounce",
+   "boxing-step"
+  ],
+  "easier": null,
+  "harder": "boxing-bounce",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-bounce",
+  "name": "Nhún nhịp chân",
+  "nameEn": "Boxer Bounce",
+  "group": "boxing",
+  "skill": "stance",
+  "primary": [
+   "calves"
+  ],
+  "secondary": [
+   "quads"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Vào thế đứng, gối chùng.",
+   "Nhún nhẹ trên nửa trước bàn chân, gót gần như không chạm sàn.",
+   "Mỗi lần nhún chỉ nhấc khoảng 1–2 cm.",
+   "Giữ khoảng cách hai chân và giữ tay thủ không đổi."
+  ],
+  "breathing": "Thở đều bằng mũi, vai thả lỏng.",
+  "mistakes": [
+   {
+    "error": "Nhảy cao",
+    "fix": "Chỉ nhún đủ để nhấc trọng lượng khỏi gót"
+   },
+   {
+    "error": "Hai chân khép lại dần",
+    "fix": "Dán hai vạch băng dính trên sàn để canh"
+   }
+  ],
+  "safety": "Bắp chân căng nhiều khi mới tập: bắt đầu bằng hiệp 1 phút.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-stance",
+   "boxing-step"
+  ],
+  "easier": "boxing-stance",
+  "harder": "boxing-step",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-step",
+  "name": "Bước tới và lui",
+  "nameEn": "Forward and Backward Step",
+  "group": "boxing",
+  "skill": "stance",
+  "primary": [
+   "calves",
+   "quads"
+  ],
+  "secondary": [
+   "glutes"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Vào thế đứng.",
+   "Bước tới: đẩy bằng chân {rear}, chân {lead} đi trước, chân {rear} theo sau đúng khoảng đó.",
+   "Bước lui: đẩy bằng chân {lead}, chân {rear} đi trước, chân {lead} theo sau.",
+   "Mỗi bước chỉ khoảng nửa bàn chân, xong bước là về đúng thế đứng."
+  ],
+  "breathing": "Thở đều bằng mũi, vai thả lỏng.",
+  "mistakes": [
+   {
+    "error": "Bắt chéo chân",
+    "fix": "Chân gần hướng đi luôn bước trước"
+   },
+   {
+    "error": "Kéo lê chân sau",
+    "fix": "Đẩy sàn rồi nhấc nhẹ chân"
+   },
+   {
+    "error": "Nhấp nhô đầu",
+    "fix": "Giữ gối chùng ở một mức"
+   }
+  ],
+  "safety": "Tập trên sàn không trơn, trống khoảng 2 × 2 m.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-lateral",
+   "boxing-in-out"
+  ],
+  "easier": "boxing-bounce",
+  "harder": "boxing-lateral",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-lateral",
+  "name": "Bước ngang",
+  "nameEn": "Lateral Step",
+  "group": "boxing",
+  "skill": "stance",
+  "primary": [
+   "calves",
+   "abductors"
+  ],
+  "secondary": [
+   "quads",
+   "adductors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Vào thế đứng, đối diện một điểm trên tường.",
+   "Đi sang {lead}: chân {lead} bước trước, chân {rear} theo sau.",
+   "Đi sang {rear}: chân {rear} bước trước, chân {lead} theo sau.",
+   "Sau mỗi bước, hai chân lại rộng bằng vai và mặt vẫn hướng về điểm cũ."
+  ],
+  "breathing": "Thở đều bằng mũi, vai thả lỏng.",
+  "mistakes": [
+   {
+    "error": "Hai chân chạm nhau",
+    "fix": "Bước ngắn lại, dừng khi chân rộng bằng vai"
+   },
+   {
+    "error": "Xoay người theo hướng đi",
+    "fix": "Giữ ngực và mắt hướng về điểm cũ"
+   }
+  ],
+  "safety": "Tập trên sàn không trơn, trống khoảng 2 × 2 m.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-step",
+   "boxing-pivot"
+  ],
+  "easier": "boxing-step",
+  "harder": "boxing-pivot",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-in-out",
+  "name": "Vào ra cự ly",
+  "nameEn": "In and Out",
+  "group": "boxing",
+  "skill": "stance",
+  "primary": [
+   "calves",
+   "quads"
+  ],
+  "secondary": [
+   "delt_front"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Đứng ngoài tầm tay một bước so với bao cát hoặc một mốc trên tường.",
+   "Đẩy chân {rear}, lướt vào vừa tầm jab.",
+   "Chạm jab nhẹ về phía mốc.",
+   "Đẩy chân {lead}, lùi ra ngoài tầm ngay khi thu tay.",
+   "Nhún một nhịp rồi lặp lại."
+  ],
+  "breathing": "Thở ra ngắn, mạnh qua miệng đúng lúc tung đòn, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Đứng lại trong tầm",
+    "fix": "Coi đấm và lùi là một động tác"
+   },
+   {
+    "error": "Ngả người ra sau khi lùi",
+    "fix": "Lùi bằng chân, thân giữ nguyên"
+   }
+  ],
+  "safety": "Tập trên sàn không trơn, trống khoảng 2 × 2 m.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-step",
+   "boxing-jab"
+  ],
+  "easier": "boxing-step",
+  "harder": "boxing-pivot",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-pivot",
+  "name": "Xoay góc (pivot)",
+  "nameEn": "Pivot",
+  "group": "boxing",
+  "skill": "stance",
+  "primary": [
+   "calves",
+   "obliques"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Vào thế đứng, dồn nhẹ trọng lượng lên chân {lead}.",
+   "Trụ trên nửa trước bàn chân {lead}.",
+   "Quét chân {rear} theo vòng cung, xoay cả người khoảng 45 độ.",
+   "Đặt chân {rear} xuống, hai chân lại đúng thế đứng.",
+   "Giữ tay thủ trong suốt lúc xoay."
+  ],
+  "breathing": "Thở đều bằng mũi, vai thả lỏng.",
+  "mistakes": [
+   {
+    "error": "Xoay bằng gót",
+    "fix": "Nhấc gót chân trụ trước khi xoay để gối không bị vặn"
+   },
+   {
+    "error": "Xoay quá nhiều",
+    "fix": "Mỗi lần khoảng 45 độ rồi kiểm tra thế đứng"
+   },
+   {
+    "error": "Buông tay khi xoay",
+    "fix": "Chạm găng vào má lúc bắt đầu xoay"
+   }
+  ],
+  "safety": "Đau gối thì dừng. Không xoay khi bàn chân còn bám chặt sàn.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-lateral",
+   "boxing-l-step"
+  ],
+  "easier": "boxing-lateral",
+  "harder": "boxing-l-step",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-l-step",
+  "name": "Bước chữ L",
+  "nameEn": "L-Step",
+  "group": "boxing",
+  "skill": "stance",
+  "primary": [
+   "calves",
+   "quads"
+  ],
+  "secondary": [
+   "abductors",
+   "obliques"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 3,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Vào thế đứng.",
+   "Lùi một bước ngắn, chân {rear} đi trước.",
+   "Vừa chạm sàn, đẩy sang ngang về phía {rear}, chân {rear} bước trước.",
+   "Xoay người hướng lại về mốc ban đầu, tạo góc mới.",
+   "Về thế đứng, nhún một nhịp rồi lặp lại."
+  ],
+  "breathing": "Thở đều bằng mũi, vai thả lỏng.",
+  "mistakes": [
+   {
+    "error": "Gộp hai bước thành một bước chéo",
+    "fix": "Tập chậm: lùi, dừng, rồi sang ngang"
+   },
+   {
+    "error": "Mất khoảng cách hai chân",
+    "fix": "Nhìn lại chân sau mỗi lần cho đến khi quen"
+   }
+  ],
+  "safety": "Tập trên sàn không trơn, trống khoảng 2 × 2 m.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-pivot",
+   "boxing-lateral"
+  ],
+  "easier": "boxing-pivot",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-jab",
+  "name": "Jab (1)",
+  "nameEn": "Jab",
+  "group": "boxing",
+  "skill": "punch",
+  "primary": [
+   "delt_front",
+   "triceps"
+  ],
+  "secondary": [
+   "abs",
+   "calves"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Từ thế đứng, đẩy nhẹ chân {rear}, tay {lead} đi thẳng ra trước.",
+   "Xoay nắm đấm khi gần tới đích để lòng bàn tay úp xuống.",
+   "Vai {lead} nâng lên che cằm, tay {rear} vẫn ở cằm.",
+   "Chạm đích bằng hai khớp ngón trỏ và giữa.",
+   "Thu tay về đúng đường cũ, nhanh như lúc ra."
+  ],
+  "breathing": "Thở ra ngắn, mạnh qua miệng đúng lúc tung đòn, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Khuỷu bật ra ngoài trước khi đấm",
+    "fix": "Tập sát tường bên tay đấm để khuỷu đi thẳng"
+   },
+   {
+    "error": "Hạ tay sau khi đấm",
+    "fix": "Kẹp một quả bóng tennis giữa găng sau và cằm"
+   },
+   {
+    "error": "Thu tay thấp",
+    "fix": "Thu về gò má, không về ngực"
+   }
+  ],
+  "safety": "Khi đấm gió, dừng đòn trước lúc khuỷu duỗi khóa để không đau khớp. Khi đấm bao, quấn tay, đeo găng và giữ cổ tay thẳng với cẳng tay. Đau cổ tay hoặc khớp ngón thì dừng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-double-jab",
+   "boxing-cross"
+  ],
+  "easier": null,
+  "harder": "boxing-double-jab",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-double-jab",
+  "name": "Jab đôi (1-1)",
+  "nameEn": "Double Jab",
+  "group": "boxing",
+  "skill": "punch",
+  "primary": [
+   "delt_front",
+   "triceps"
+  ],
+  "secondary": [
+   "calves",
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Tung jab thứ nhất nhẹ và nhanh bằng tay {lead}.",
+   "Thu về khoảng nửa đường.",
+   "Bước chân {lead} thêm nửa bàn chân và tung jab thứ hai mạnh hơn.",
+   "Chân {rear} theo kịp để giữ thế đứng.",
+   "Thu tay về gò má."
+  ],
+  "breathing": "Thở ra ngắn hai lần, mỗi jab một lần.",
+  "mistakes": [
+   {
+    "error": "Hai jab cùng lực và nhịp",
+    "fix": "Đòn đầu để đo tầm, đòn sau mới dồn lực"
+   },
+   {
+    "error": "Nhoài người theo jab thứ hai",
+    "fix": "Bước chân để vào tầm"
+   }
+  ],
+  "safety": "Khi đấm gió, dừng đòn trước lúc khuỷu duỗi khóa để không đau khớp. Khi đấm bao, quấn tay, đeo găng và giữ cổ tay thẳng với cẳng tay. Đau cổ tay hoặc khớp ngón thì dừng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-jab",
+   "boxing-jab-body"
+  ],
+  "easier": "boxing-jab",
+  "harder": "boxing-jab-body",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-cross",
+  "name": "Cross, tay sau thẳng (2)",
+  "nameEn": "Cross",
+  "group": "boxing",
+  "skill": "punch",
+  "primary": [
+   "delt_front",
+   "triceps",
+   "obliques"
+  ],
+  "secondary": [
+   "chest_mid",
+   "glutes",
+   "calves"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Từ thế đứng, xoay gót chân {rear} ra ngoài, đẩy sàn.",
+   "Xoay hông rồi đến vai {rear} về trước.",
+   "Tay {rear} đi thẳng từ cằm, nắm đấm úp xuống ở cuối đòn.",
+   "Tay {lead} kéo về che cằm.",
+   "Thu tay và hông về thế đứng."
+  ],
+  "breathing": "Thở ra ngắn, mạnh qua miệng đúng lúc tung đòn, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Đấm chỉ bằng tay",
+    "fix": "Tập xoay gót và hông trước, tay theo sau"
+   },
+   {
+    "error": "Trọng lượng đổ hẳn lên chân trước",
+    "fix": "Giữ đầu không vượt quá gối trước"
+   },
+   {
+    "error": "Kéo tay ra sau lấy đà",
+    "fix": "Đấm thẳng từ cằm"
+   }
+  ],
+  "safety": "Khi đấm gió, dừng đòn trước lúc khuỷu duỗi khóa để không đau khớp. Khi đấm bao, quấn tay, đeo găng và giữ cổ tay thẳng với cẳng tay. Đau cổ tay hoặc khớp ngón thì dừng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-jab",
+   "boxing-overhand"
+  ],
+  "easier": "boxing-jab",
+  "harder": "boxing-overhand",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-lead-hook",
+  "name": "Hook tay trước (3)",
+  "nameEn": "Lead Hook",
+  "group": "boxing",
+  "skill": "punch",
+  "primary": [
+   "delt_front",
+   "obliques",
+   "chest_mid"
+  ],
+  "secondary": [
+   "biceps",
+   "glutes",
+   "calves"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Dồn nhẹ trọng lượng sang chân {lead}.",
+   "Nâng khuỷu {lead} ngang vai, khuỷu gập khoảng 90 độ.",
+   "Xoay mũi chân {lead}, hông và vai vào trong cùng lúc.",
+   "Nắm đấm đi ngang trước cằm, dừng ở giữa thân.",
+   "Thu tay về gò má, tay {rear} không rời cằm."
+  ],
+  "breathing": "Thở ra ngắn, mạnh qua miệng đúng lúc tung đòn, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Vung tay rộng",
+    "fix": "Giữ góc khuỷu, để hông kéo tay đi"
+   },
+   {
+    "error": "Khuỷu thấp hơn nắm đấm",
+    "fix": "Nâng khuỷu ngang vai trước khi xoay"
+   },
+   {
+    "error": "Chân trước đứng yên",
+    "fix": "Xoay mũi chân như dập tàn thuốc"
+   }
+  ],
+  "safety": "Khi đấm bao, quấn tay, đeo găng và giữ cổ tay thẳng với cẳng tay. Đau cổ tay hoặc khớp ngón thì dừng. Hook sai cổ tay dễ chấn thương, tập nhẹ trước.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-rear-hook",
+   "boxing-lead-hook-body"
+  ],
+  "easier": "boxing-cross",
+  "harder": "boxing-rear-hook",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-rear-hook",
+  "name": "Hook tay sau (4)",
+  "nameEn": "Rear Hook",
+  "group": "boxing",
+  "skill": "punch",
+  "primary": [
+   "delt_front",
+   "obliques",
+   "chest_mid"
+  ],
+  "secondary": [
+   "biceps",
+   "glutes",
+   "calves"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Đứng gần hơn tầm cross một chút.",
+   "Xoay gót chân {rear} ra ngoài, hông quay theo.",
+   "Nâng khuỷu {rear} ngang vai, khuỷu gập khoảng 90 độ.",
+   "Đưa nắm đấm ngang trước cằm, dừng ở giữa thân.",
+   "Thu tay về cằm, tay {lead} che má."
+  ],
+  "breathing": "Thở ra ngắn, mạnh qua miệng đúng lúc tung đòn, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Tung từ quá xa",
+    "fix": "Hook là đòn tầm gần, hãy bước vào trước"
+   },
+   {
+    "error": "Hở cằm bên tay trước",
+    "fix": "Ép găng trước vào má khi xoay"
+   }
+  ],
+  "safety": "Khi đấm bao, quấn tay, đeo găng và giữ cổ tay thẳng với cẳng tay. Đau cổ tay hoặc khớp ngón thì dừng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-lead-hook",
+   "boxing-cross"
+  ],
+  "easier": "boxing-lead-hook",
+  "harder": "boxing-lead-uppercut",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-lead-uppercut",
+  "name": "Uppercut tay trước (5)",
+  "nameEn": "Lead Uppercut",
+  "group": "boxing",
+  "skill": "punch",
+  "primary": [
+   "delt_front",
+   "biceps",
+   "glutes"
+  ],
+  "secondary": [
+   "obliques",
+   "quads"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Chùng gối, hạ nhẹ vai {lead}.",
+   "Để lòng bàn tay {lead} ngửa về phía mình, khuỷu sát sườn.",
+   "Đẩy chân {lead} và hông lên, nắm đấm đi lên theo đường giữa thân.",
+   "Dừng ngang cằm đối thủ tưởng tượng.",
+   "Thu thẳng về gò má."
+  ],
+  "breathing": "Thở ra ngắn, mạnh qua miệng đúng lúc tung đòn, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Hạ tay xuống tận hông",
+    "fix": "Hạ bằng gối, tay chỉ thấp hơn cằm một chút"
+   },
+   {
+    "error": "Ưỡn lưng khi đấm lên",
+    "fix": "Siết bụng, lực đến từ chân"
+   }
+  ],
+  "safety": "Khi đấm bao, quấn tay, đeo găng và giữ cổ tay thẳng với cẳng tay. Đau cổ tay hoặc khớp ngón thì dừng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-rear-uppercut",
+   "boxing-lead-hook"
+  ],
+  "easier": "boxing-lead-hook",
+  "harder": "boxing-rear-uppercut",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-rear-uppercut",
+  "name": "Uppercut tay sau (6)",
+  "nameEn": "Rear Uppercut",
+  "group": "boxing",
+  "skill": "punch",
+  "primary": [
+   "delt_front",
+   "biceps",
+   "glutes"
+  ],
+  "secondary": [
+   "obliques",
+   "quads",
+   "calves"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Chùng gối, hạ nhẹ vai {rear}.",
+   "Để lòng bàn tay {rear} ngửa về phía mình, khuỷu sát sườn.",
+   "Xoay gót chân {rear}, đẩy hông lên và ra trước.",
+   "Nắm đấm đi lên theo đường giữa, dừng ngang cằm.",
+   "Thu về cằm, tay {lead} che má suốt động tác."
+  ],
+  "breathing": "Thở ra ngắn, mạnh qua miệng đúng lúc tung đòn, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Vung tay từ dưới hông",
+    "fix": "Giữ quãng đi ngắn, lực đến từ chân"
+   },
+   {
+    "error": "Với xa",
+    "fix": "Chỉ dùng ở tầm gần, khuỷu vẫn gập"
+   }
+  ],
+  "safety": "Khi đấm bao, quấn tay, đeo găng và giữ cổ tay thẳng với cẳng tay. Đau cổ tay hoặc khớp ngón thì dừng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-lead-uppercut",
+   "boxing-rear-hook"
+  ],
+  "easier": "boxing-lead-uppercut",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-overhand",
+  "name": "Overhand tay sau",
+  "nameEn": "Overhand",
+  "group": "boxing",
+  "skill": "punch",
+  "primary": [
+   "delt_front",
+   "obliques",
+   "triceps"
+  ],
+  "secondary": [
+   "chest_mid",
+   "calves"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 3,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Từ thế đứng, hơi nghiêng đầu sang phía {lead}.",
+   "Xoay gót và hông {rear} như đòn cross.",
+   "Tay {rear} đi vòng qua trên rồi rơi xuống đích.",
+   "Xoay nắm đấm để chạm bằng khớp ngón trỏ và giữa.",
+   "Thu tay về cằm, lấy lại thăng bằng."
+  ],
+  "breathing": "Thở ra ngắn, mạnh qua miệng đúng lúc tung đòn, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Cúi mặt nhìn sàn",
+    "fix": "Mắt luôn nhìn đích"
+   },
+   {
+    "error": "Mất thăng bằng sau đòn",
+    "fix": "Giảm lực, giữ chân sau chạm sàn"
+   }
+  ],
+  "safety": "Khi đấm bao, quấn tay, đeo găng và giữ cổ tay thẳng với cẳng tay. Đau cổ tay hoặc khớp ngón thì dừng. Đau vai thì quay lại tập cross.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-cross",
+   "boxing-rear-hook"
+  ],
+  "easier": "boxing-cross",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-jab-body",
+  "name": "Jab vào thân (1 thân)",
+  "nameEn": "Body Jab",
+  "group": "boxing",
+  "skill": "punch",
+  "primary": [
+   "quads",
+   "delt_front",
+   "triceps"
+  ],
+  "secondary": [
+   "abs",
+   "glutes"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Từ thế đứng, chùng hai gối để hạ vai xuống ngang đích.",
+   "Bước ngắn chân {lead} về trước.",
+   "Tung tay {lead} thẳng, ngang tầm vai mới.",
+   "Tay {rear} sát cằm, mắt nhìn lên.",
+   "Đẩy chân đứng lên cùng lúc thu tay."
+  ],
+  "breathing": "Thở ra ngắn, mạnh qua miệng đúng lúc tung đòn, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Cúi gập lưng",
+    "fix": "Hạ người bằng gối, lưng giữ thẳng"
+   },
+   {
+    "error": "Đấm chúc xuống",
+    "fix": "Vai phải ngang với đích"
+   }
+  ],
+  "safety": "Khi đấm gió, dừng đòn trước lúc khuỷu duỗi khóa để không đau khớp. Khi đấm bao, quấn tay, đeo găng và giữ cổ tay thẳng với cẳng tay. Đau cổ tay hoặc khớp ngón thì dừng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-jab",
+   "boxing-cross-body"
+  ],
+  "easier": "boxing-jab",
+  "harder": "boxing-cross-body",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-cross-body",
+  "name": "Cross vào thân (2 thân)",
+  "nameEn": "Body Cross",
+  "group": "boxing",
+  "skill": "punch",
+  "primary": [
+   "quads",
+   "delt_front",
+   "obliques"
+  ],
+  "secondary": [
+   "triceps",
+   "glutes"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Chùng gối, hạ người, giữ lưng thẳng.",
+   "Xoay gót chân {rear} và hông.",
+   "Tung tay {rear} thẳng vào ngang bụng.",
+   "Tay {lead} che cằm.",
+   "Đẩy chân đứng lên, thu tay về."
+  ],
+  "breathing": "Thở ra ngắn, mạnh qua miệng đúng lúc tung đòn, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Hạ tay thủ khi hạ người",
+    "fix": "Ép găng trước vào má trước khi xuống"
+   },
+   {
+    "error": "Đứng lại ở thế thấp",
+    "fix": "Đấm xong đứng lên hoặc lùi ra ngay"
+   }
+  ],
+  "safety": "Khi đấm gió, dừng đòn trước lúc khuỷu duỗi khóa để không đau khớp. Khi đấm bao, quấn tay, đeo găng và giữ cổ tay thẳng với cẳng tay. Đau cổ tay hoặc khớp ngón thì dừng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-jab-body",
+   "boxing-cross"
+  ],
+  "easier": "boxing-jab-body",
+  "harder": "boxing-lead-hook-body",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-lead-hook-body",
+  "name": "Hook thân tay trước (3 thân)",
+  "nameEn": "Lead Body Hook",
+  "group": "boxing",
+  "skill": "punch",
+  "primary": [
+   "obliques",
+   "delt_front",
+   "quads"
+  ],
+  "secondary": [
+   "biceps",
+   "glutes",
+   "chest_mid"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 3,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Chùng gối, dồn trọng lượng sang chân {lead}.",
+   "Khuỷu {lead} sát sườn, gập khoảng 90 độ.",
+   "Xoay mũi chân và hông vào trong.",
+   "Đưa nắm đấm ngang vào tầm mạng sườn.",
+   "Thu tay về má và đứng lên."
+  ],
+  "breathing": "Thở ra ngắn, mạnh qua miệng đúng lúc tung đòn, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Nghiêng đầu ra ngoài tầm thủ",
+    "fix": "Giữ đầu ngay trên hai chân, tay sau sát cằm"
+   },
+   {
+    "error": "Tay đi rộng",
+    "fix": "Khuỷu chỉ rời sườn khi hông đã xoay"
+   }
+  ],
+  "safety": "Khi đấm bao, quấn tay, đeo găng và giữ cổ tay thẳng với cẳng tay. Đau cổ tay hoặc khớp ngón thì dừng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-lead-hook",
+   "boxing-cross-body"
+  ],
+  "easier": "boxing-lead-hook",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-block",
+  "name": "Đỡ bằng găng (high guard)",
+  "nameEn": "High Guard Block",
+  "group": "boxing",
+  "skill": "defense",
+  "primary": [
+   "delt_front",
+   "abs"
+  ],
+  "secondary": [
+   "forearms",
+   "biceps"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Từ thế thủ, kéo hai găng lên sát thái dương.",
+   "Ép khuỷu vào trước ngực, cúi cằm.",
+   "Siết bụng và cẳng tay đúng lúc đòn tới.",
+   "Nhìn qua khe giữa hai găng.",
+   "Trả về thế thủ ngay sau khi đỡ."
+  ],
+  "breathing": "Thở ra ngắn khi đỡ.",
+  "mistakes": [
+   {
+    "error": "Nhắm mắt",
+    "fix": "Tập chậm, tự đếm số đòn tưởng tượng"
+   },
+   {
+    "error": "Găng cách xa đầu",
+    "fix": "Găng phải chạm đầu để không bị đẩy dội vào mặt"
+   }
+  ],
+  "safety": "Tập không người đấm. Chỉ tập có đòn thật khi có huấn luyện viên và đồ bảo hộ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-catch",
+   "boxing-elbow-block"
+  ],
+  "easier": "boxing-stance",
+  "harder": "boxing-elbow-block",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-elbow-block",
+  "name": "Đỡ đòn thân bằng khuỷu",
+  "nameEn": "Elbow Body Block",
+  "group": "boxing",
+  "skill": "defense",
+  "primary": [
+   "obliques",
+   "abs"
+  ],
+  "secondary": [
+   "quads"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Từ thế thủ, giữ găng ở má.",
+   "Nghiêng thân ngắn về bên bị đánh để khuỷu che mạng sườn.",
+   "Siết bụng khi chạm.",
+   "Đổi bên: lần lượt khuỷu {lead} rồi khuỷu {rear}.",
+   "Về thế thủ ngay."
+  ],
+  "breathing": "Thở ra ngắn khi siết bụng.",
+  "mistakes": [
+   {
+    "error": "Hạ găng xuống che thân",
+    "fix": "Chỉ nghiêng thân, găng vẫn ở má"
+   },
+   {
+    "error": "Gập người quá sâu",
+    "fix": "Chỉ cần khuỷu chạm hông"
+   }
+  ],
+  "safety": "Tập không người đấm.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-block",
+   "boxing-slip-rear"
+  ],
+  "easier": "boxing-block",
+  "harder": "boxing-shoulder-roll",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-catch",
+  "name": "Bắt jab (catch)",
+  "nameEn": "Catch",
+  "group": "boxing",
+  "skill": "defense",
+  "primary": [
+   "forearms",
+   "delt_front"
+  ],
+  "secondary": [
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Từ thế thủ, mở lòng găng {rear} ra trước cằm.",
+   "Khi jab tới, đẩy lòng găng ra khoảng vài centimet để đón.",
+   "Giữ cổ tay chắc, khuỷu không rời sườn.",
+   "Đưa găng về sát cằm."
+  ],
+  "breathing": "Thở ra ngắn khi chạm.",
+  "mistakes": [
+   {
+    "error": "Với tay ra xa",
+    "fix": "Đón đòn sát mặt, chỉ đẩy vài centimet"
+   },
+   {
+    "error": "Cổ tay mềm",
+    "fix": "Siết cẳng tay đúng lúc chạm"
+   }
+  ],
+  "safety": "Tập với đòn tưởng tượng hoặc bạn tập chạm nhẹ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-parry",
+   "boxing-block"
+  ],
+  "easier": "boxing-block",
+  "harder": "boxing-parry",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-parry",
+  "name": "Gạt jab (parry)",
+  "nameEn": "Parry",
+  "group": "boxing",
+  "skill": "defense",
+  "primary": [
+   "forearms",
+   "delt_front"
+  ],
+  "secondary": [
+   "obliques"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Từ thế thủ, theo dõi vai của đối thủ tưởng tượng.",
+   "Khi đòn thẳng tới, tay {rear} gạt ngắn sang ngang và hơi xuống.",
+   "Quãng gạt chỉ khoảng một bàn tay.",
+   "Đưa tay về cằm ngay."
+  ],
+  "breathing": "Thở đều, thở ra ngắn khi gạt.",
+  "mistakes": [
+   {
+    "error": "Gạt rộng",
+    "fix": "Dừng tay khi vừa qua vai bên kia"
+   },
+   {
+    "error": "Gạt sớm",
+    "fix": "Chờ đòn đi được nửa đường"
+   }
+  ],
+  "safety": "Tập với đòn tưởng tượng hoặc bạn tập chạm nhẹ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-catch",
+   "boxing-slip-rear"
+  ],
+  "easier": "boxing-catch",
+  "harder": "boxing-parry-jab",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-slip-rear",
+  "name": "Slip sang bên tay sau",
+  "nameEn": "Slip to Rear Side",
+  "group": "boxing",
+  "skill": "defense",
+  "primary": [
+   "obliques",
+   "quads"
+  ],
+  "secondary": [
+   "abs",
+   "glutes"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Từ thế thủ, chùng nhẹ gối.",
+   "Xoay vai {lead} vào trong, đưa đầu lệch sang phía {rear}.",
+   "Đầu chỉ lệch khoảng bề rộng một cái đầu.",
+   "Dồn nhẹ trọng lượng lên chân {rear}, mắt vẫn nhìn trước.",
+   "Xoay về thế thủ hoặc trả đòn cross."
+  ],
+  "breathing": "Thở đều bằng mũi, vai thả lỏng.",
+  "mistakes": [
+   {
+    "error": "Gập ngang hông",
+    "fix": "Xoay vai và chùng gối, lưng giữ thẳng"
+   },
+   {
+    "error": "Né quá xa",
+    "fix": "Đặt vạch trên gương, đầu chỉ vừa ra khỏi vạch"
+   },
+   {
+    "error": "Nhìn xuống sàn",
+    "fix": "Mắt luôn nhìn ngực đối thủ"
+   }
+  ],
+  "safety": "Tập chậm trước. Chóng mặt hoặc đau cổ thì dừng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-slip-lead",
+   "boxing-pull"
+  ],
+  "easier": "boxing-catch",
+  "harder": "boxing-slip-cross",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-slip-lead",
+  "name": "Slip sang bên tay trước",
+  "nameEn": "Slip to Lead Side",
+  "group": "boxing",
+  "skill": "defense",
+  "primary": [
+   "obliques",
+   "quads"
+  ],
+  "secondary": [
+   "abs",
+   "glutes"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Từ thế thủ, chùng nhẹ gối.",
+   "Xoay vai {rear} vào trong, đưa đầu lệch sang phía {lead}.",
+   "Dồn nhẹ trọng lượng lên chân {lead}.",
+   "Hai tay giữ nguyên ở má và cằm.",
+   "Xoay về thế thủ hoặc trả hook tay trước."
+  ],
+  "breathing": "Thở đều bằng mũi, vai thả lỏng.",
+  "mistakes": [
+   {
+    "error": "Đầu vượt qua gối trước",
+    "fix": "Giữ mũi phía sau mũi chân trước"
+   },
+   {
+    "error": "Buông tay sau",
+    "fix": "Ép găng vào cằm khi xoay"
+   }
+  ],
+  "safety": "Tập chậm trước. Chóng mặt hoặc đau cổ thì dừng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-slip-rear",
+   "boxing-roll"
+  ],
+  "easier": "boxing-slip-rear",
+  "harder": "boxing-roll",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-roll",
+  "name": "Lặn né hook (roll)",
+  "nameEn": "Bob and Weave",
+  "group": "boxing",
+  "skill": "defense",
+  "primary": [
+   "quads",
+   "glutes",
+   "obliques"
+  ],
+  "secondary": [
+   "abs",
+   "calves"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Từ thế thủ, hạ người bằng cách chùng gối.",
+   "Di chuyển đầu theo hình chữ U từ bên này sang bên kia.",
+   "Chuyển trọng lượng từ chân này sang chân kia ở đáy chữ U.",
+   "Lên ở phía bên kia, mắt luôn nhìn trước.",
+   "Lặp lại theo chiều ngược."
+  ],
+  "breathing": "Hít vào khi xuống, thở ra khi lên.",
+  "mistakes": [
+   {
+    "error": "Cúi lưng nhìn sàn",
+    "fix": "Hạ bằng gối, ngực hướng trước"
+   },
+   {
+    "error": "Hạ quá sâu",
+    "fix": "Chỉ cần đầu thấp hơn vai đối thủ"
+   }
+  ],
+  "safety": "Tập chậm trước. Chóng mặt hoặc đau cổ thì dừng. Đau gối thì giảm độ sâu.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-slip-lead",
+   "boxing-slip-rear"
+  ],
+  "easier": "boxing-slip-lead",
+  "harder": "boxing-roll-hook",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-pull",
+  "name": "Ngả né (pull)",
+  "nameEn": "Pull Back",
+  "group": "boxing",
+  "skill": "defense",
+  "primary": [
+   "abs",
+   "quads"
+  ],
+  "secondary": [
+   "calves",
+   "obliques"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Từ thế thủ, chuyển trọng lượng sang chân {rear}.",
+   "Đưa cả vai và đầu ra sau khoảng một gang.",
+   "Cằm vẫn cúi, tay giữ ở mặt.",
+   "Trở lại thế thủ ngay hoặc trả đòn cross."
+  ],
+  "breathing": "Thở đều bằng mũi, vai thả lỏng.",
+  "mistakes": [
+   {
+    "error": "Ưỡn cổ ra sau",
+    "fix": "Chuyển cả thân bằng chân, cằm vẫn cúi"
+   },
+   {
+    "error": "Ngả quá xa nên mất thăng bằng",
+    "fix": "Dừng khi trọng lượng khoảng 70% ở chân sau"
+   }
+  ],
+  "safety": "Tập chậm trước. Chóng mặt hoặc đau cổ thì dừng. Đau lưng dưới thì bỏ bài này.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-slip-rear",
+   "boxing-step"
+  ],
+  "easier": "boxing-slip-rear",
+  "harder": "boxing-pull-cross",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-shoulder-roll",
+  "name": "Lăn vai (shoulder roll)",
+  "nameEn": "Shoulder Roll",
+  "group": "boxing",
+  "skill": "defense",
+  "primary": [
+   "obliques",
+   "abs"
+  ],
+  "secondary": [
+   "delt_front",
+   "quads"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 3,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Hạ tay {lead} ngang bụng, tay {rear} sát cằm.",
+   "Nâng vai {lead} che cằm.",
+   "Khi đòn thẳng tới, xoay vai {lead} vào trong để đòn trượt qua.",
+   "Dồn trọng lượng sang chân {rear}.",
+   "Xoay ngược lại để về thế hoặc trả cross."
+  ],
+  "breathing": "Thở đều bằng mũi, vai thả lỏng.",
+  "mistakes": [
+   {
+    "error": "Cằm nhô khỏi vai",
+    "fix": "Giấu cằm sau vai trước khi xoay"
+   },
+   {
+    "error": "Dùng khi chưa vững thế thủ cơ bản",
+    "fix": "Tập thành thạo đỡ và slip trước"
+   }
+  ],
+  "safety": "Tư thế này để hở mặt nhiều hơn, chỉ tập kỹ thuật, không dùng khi mới học.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-elbow-block",
+   "boxing-pull"
+  ],
+  "easier": "boxing-elbow-block",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-catch-jab",
+  "name": "Bắt jab, trả jab",
+  "nameEn": "Catch and Jab",
+  "group": "boxing",
+  "skill": "counter",
+  "primary": [
+   "delt_front",
+   "triceps"
+  ],
+  "secondary": [
+   "forearms",
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Từ thế thủ, đón jab bằng lòng găng {rear}.",
+   "Vừa chạm, tung jab tay {lead} ngay.",
+   "Giữ găng {rear} ở cằm trong lúc đấm.",
+   "Thu tay, lùi nửa bước."
+  ],
+  "breathing": "Thở ra ngắn, mạnh qua miệng đúng lúc tung đòn, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Dừng lại giữa đỡ và đấm",
+    "fix": "Đếm \"một\" cho cả hai động tác"
+   },
+   {
+    "error": "Tay sau trôi theo đòn bắt",
+    "fix": "Đưa găng về cằm trước khi jab tới đích"
+   }
+  ],
+  "safety": "Khi đấm gió, dừng đòn trước lúc khuỷu duỗi khóa để không đau khớp.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-parry-jab",
+   "boxing-catch"
+  ],
+  "easier": "boxing-catch",
+  "harder": "boxing-parry-jab",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-parry-jab",
+  "name": "Gạt jab, trả jab",
+  "nameEn": "Parry and Jab",
+  "group": "boxing",
+  "skill": "counter",
+  "primary": [
+   "delt_front",
+   "triceps"
+  ],
+  "secondary": [
+   "forearms",
+   "obliques"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Từ thế thủ, gạt ngắn bằng tay {rear}.",
+   "Tung jab tay {lead} khi tay đối thủ còn chưa thu.",
+   "Đưa tay {rear} về cằm.",
+   "Thu jab, bước ngang ra khỏi đường đấm."
+  ],
+  "breathing": "Thở ra ngắn, mạnh qua miệng đúng lúc tung đòn, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Gạt rộng nên trả đòn chậm",
+    "fix": "Chỉ gạt một bàn tay"
+   },
+   {
+    "error": "Đứng yên sau khi trả đòn",
+    "fix": "Luôn kết thúc bằng một bước chân"
+   }
+  ],
+  "safety": "Khi đấm gió, dừng đòn trước lúc khuỷu duỗi khóa để không đau khớp.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-catch-jab",
+   "boxing-slip-cross"
+  ],
+  "easier": "boxing-catch-jab",
+  "harder": "boxing-slip-cross",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-slip-cross",
+  "name": "Slip, trả cross",
+  "nameEn": "Slip and Cross",
+  "group": "boxing",
+  "skill": "counter",
+  "primary": [
+   "obliques",
+   "delt_front"
+  ],
+  "secondary": [
+   "triceps",
+   "glutes",
+   "quads"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Từ thế thủ, slip sang phía {rear}.",
+   "Cảm nhận trọng lượng nằm trên chân {rear}.",
+   "Đẩy chân {rear}, xoay hông và tung cross.",
+   "Tay {lead} che má.",
+   "Thu về thế thủ."
+  ],
+  "breathing": "Thở ra ngắn, mạnh qua miệng đúng lúc tung đòn, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Đứng thẳng lên rồi mới đấm",
+    "fix": "Đấm ngay từ vị trí đã né"
+   },
+   {
+    "error": "Slip không dồn trọng lượng",
+    "fix": "Kiểm tra: gót chân trước phải nhấc được nhẹ"
+   }
+  ],
+  "safety": "Khi đấm gió, dừng đòn trước lúc khuỷu duỗi khóa để không đau khớp. Khi đấm bao, quấn tay, đeo găng và giữ cổ tay thẳng với cẳng tay. Đau cổ tay hoặc khớp ngón thì dừng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-parry-jab",
+   "boxing-pull-cross"
+  ],
+  "easier": "boxing-slip-rear",
+  "harder": "boxing-pull-cross",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-pull-cross",
+  "name": "Ngả né, trả cross",
+  "nameEn": "Pull Counter",
+  "group": "boxing",
+  "skill": "counter",
+  "primary": [
+   "abs",
+   "delt_front",
+   "obliques"
+  ],
+  "secondary": [
+   "triceps",
+   "quads",
+   "calves"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 3,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Từ thế thủ, ngả né ra sau vừa đủ.",
+   "Trọng lượng dồn lên chân {rear}.",
+   "Khi đòn đối thủ vừa hết đà, đẩy chân {rear} về trước.",
+   "Xoay hông, tung cross tay {rear}.",
+   "Thu về thế thủ."
+  ],
+  "breathing": "Thở ra ngắn, mạnh qua miệng đúng lúc tung đòn, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Trả đòn quá trễ",
+    "fix": "Ngả và đẩy liền một nhịp, như lò xo"
+   },
+   {
+    "error": "Ngả bằng lưng",
+    "fix": "Chuyển trọng lượng bằng chân"
+   }
+  ],
+  "safety": "Khi đấm gió, dừng đòn trước lúc khuỷu duỗi khóa để không đau khớp. Tập chậm trước. Chóng mặt hoặc đau cổ thì dừng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-slip-cross",
+   "boxing-pull"
+  ],
+  "easier": "boxing-slip-cross",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-roll-hook",
+  "name": "Lặn né, trả hook",
+  "nameEn": "Roll and Hook",
+  "group": "boxing",
+  "skill": "counter",
+  "primary": [
+   "obliques",
+   "quads",
+   "delt_front"
+  ],
+  "secondary": [
+   "glutes",
+   "biceps",
+   "chest_mid"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 3,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Từ thế thủ, lặn theo chữ U sang phía {lead}.",
+   "Khi lên, trọng lượng nằm trên chân {lead}.",
+   "Xoay mũi chân {lead} và hông, tung hook tay {lead}.",
+   "Tay {rear} sát cằm.",
+   "Thu về thế thủ hoặc lùi ra."
+  ],
+  "breathing": "Thở ra ngắn, mạnh qua miệng đúng lúc tung đòn, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Lên hẳn rồi mới đấm",
+    "fix": "Để hook bắt đầu cùng lúc với lúc đứng lên"
+   },
+   {
+    "error": "Buông tay khi lặn",
+    "fix": "Giữ găng chạm má suốt chữ U"
+   }
+  ],
+  "safety": "Khi đấm bao, quấn tay, đeo găng và giữ cổ tay thẳng với cẳng tay. Đau cổ tay hoặc khớp ngón thì dừng. Tập chậm trước. Chóng mặt hoặc đau cổ thì dừng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-slip-cross",
+   "boxing-block-hook"
+  ],
+  "easier": "boxing-roll",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-block-hook",
+  "name": "Đỡ hook, trả hook",
+  "nameEn": "Block and Hook",
+  "group": "boxing",
+  "skill": "counter",
+  "primary": [
+   "delt_front",
+   "obliques"
+  ],
+  "secondary": [
+   "biceps",
+   "chest_mid",
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Từ thế thủ, kéo găng {rear} lên thái dương để đỡ.",
+   "Siết bụng khi chạm, giữ trọng lượng trên chân {lead}.",
+   "Xoay hông, tung hook tay {lead}.",
+   "Dừng nắm đấm ở giữa thân.",
+   "Thu về thế thủ."
+  ],
+  "breathing": "Thở ra ngắn, mạnh qua miệng đúng lúc tung đòn, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Đỡ và đấm cùng lúc nên hở mặt",
+    "fix": "Chạm đỡ xong mới xoay"
+   },
+   {
+    "error": "Hook vung rộng",
+    "fix": "Giữ khuỷu gập khoảng 90 độ"
+   }
+  ],
+  "safety": "Khi đấm bao, quấn tay, đeo găng và giữ cổ tay thẳng với cẳng tay. Đau cổ tay hoặc khớp ngón thì dừng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "45 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-catch-jab",
+   "boxing-roll-hook"
+  ],
+  "easier": "boxing-block",
+  "harder": "boxing-roll-hook",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-shadow",
+  "name": "Đấm gió (shadowboxing)",
+  "nameEn": "Shadowboxing",
+  "group": "boxing",
+  "skill": "drill",
+  "primary": [
+   "delt_front",
+   "obliques",
+   "calves"
+  ],
+  "secondary": [
+   "triceps",
+   "quads",
+   "abs"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 1,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Chọn một chủ đề cho hiệp, ví dụ chỉ jab và di chuyển.",
+   "Hình dung đối thủ cao bằng mình ở trước mặt.",
+   "Ra đòn khoảng 50–70% lực, thu tay về má.",
+   "Di chuyển sau mỗi combo, không đứng yên một chỗ.",
+   "Xen slip hoặc roll sau mỗi 2–3 combo."
+  ],
+  "breathing": "Thở ra ngắn, mạnh qua miệng đúng lúc tung đòn, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Đấm liên tục không chủ đích",
+    "fix": "Mỗi hiệp chỉ tập một hoặc hai điểm"
+   },
+   {
+    "error": "Quên phòng thủ",
+    "fix": "Kết thúc mỗi combo bằng một động tác né hoặc bước"
+   }
+  ],
+  "safety": "Khi đấm gió, dừng đòn trước lúc khuỷu duỗi khóa để không đau khớp. Tập trên sàn không trơn, trống khoảng 2 × 2 m.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "3 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "3 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "6",
+    "reps": "không áp dụng",
+    "time": "3 phút",
+    "rest": "60 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-shadow-feet",
+   "boxing-jab"
+  ],
+  "easier": "boxing-jab",
+  "harder": "boxing-shadow-feet",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-shadow-feet",
+  "name": "Đấm gió kèm di chuyển",
+  "nameEn": "Shadowboxing with Footwork",
+  "group": "boxing",
+  "skill": "drill",
+  "primary": [
+   "calves",
+   "delt_front",
+   "quads"
+  ],
+  "secondary": [
+   "obliques",
+   "triceps"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Bắt đầu bằng bước tới, jab, bước lui.",
+   "Thêm bước ngang rồi jab đôi.",
+   "Xoay góc sau đòn cuối của mỗi combo.",
+   "Đổi hướng ít nhất mỗi 10 giây.",
+   "Giữ thế đứng đúng sau mỗi lần dừng."
+  ],
+  "breathing": "Thở ra ngắn, mạnh qua miệng đúng lúc tung đòn, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Vừa bắt chéo chân vừa đấm",
+    "fix": "Đặt chân xong mới ra đòn"
+   },
+   {
+    "error": "Chỉ đi một chiều",
+    "fix": "Đếm: hai lần sang trái, hai lần sang phải"
+   }
+  ],
+  "safety": "Khi đấm gió, dừng đòn trước lúc khuỷu duỗi khóa để không đau khớp. Tập trên sàn không trơn, trống khoảng 2 × 2 m.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "3 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "3 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "6",
+    "reps": "không áp dụng",
+    "time": "3 phút",
+    "rest": "60 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-shadow",
+   "boxing-in-out"
+  ],
+  "easier": "boxing-shadow",
+  "harder": "boxing-punch-out",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-line-drill",
+  "name": "Slip và roll qua dây",
+  "nameEn": "Slip Line Drill",
+  "group": "boxing",
+  "skill": "drill",
+  "primary": [
+   "quads",
+   "obliques",
+   "glutes"
+  ],
+  "secondary": [
+   "abs",
+   "calves"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Căng một sợi dây ngang vai, dài 2–3 m. Không có dây thì hình dung một vạch.",
+   "Đứng thế thủ, đầu ở một bên dây.",
+   "Lặn qua dây sang bên kia rồi bước tới nửa bước.",
+   "Đi hết dây thì lùi lại theo cách tương tự.",
+   "Khi quen, thêm một đòn sau mỗi lần lên."
+  ],
+  "breathing": "Hít vào khi xuống, thở ra khi lên.",
+  "mistakes": [
+   {
+    "error": "Cúi đầu chui qua dây",
+    "fix": "Hạ bằng gối, mắt nhìn trước"
+   },
+   {
+    "error": "Chân đứng yên",
+    "fix": "Mỗi lần lặn đi kèm nửa bước"
+   }
+  ],
+  "safety": "Buộc dây để dễ tuột khi vướng vào cổ. Tập chậm trước. Chóng mặt hoặc đau cổ thì dừng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "3 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "3 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "6",
+    "reps": "không áp dụng",
+    "time": "3 phút",
+    "rest": "60 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-roll",
+   "boxing-shadow"
+  ],
+  "easier": "boxing-roll",
+  "harder": "boxing-shadow-feet",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-punch-out",
+  "name": "Đấm nhanh liên tục",
+  "nameEn": "Punch-Out Drill",
+  "group": "boxing",
+  "skill": "drill",
+  "primary": [
+   "delt_front",
+   "triceps"
+  ],
+  "secondary": [
+   "abs",
+   "obliques",
+   "calves"
+  ],
+  "equipment": [
+   "none"
+  ],
+  "difficulty": 2,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Đứng thế thủ, hai chân ngang hơn bình thường một chút.",
+   "Đấm thẳng luân phiên hai tay, lực nhẹ, tốc độ cao.",
+   "Đấm nhanh 15 giây, rồi di chuyển nhẹ 15 giây.",
+   "Giữ nắm đấm ngang cằm, không để tụt dần.",
+   "Lặp lại đến hết hiệp."
+  ],
+  "breathing": "Thở ra ngắn, đều theo nhịp đấm. Không nín thở.",
+  "mistakes": [
+   {
+    "error": "Nín thở",
+    "fix": "Giảm tốc đến khi thở theo nhịp được"
+   },
+   {
+    "error": "Nhún vai lên tai",
+    "fix": "Thả lỏng vai trong 15 giây nhẹ"
+   }
+  ],
+  "safety": "Bài cường độ cao. Chóng mặt, đau ngực hoặc khó thở bất thường thì dừng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "5",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "5",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "1 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-shadow",
+   "boxing-bag-burnout"
+  ],
+  "easier": "boxing-shadow",
+  "harder": "boxing-bag-burnout",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-bag-straight",
+  "name": "Bao cát: đòn thẳng",
+  "nameEn": "Heavy Bag Straight Punches",
+  "group": "boxing",
+  "skill": "drill",
+  "primary": [
+   "delt_front",
+   "triceps",
+   "obliques"
+  ],
+  "secondary": [
+   "chest_mid",
+   "calves",
+   "abs"
+  ],
+  "equipment": [
+   "heavy_bag",
+   "boxing_gloves"
+  ],
+  "difficulty": 1,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Quấn tay, đeo găng. Đứng cách bao vừa tầm jab duỗi gần hết tay.",
+   "Đấm jab, jab đôi, rồi 1-2 với 50–60% lực.",
+   "Chạm bao rồi thu tay ngay, không đẩy bao.",
+   "Di chuyển quanh bao sau mỗi combo.",
+   "Tăng lực chỉ khi cổ tay luôn thẳng."
+  ],
+  "breathing": "Thở ra ngắn, mạnh qua miệng đúng lúc tung đòn, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Đẩy bao đung đưa",
+    "fix": "Thu tay nhanh như lúc đấm ra"
+   },
+   {
+    "error": "Đứng quá gần",
+    "fix": "Lùi đến khi tay gần duỗi hết lúc chạm"
+   },
+   {
+    "error": "Gập cổ tay",
+    "fix": "Siết nắm đấm đúng lúc chạm"
+   }
+  ],
+  "safety": "Khi đấm bao, quấn tay, đeo găng và giữ cổ tay thẳng với cẳng tay. Đau cổ tay hoặc khớp ngón thì dừng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "3 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "3 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "6",
+    "reps": "không áp dụng",
+    "time": "3 phút",
+    "rest": "60 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-shadow",
+   "boxing-jab"
+  ],
+  "easier": "boxing-shadow",
+  "harder": "boxing-bag-free",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-bag-body",
+  "name": "Bao cát: đòn thân",
+  "nameEn": "Heavy Bag Body Shots",
+  "group": "boxing",
+  "skill": "drill",
+  "primary": [
+   "obliques",
+   "quads",
+   "delt_front"
+  ],
+  "secondary": [
+   "glutes",
+   "biceps",
+   "triceps"
+  ],
+  "equipment": [
+   "heavy_bag",
+   "boxing_gloves"
+  ],
+  "difficulty": 2,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Đứng vừa tầm, mở đầu bằng jab lên cao.",
+   "Chùng gối, đấm cross hoặc hook vào giữa bao.",
+   "Giữ tay còn lại ở cằm.",
+   "Đứng lên bằng một hook hoặc jab cao.",
+   "Bước ngang ra khỏi chỗ vừa đấm."
+  ],
+  "breathing": "Thở ra ngắn, mạnh qua miệng đúng lúc tung đòn, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Gập lưng thay vì chùng gối",
+    "fix": "Vai và hông cùng hạ xuống"
+   },
+   {
+    "error": "Đấm vào phần đáy bao",
+    "fix": "Nhắm ngang rốn của mình"
+   }
+  ],
+  "safety": "Khi đấm bao, quấn tay, đeo găng và giữ cổ tay thẳng với cẳng tay. Đau cổ tay hoặc khớp ngón thì dừng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "3 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "3 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "6",
+    "reps": "không áp dụng",
+    "time": "3 phút",
+    "rest": "60 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-bag-straight",
+   "boxing-cross-body"
+  ],
+  "easier": "boxing-bag-straight",
+  "harder": "boxing-bag-free",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-bag-free",
+  "name": "Bao cát: hiệp tự do",
+  "nameEn": "Heavy Bag Freestyle",
+  "group": "boxing",
+  "skill": "drill",
+  "primary": [
+   "delt_front",
+   "obliques",
+   "triceps"
+  ],
+  "secondary": [
+   "chest_mid",
+   "calves",
+   "quads",
+   "abs"
+  ],
+  "equipment": [
+   "heavy_bag",
+   "boxing_gloves"
+  ],
+  "difficulty": 2,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Chia hiệp thành ba phần: đo tầm, tăng nhịp, dồn sức.",
+   "Ra combo 2–4 đòn, xong thì bước hoặc né.",
+   "Xen đòn cao và đòn thân.",
+   "Giữ nhịp thở, không đứng ôm bao.",
+   "30 giây cuối tăng tốc nhưng giữ kỹ thuật."
+  ],
+  "breathing": "Thở ra ngắn, mạnh qua miệng đúng lúc tung đòn, không nín thở.",
+  "mistakes": [
+   {
+    "error": "Chỉ đấm mạnh",
+    "fix": "Khoảng 7 trên 10 combo nên ở mức vừa"
+   },
+   {
+    "error": "Quên tay thủ khi mỏi",
+    "fix": "Chạm găng vào má sau mỗi combo"
+   }
+  ],
+  "safety": "Khi đấm bao, quấn tay, đeo găng và giữ cổ tay thẳng với cẳng tay. Đau cổ tay hoặc khớp ngón thì dừng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "3 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "3 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "6",
+    "reps": "không áp dụng",
+    "time": "3 phút",
+    "rest": "60 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-bag-straight",
+   "boxing-shadow-feet"
+  ],
+  "easier": "boxing-bag-straight",
+  "harder": "boxing-bag-burnout",
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-bag-burnout",
+  "name": "Bao cát: dồn sức",
+  "nameEn": "Heavy Bag Burnout",
+  "group": "boxing",
+  "skill": "drill",
+  "primary": [
+   "delt_front",
+   "triceps"
+  ],
+  "secondary": [
+   "obliques",
+   "abs",
+   "calves"
+  ],
+  "equipment": [
+   "heavy_bag",
+   "boxing_gloves"
+  ],
+  "difficulty": 3,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Khởi động kỹ, quấn tay và đeo găng.",
+   "Đấm thẳng luân phiên hai tay vào bao, nhẹ và nhanh trong 20 giây.",
+   "Đi vòng quanh bao, thở 10 giây.",
+   "Lặp lại đến hết hiệp.",
+   "Dừng khi cổ tay không còn giữ thẳng được."
+  ],
+  "breathing": "Thở ra ngắn theo nhịp đấm, thở sâu trong 10 giây nghỉ.",
+  "mistakes": [
+   {
+    "error": "Đấm mạnh ngay từ đầu",
+    "fix": "Giữ khoảng 50% lực, ưu tiên tốc độ"
+   },
+   {
+    "error": "Tựa vào bao",
+    "fix": "Giữ thế đứng, trọng lượng trên hai chân"
+   }
+  ],
+  "safety": "Khi đấm bao, quấn tay, đeo găng và giữ cổ tay thẳng với cẳng tay. Đau cổ tay hoặc khớp ngón thì dừng. Bài cường độ cao: đau ngực hoặc khó thở bất thường thì dừng.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "5",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "90 giây"
+   },
+   "muscle": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "90 giây"
+   },
+   "fatloss": {
+    "sets": "5",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "1 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-punch-out",
+   "boxing-bag-free"
+  ],
+  "easier": "boxing-punch-out",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ },
+ {
+  "id": "boxing-skip",
+  "name": "Nhảy dây kiểu boxing",
+  "nameEn": "Boxer Skip",
+  "group": "boxing",
+  "skill": "drill",
+  "primary": [
+   "calves"
+  ],
+  "secondary": [
+   "forearms",
+   "quads",
+   "delt_front"
+  ],
+  "equipment": [
+   "jump_rope"
+  ],
+  "difficulty": 2,
+  "type": "boxing",
+  "pattern": "cardio",
+  "log": "time",
+  "unilateral": false,
+  "steps": [
+   "Cầm dây ngang hông, khuỷu sát sườn.",
+   "Quay dây bằng cổ tay.",
+   "Nhảy thấp, chuyển trọng lượng từ chân này sang chân kia theo nhịp.",
+   "Mỗi chân chạm sàn một nhịp, chân kia chỉ chạm nhẹ.",
+   "Vấp thì vào lại ngay, không dừng hiệp."
+  ],
+  "breathing": "Thở đều bằng mũi, vai thả lỏng.",
+  "mistakes": [
+   {
+    "error": "Quay dây bằng cả cánh tay",
+    "fix": "Kẹp khuỷu vào sườn"
+   },
+   {
+    "error": "Nhảy quá cao",
+    "fix": "Chỉ cần đủ để dây đi qua"
+   }
+  ],
+  "safety": "Mang giày có đệm, tập trên sàn có độ đàn hồi. Đau ống chân thì nghỉ.",
+  "bail": null,
+  "prescription": {
+   "strength": {
+    "sets": "4",
+    "reps": "không áp dụng",
+    "time": "3 phút",
+    "rest": "60 giây"
+   },
+   "muscle": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "3 phút",
+    "rest": "60 giây"
+   },
+   "fatloss": {
+    "sets": "6",
+    "reps": "không áp dụng",
+    "time": "3 phút",
+    "rest": "60 giây"
+   },
+   "health": {
+    "sets": "3",
+    "reps": "không áp dụng",
+    "time": "2 phút",
+    "rest": "60 giây"
+   }
+  },
+  "alternatives": [
+   "boxing-bounce",
+   "boxing-shadow-feet"
+  ],
+  "easier": "boxing-bounce",
+  "harder": null,
+  "illustration": "pose",
+  "volumeFactor": 1,
+  "assisted": false,
+  "needsCoach": false,
+  "loadedCarry": false
+ }
+]

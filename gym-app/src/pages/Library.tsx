@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { ChevronRight, Pencil, Plus, ShieldAlert, SlidersHorizontal, Trash2, X } from 'lucide-react'
+import { ChevronRight, Pencil, Plus, ShieldAlert, SlidersHorizontal, Timer, Trash2, X } from 'lucide-react'
 import type { Exercise, Muscle } from '../types'
 import { useStore } from '../lib/store'
 import { db } from '../lib/db'
@@ -46,6 +46,7 @@ export function Library() {
   return <Page title="Bài tập" right={<Link to="/bai-tap/tao" className="flex min-h-12 items-center gap-1 px-2 font-semibold text-link"><Plus size={20} />Tạo bài</Link>}>
     <Seg label="Cách xem" value={tab} onChange={v => set('tab', v === 'list' ? '' : v)} options={[['list', 'Danh sách'], ['body', 'Bản đồ cơ'], ['equip', 'Dụng cụ']]} />
     {tab === 'list' && <><SearchBox value={g('q')} onChange={v => set('q', v)} />{bar}
+      {g('nhom') === 'boxing' && <Link to="/boxing" className="flex min-h-12 items-center justify-between rounded-xl bg-surface px-4 font-medium text-link">Combo và đồng hồ hiệp<ChevronRight /></Link>}
       <p className="!mt-2 text-sm text-ink2" aria-live="polite">{main.length} bài</p>
       {main.length ? <Card className="!mt-2 !py-1">{rows(main.slice(0, n))}</Card> : empty}
       {main.length > n && <Btn className="w-full" onClick={() => setN(n + 60)}>Xem thêm {main.length - n} bài</Btn>}</>}
@@ -99,6 +100,7 @@ export function ExerciseDetail() {
     {e.nameEn && <p className="-mt-2 text-ink2">{e.nameEn}</p>}
     <div className="flex flex-wrap gap-2"><Tag>{DIFF[e.difficulty]}</Tag><Tag>{TYPES[e.type]}</Tag>{e.type === 'compound' && <Tag>Kiểu: {PATTERNS[e.pattern].toLowerCase()}</Tag>}<Tag>Ghi: {LOGS[e.log]}</Tag><Tag>{e.unilateral ? 'Tập từng bên' : 'Tập hai bên'}</Tag>{!available(e, gym) && <Tag tone="bad">Thiếu dụng cụ ở phòng này</Tag>}</div>
     <MyNote id={id} />
+    {e.type === 'boxing' && <Link to={`/boxing?tab=dong-ho&bai=${id}`} className="flex min-h-14 items-center justify-center gap-2 rounded-xl bg-accent font-semibold text-onaccent"><Timer size={20} />Tập bài này theo hiệp</Link>}
     <Guide e={e} noMap />
     <Card><H2>Cơ tác động</H2><div className="flex gap-4"><BodyMap primary={e.primary} secondary={e.secondary} className="h-44 shrink-0" /><dl className="space-y-2"><div><dt className="text-sm text-ink2">Cơ chính (đỏ đậm)</dt><dd className="font-medium">{e.primary.map(m => MUSCLES[m]).join(', ')}</dd></div><div><dt className="text-sm text-ink2">Cơ phụ (đỏ nhạt)</dt><dd>{e.secondary.map(m => MUSCLES[m]).join(', ') || 'Không đáng kể'}</dd></div></dl></div><div className="mt-2 text-sm text-ink2">Dụng cụ</div><div className="flex flex-wrap gap-x-4">{e.equipment.map(q => <Link key={q} to={`/dung-cu/${q}`} className="inline-flex min-h-12 items-center font-medium text-link underline">{EQ.get(q)?.name}</Link>)}</div></Card>
     {plan.length > 0 && p && <Card><H2>Trong giáo án của bạn</H2><p className="text-sm text-ink2">Buổi tập dùng số của giáo án {p.name}.</p><ul>{plan.map(({ d, i }) => <li key={i.id} className="flex min-h-10 items-center justify-between gap-3"><span>{d.name}</span><span className="num text-lg">{itemSets(p, i, week)} × {targetText(targetUnit(e), i.repMin, i.repMax)}{i.restSec > 0 && `, nghỉ ${secs(i.restSec)}`}</span></li>)}</ul></Card>}
@@ -107,7 +109,7 @@ export function ExerciseDetail() {
     {hist.length > 0 && <Card>{best && <><H2>Kỷ lục của bạn</H2><dl className="grid grid-cols-2 gap-3">{(Object.entries(best) as [BestKey, { value: number; at: number }][]).map(([k, v]) => <div key={k}><dt className="text-sm text-ink2">{PRL[k]}</dt><dd className="num text-2xl">{prText(k, v.value, unit)}</dd><dd className="text-sm text-ink2">{date(v.at)}</dd></div>)}</dl></>}{pts.length > 1 && <div className="mt-4"><Chart kind="line" data={pts} title={PRL[key]} unit={key === 'e1rm' ? unit : key === 'reps' ? 'lần' : key === 'sec' ? 'giây' : 'm'} /></div>}
       <h3 className="mt-3 font-medium">Gần đây</h3><ul className="text-sm">{hist.slice(-5).reverse().map(w => <li key={w.id}><Link to={`/buoi/${w.id}`} className="flex min-h-12 items-center justify-between gap-3"><span className="shrink-0 text-ink2">{date(w.startedAt)}</span><span className="text-right">{w.entries.filter(x => x.exerciseId === id).flatMap(mainSets).map(s => setText(e, s, unit)).join(', ')}</span></Link></li>)}</ul></Card>}
     {easier.length + harder.length + alt.length + other.length > 0 && <Card className="!pt-1">{rel('Bài dễ hơn', easier)}{rel('Bài khó hơn', harder)}{rel('Bài thay thế', alt)}{rel('Cần dụng cụ phòng này chưa có', other)}</Card>}
-    {e.custom ? <div className="grid grid-cols-2 gap-3"><Btn onClick={() => nav(`/bai-tap/${id}/sua`)}><Pencil size={18} />Sửa bài</Btn><Btn v="danger" onClick={() => setDel(true)}><Trash2 size={18} />Xóa bài</Btn></div> : <p className="text-sm text-ink2">Nội dung viết lại bằng tiếng Việt, có tham khảo free-exercise-db. Hình do app tự vẽ.</p>}
+    {e.custom ? <div className="grid grid-cols-2 gap-3"><Btn onClick={() => nav(`/bai-tap/${id}/sua`)}><Pencil size={18} />Sửa bài</Btn><Btn v="danger" onClick={() => setDel(true)}><Trash2 size={18} />Xóa bài</Btn></div> : <p className="text-sm text-ink2">{e.type === 'boxing' ? 'Nội dung và hình do app tự viết, tự vẽ. Học boxing nên có huấn luyện viên sửa tư thế.' : 'Nội dung viết lại bằng tiếng Việt, có tham khảo free-exercise-db. Hình do app tự vẽ.'}</p>}
     <Confirm open={del} danger title="Xóa bài tự tạo?" body={`"${e.name}" sẽ biến mất khỏi thư viện và giáo án. Lịch sử tập vẫn còn nhưng hiện tên "Bài đã xóa".`} ok="Xóa bài" onClose={() => setDel(false)} onOk={async () => { await db.transaction('rw', db.customExercises, db.favorites, db.programs, async () => { await db.customExercises.delete(id); await db.favorites.delete(id); await db.programs.toCollection().modify(p => { p.days.forEach(d => { d.items = d.items.filter(i => i.exerciseId !== id) }) }) }); nav('/bai-tap', { replace: true }) }} />
   </Page>
 }
